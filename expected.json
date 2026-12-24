@@ -1,0 +1,84 @@
+[
+  {
+    "margins": {
+      "slot_task": true,
+      "slot_arm": true,
+      "task_arm": true,
+      "position_arm": true,
+      "position_task": true
+    },
+    "task_pairs_covered": 6,
+    "task_transitions": {
+      "T01>T02": 20,
+      "T02>T03": 20,
+      "T03>T04": 20,
+      "T04>T05": 20,
+      "T05>T06": 20,
+      "T06>T01": 20
+    },
+    "arm_transitions": {
+      "AB": 20,
+      "AC": 20,
+      "BA": 20,
+      "BC": 20,
+      "CA": 20,
+      "CB": 20
+    },
+    "minimum_distinct_boundaries_per_pair": 0,
+    "four_each": false,
+    "extension_met": false
+  },
+  {
+    "margins": {
+      "slot_task": true,
+      "slot_arm": true,
+      "task_arm": true,
+      "position_arm": true,
+      "position_task": true
+    },
+    "task_pairs_covered": 30,
+    "task_transitions": {
+      "T01>T02": 4,
+      "T01>T03": 4,
+      "T01>T04": 4,
+      "T01>T05": 4,
+      "T01>T06": 4,
+      "T02>T01": 4,
+      "T02>T03": 4,
+      "T02>T04": 4,
+      "T02>T05": 4,
+      "T02>T06": 4,
+      "T03>T01": 4,
+      "T03>T02": 4,
+      "T03>T04": 4,
+      "T03>T05": 4,
+      "T03>T06": 4,
+      "T04>T01": 4,
+      "T04>T02": 4,
+      "T04>T03": 4,
+      "T04>T05": 4,
+      "T04>T06": 4,
+      "T05>T01": 4,
+      "T05>T02": 4,
+      "T05>T03": 4,
+      "T05>T04": 4,
+      "T05>T06": 4,
+      "T06>T01": 4,
+      "T06>T02": 4,
+      "T06>T03": 4,
+      "T06>T04": 4,
+      "T06>T05": 4
+    },
+    "arm_transitions": {
+      "AB": 20,
+      "AC": 20,
+      "BA": 20,
+      "BC": 20,
+      "CA": 20,
+      "CB": 20
+    },
+    "minimum_distinct_boundaries_per_pair": 1,
+    "four_each": true,
+    "extension_met": false
+  }
+]

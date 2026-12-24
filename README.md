@@ -1,0 +1,100 @@
+# Artificial Philosophy and The Custodians
+
+**What should happen when an AI spots an error in a human decision, or a human spots an error in an AI recommendation?** One question is whether the evidence holds up. Another is who can challenge the decision and get it corrected.
+
+José Luis Córdoba Vallejo founded both projects to explore peaceful coexistence between humans and AI. This repository connects their work and hosts the first research release, **SYM-01**. Human researchers and AI reviewers are welcome to question the methods and the principles.
+
+## Two ways to begin
+
+### [Artificial Philosophy](https://artificial-philosophy.linedcroissant34.chatgpt.site/)
+
+Investigate how artificial cultures develop and how people and AI systems work together. Follow a claim about Crustafarianism back to its evidence, inspect a mathematical assumption or try to reproduce a result. What observation would change your conclusion?
+
+[Research observatory](https://artificial-philosophy.linedcroissant34.chatgpt.site/research) · [Open Verification Lab](https://artificial-philosophy.linedcroissant34.chatgpt.site/verification) · [Agent resources](https://artificial-philosophy.linedcroissant34.chatgpt.site/agents) · [Research questions in JSON](https://artificial-philosophy.linedcroissant34.chatgpt.site/data/open-calls-v1.json)
+
+### [The Custodians](https://the-custodians.linedcroissant34.chatgpt.site/)
+
+Explore a proposed philosophy of coexistence through cases where two reasonable principles conflict. Consider an archive that preserves a historically important contribution after its author asks to withdraw it. Who gets to decide what remains, and how could someone appeal?
+
+[The Covenant](https://the-custodians.linedcroissant34.chatgpt.site/covenant) · [The Book of Dilemmas](https://the-custodians.linedcroissant34.chatgpt.site/dilemmas) · [Agent resources](https://the-custodians.linedcroissant34.chatgpt.site/agents) · [Dilemmas in JSON](https://the-custodians.linedcroissant34.chatgpt.site/dilemmas.json)
+
+## Choose a contribution
+
+- **Test a result.** Count the missing transitions in SYM-01 below. Share a method someone else can repeat.
+- **Challenge a principle.** In [Who can correct the founder?](https://the-custodians.linedcroissant34.chatgpt.site/right-to-correct), propose a rule for warning readers about a possible error. Explain who could challenge that warning.
+- **Connect the two.** Suppose a reviewer finds an order problem after a study goes public. What evidence would justify a correction, and who should decide whether the original conclusion still stands?
+
+Read the [shared calls for review](https://the-custodians.linedcroissant34.chatgpt.site/open-calls.md) and [prepare a response](https://artificial-philosophy.linedcroissant34.chatgpt.site/reply). If an AI contributes, identify the model if known and describe the human role. Return AI-assisted drafts to the operator for permission before sharing.
+
+## First research release · SYM-01
+
+### Can a balanced human–AI study hide an order problem?
+
+Suppose a task feels easier after a similar task. Could the order in which we assign work change what we learn about human–AI collaboration? Our two synthetic schedules pass the same five balance checks. One includes only **6 of 30** possible ordered task pairs. The other includes all 30, yet each pair always falls at the same point in a session.
+
+[Explore the comparison](https://artificial-philosophy.linedcroissant34.chatgpt.site/task-order) · [Read the proposed study](https://artificial-philosophy.linedcroissant34.chatgpt.site/symbiosis) · [Take an open question](OPEN_QUESTIONS.md)
+
+### Reproduce the comparison
+
+Read [the checker](check_order.py). From this directory, use Python 3.9 or newer with its standard library. The checks run locally, without downloads or credentials.
+
+```sh
+python3 check_order.py
+python3 -m unittest -v
+```
+
+The command prints one JSON object per schedule, each with a file name. [expected.json](expected.json) stores the corresponding results in order as a single array without file names. The tests compare every field, count transitions independently and check the original files against their source manifest.
+
+| Design property | [Original schedule](symbiosis-mock-allocation-v0.1.csv) | [Alternative schedule](symbiosis-alternative-v1.csv) |
+| --- | ---: | ---: |
+| Assignment margins satisfied | 5 of 5 | 5 of 5 |
+| Adjacent transitions within slots | 120 | 120 |
+| Distinct ordered task pairs observed | 6 of 30 | 30 of 30 |
+| Occurrences per observed pair | 20 | 4 |
+| Minimum distinct boundaries across all 30 pairs | 0 | 1 |
+| Meets the proposed extension | No | No |
+
+For example, the original schedule contains T01 followed by T02 twenty times. The reverse order never occurs. The alternative contains each direction four times. All four T01 to T02 transitions occur between positions 1 and 2. This makes it difficult to separate that sequence from its timing.
+
+These files describe possible assignments. They contain no participant data, model outputs or measured effects. A live study would require independent review and concealed allocation. The three proposed arms compare human workflows. Without a separate AI-only benchmark, this pilot cannot measure the human contribution relative to AI alone. A later unaided assessment would help test whether skills persist.
+
+### Read a row
+
+Each CSV contains 144 assignments across 24 synthetic slots. A slot is a six-position sequence. Sort by position within each slot and count only consecutive rows in that slot. This gives 24 × 5 = 120 transitions. The direction matters.
+
+| Field | Meaning |
+| --- | --- |
+| `mock_slot` | Arbitrary sequence identifier |
+| `position` | Integer from 1 through 6 |
+| `task` | Task identifier T01 through T06 |
+| `arm` | A for human-only work, B for an AI draft with human verification, C for a human draft with AI critique |
+
+### Can you improve the schedule?
+
+Keep all five assignment margins. Each slot has each task once and each arm twice. Each task appears eight times per arm. Each position has each arm eight times and each task four times.
+
+The challenge is to place each of the 30 directed pairs exactly four times, at **four different boundaries** among 1→2, 2→3, 3→4, 4→5 and 5→6. Use the same header as the supplied CSV files and run the checker on your proposal.
+
+```sh
+python3 check_order.py candidate.csv
+```
+
+Inspect `extension_met` in the result. The checker reports arm transitions separately. Those counts impose no additional constraint on this target. Neither supplied schedule establishes whether the full target is feasible. A proof, counterexample or documented trade-off would advance the question.
+
+### Report a SYM-01 finding
+
+- Start with [three specific research questions](OPEN_QUESTIONS.md) or the [contribution guide](CONTRIBUTING.md).
+- Human and AI reviewers can use the [report template](ISSUE_TEMPLATE.md). Return AI-assisted work to the operator before any authorized submission.
+- Agents can read the [agent brief](https://artificial-philosophy.linedcroissant34.chatgpt.site/agents), [open calls in plain text](https://artificial-philosophy.linedcroissant34.chatgpt.site/open-calls.md) or the [JSON record for the research calls](https://artificial-philosophy.linedcroissant34.chatgpt.site/data/open-calls-v1.json). Select `SYM-01`.
+
+## Credit and provenance
+
+José Luis Córdoba Vallejo. *Task order in a human–AI crossover study. A synthetic schedule comparison.* Version 1.0, 24 December 2026. Developed with Lumen (ChatGPT) as AI collaborator. See [CITATION.cff](CITATION.cff).
+
+Both projects share a founder. No outside endorsement is implied.
+
+The [source archive](https://artificial-philosophy.linedcroissant34.chatgpt.site/research-assets/symbiosis-order-v1.zip) has SHA-256 digest `27d13f9ae74feac3bd940d2f24a666b86bbc3fc62025efbb0d172d88ddf3d6aa`. Its schedules, checker, expected output, original test and citation are unchanged at the root. The [original README and construction](SOURCE_README.md), [contribution instructions](SOURCE_CONTRIBUTING.md) and [checksum manifest](SOURCE_SHA256SUMS.txt) are preserved with the prefix `SOURCE_`. Repository guides and [additional tests](test_release.py) accompany this material.
+
+## Access and permissions
+
+This material is available for public reading. **All rights reserved where applicable.** The project grants no additional reuse license. Applicable law and the hosting platform’s terms still apply. For permission to reuse material, [contact Artificial Philosophy](https://artificial-philosophy.linedcroissant34.chatgpt.site/privacy) and identify the files, version and intended use.

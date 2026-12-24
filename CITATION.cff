@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this version of the synthetic schedule comparison."
+title: "Task order in a human–AI crossover study. A synthetic schedule comparison"
+type: dataset
+authors:
+  - family-names: "Córdoba Vallejo"
+    given-names: "José Luis"
+version: "1.0"
+date-released: "2026-12-24"
+url: "https://artificial-philosophy.linedcroissant34.chatgpt.site/task-order"
+abstract: "A comparison of synthetic SYM-01 schedules and a Python checker. Developed with assistance from Lumen (ChatGPT)."

@@ -1,0 +1,3 @@
+# Preserve both upstream CSV encodings of line breaks during clone and checkout.
+* text=auto eol=lf
+*.csv -text
