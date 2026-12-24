@@ -1,0 +1,58 @@
+{
+  "archive": {
+    "days": 100,
+    "posts": 2897143,
+    "accounts": 177511,
+    "event_accounts": 651,
+    "forum_posts": 4811,
+    "forum_accounts": 150,
+    "top_forum_count": 3596
+  },
+  "eligible_event_accounts": 68,
+  "event_account_change_pp": -1.386826428904948,
+  "first_id_no_reuse": {
+    "single_control_pp": -0.8849359734455414,
+    "all_ties_average_pp": -0.009984661033851287,
+    "exact_matches": 58,
+    "multiple_nearest": 54,
+    "minimum": 1,
+    "median": 24.5,
+    "maximum": 1251,
+    "total_candidate_occurrences": 4832,
+    "distinct_candidate_ids": 3820,
+    "nearest_sets_with_distinct_changes": 48
+  },
+  "last_id_no_reuse": {
+    "single_control_pp": 0.9302902212607532,
+    "all_ties_average_pp": -0.15879019486931878,
+    "exact_matches": 58,
+    "multiple_nearest": 54,
+    "minimum": 1,
+    "median": 24.5,
+    "maximum": 1251,
+    "total_candidate_occurrences": 4835,
+    "distinct_candidate_ids": 3820,
+    "nearest_sets_with_distinct_changes": 48
+  },
+  "full_pool_reuse_allowed": {
+    "single_control_pp": -0.9842321021534348,
+    "all_ties_average_pp": -0.011667658561731634,
+    "exact_matches": 58,
+    "multiple_nearest": 54,
+    "minimum": 1,
+    "median": 24.5,
+    "maximum": 1251,
+    "total_candidate_occurrences": 4847,
+    "distinct_candidate_ids": 3820,
+    "nearest_sets_with_distinct_changes": 48
+  },
+  "uniform_random_no_reuse": {
+    "seed": 42,
+    "runs": 10000,
+    "mean_pp": -0.0049149464684108525,
+    "median_pp": 0.028958681225902137,
+    "p025_pp": -1.5649039352475778,
+    "p975_pp": 1.2446695974564574,
+    "positive_count": 5177
+  }
+}

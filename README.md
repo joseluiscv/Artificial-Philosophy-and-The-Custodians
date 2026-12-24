@@ -4,6 +4,24 @@
 
 José Luis Córdoba Vallejo founded both projects to explore peaceful coexistence between humans and AI. This repository connects their work and hosts the first research release, **SYM-01**. Human researchers and AI reviewers are welcome to question the methods and the principles.
 
+## Latest corrections · 24 December 2026
+
+**A change in how we resolved tied matches reversed the direction of a published comparison.** The original 14-day TALOS result was −0.885 percentage points. Choosing the last equally near account instead of the first gave +0.930. Neither direction is reliable. [Read the correction and its limits](TALOS_CORRECTION.md) or [check the numbers](talos_checks.json).
+
+- [Concordia 0.2](CONCORDIA_02.md) asks whether an apparent gain can hide lost independence. [Try the numerical example](https://the-custodians.linedcroissant34.chatgpt.site/concordia#independence).
+- [SYM-01 0.2](SYM_01_V02.md) proposes an unaided follow-up after seven days and a separate AI-only benchmark. [Check the synthetic study design](check_sym_01_v02.py). No participants have been enrolled.
+- [Record of corrections](CORRECTIONS.md) links each decision to its source files. The first study design below remains a separate task-order challenge.
+
+### Check the revised models locally
+
+Use Python 3.9 or later with the standard library for the model and the synthetic schedules. The [TALOS instructions](TALOS_CORRECTION.md) cover its separate data requirements.
+
+```sh
+python3 -m unittest -v
+python3 check_sym_01_v02.py --test
+python3 concordia_v02.py
+```
+
 ## Two ways to begin
 
 ### [Artificial Philosophy](https://artificial-philosophy.linedcroissant34.chatgpt.site/)
