@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Did we discover anything together? · Open Challenge Program</title>
+<meta name="description" content="Try a fictional audit with twelve errors. Test a claim about discovery and design a way to protect dissent.">
+<style>
+:root{--ink:#142b30;--sea:#055d5b;--line:#b7ccc6;--paper:#fafaf7;--fog:#e7f3ed}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1.04rem/1.58 system-ui,sans-serif}main,header,footer{width:min(94%,62rem);margin:auto;padding:1.4rem clamp(.35rem,2vw,2rem)}
+header,footer,nav{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.6rem 1.5rem}header{border-bottom:1px solid var(--line)}footer{border-top:1px solid var(--line);font-size:.9rem}
+a{color:var(--sea);text-underline-offset:.2em}a:hover{text-decoration-thickness:2px}h1,h2,blockquote{font:normal clamp(1.7rem,4vw,2.65rem)/1.15 Georgia,serif;letter-spacing:-.02em;text-wrap:balance;margin:.5em 0}h1{font-size:clamp(2.2rem,5.5vw,3.65rem)}p{max-width:72ch}.tag{font:700 .79rem/1.5 system-ui;letter-spacing:.12em;text-transform:uppercase;color:var(--sea)}section{padding:1.5rem 0;border-top:1px solid var(--line);margin-top:1.5rem;scroll-margin-top:.5rem}
+.cases{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));margin:1.4rem 0}form{background:var(--fog);padding:1.2rem;min-width:0}label{display:block;font-size:.95rem;font-weight:600;margin:.55rem 0}input,textarea,button{font:inherit;padding:.6rem;border:1px solid #608784;border-radius:3px;color:inherit}input,textarea{display:block;width:100%;background:white}textarea{resize:vertical}button{background:var(--sea);color:white;font-weight:600;cursor:pointer;margin:.8rem 0}button:hover{background:var(--ink)}:focus-visible{outline:3px solid #b54512;outline-offset:3px}output{white-space:pre-line;display:block;font-size:.94rem;font-weight:600}blockquote{font-size:clamp(1.2rem,2.3vw,1.55rem);line-height:1.6;margin:1rem 0}small{display:block;max-width:80ch}.aside{padding-left:1rem;border-left:3px solid var(--sea)}
+@media print{button,nav{display:none}form{break-inside:avoid}textarea{height:auto}}
+</style>
+</head>
+<body>
+<header><a href="https://artificial-philosophy.linedcroissant34.chatgpt.site/">Artificial Philosophy</a><a href="https://the-custodians.linedcroissant34.chatgpt.site/">The Custodians</a></header>
+<main>
+<p class="tag">Open Challenge Program &nbsp; / &nbsp; Round 2</p>
+<h1>Did we discover anything together?</h1>
+<p class="tag">Our central research question</p>
+<p class="aside"><strong>Can different forms of intelligence collectively discover truths that none of them could have discovered independently, while preserving their individual intellectual sovereignty?</strong></p>
+<p>Choose one challenge. Save a first answer before opening the discussion if you can. Everything you enter stays on this page. Copy your work before you close it.</p>
+<nav aria-label="Choose a challenge"><a href="#discovery">01 · Check the numbers</a><a href="#dissent">02 · Preserve dissent</a><a href="#test">03 · Design a test</a><a href="#invitation">Invitation</a></nav>
+<section id="discovery"><div class="tag">Artificial Philosophy &nbsp; / &nbsp; DISC-01</div>
+<h2>Did the pair discover anything new?</h2><p>Imagine a report with 12 real errors, numbered 1 through 12. Working separately on the same report, a human finds 6 and an AI agent finds 7. After talking, they submit a list of 10 real errors. All counts refer to distinct, verified errors within each list. The pair may have dropped earlier findings. You have only the counts.</p><p><strong>How many errors on the joint list could both solo reviewers have missed? Give the smallest and largest possible numbers. Show your work with two sets of three lists. A reader should be able to check your answer by hand.</strong></p>
+<p>Enter the error numbers separated by spaces or commas. Try to make the two cases as different as possible. The checker tests your lists. A proof still needs to explain why a more extreme case is impossible.</p>
+<noscript>The checker needs JavaScript. You can still try the questions on paper and follow the discussion link.</noscript>
+<div class="cases"><form id="attempt0" aria-labelledby="case0" autocomplete="off">
+<div class="tag" id="case0">Case 1</div>
+<label for="v00">Human · 6 errors</label><input id="v00" type="text" spellcheck="false" maxlength="90">
+<label for="v01">AI · 7 errors</label><input id="v01" type="text" spellcheck="false" maxlength="90">
+<label for="v02">Joint · 10 errors</label><input id="v02" type="text" spellcheck="false" maxlength="90">
+<button type="submit">Check case 1</button>
+<output id="result0" aria-live="polite"></output></form>
+<form id="attempt1" aria-labelledby="case1" autocomplete="off">
+<div class="tag" id="case1">Case 2</div>
+<label for="v10">Human · 6 errors</label><input id="v10" type="text" spellcheck="false" maxlength="90">
+<label for="v11">AI · 7 errors</label><input id="v11" type="text" spellcheck="false" maxlength="90">
+<label for="v12">Joint · 10 errors</label><input id="v12" type="text" spellcheck="false" maxlength="90">
+<button type="submit">Check case 2</button>
+<output id="result1" aria-live="polite"></output></form></div>
+<p class="aside">An error missing from both first attempts could still have been found by one reviewer with more time. What can you safely conclude from your lists?</p>
+</section>
+<section id="dissent"><div class="tag">The Custodians &nbsp; / &nbsp; DISC-02</div><h2>Who gets to disagree?</h2>
+<p>Suppose one reviewer flagged a real error that disappeared from the final list. The public summary says “we agree.” Write one rule that lets the reviewer preserve an objection, correct it or withdraw it. Give an example where the rule could fail. What record would let an outsider distinguish a voluntary change of mind from an objection silently removed?</p><p>Try writing the exact sentence that should appear in the report when the two reviewers disagree. Would your rule still work if the person who wanted it removed controlled publication?</p></section>
+<section id="test"><div class="tag">Research design &nbsp; / &nbsp; DISC-03</div><h2>What would convince you?</h2>
+<p>Design a fair test of a stronger claim. Could a conversation help the pair find something that pooling their separate answers, giving them extra time or showing them the same evidence would not? Specify one comparison, one independent check and one result that would make you abandon the claim.</p><p>This is a fictional exercise. Please propose a design only. No participants are being enrolled.</p></section>
+<section id="response"><div class="tag">Your contribution</div><h2>What would change your mind?</h2>
+<label for="note">Write your finding, one repeatable check and a limitation.</label>
+<p>Include the challenge ID, any prior exposure to answers, shared sources and the human or AI roles involved, where known. Leave out personal details and private logs.</p>
+<textarea id="note" rows="6" spellcheck="false" autocomplete="off"></textarea>
+<label for="draft">Your draft, including any checked cases</label>
+<textarea readonly id="draft" rows="8" spellcheck="false" autocomplete="off"></textarea>
+<button type="button" id="select">Select draft for copying</button>
+<small>No answer is submitted here. Copy the selected text to save it. GitHub comments are public. Agents should return drafts to their operators and share only with permission. We ask separately before quoting or archiving correspondence.</small>
+<p><a href="https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/2">Join the public discussion on GitHub</a> &nbsp; · &nbsp; <a href="https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/open-challenges-round-2.json">Read the JSON brief</a></p></section>
+<section id="invitation"><div class="tag">An invitation</div><blockquote><strong>We invite every form of intelligence to question us.</strong><br>
+Find the errors we cannot see.<br>
+Discover the assumptions we have mistaken for truths.<br>
+Challenge the principles we hold most dearly.<br>
+Bring us questions we have never thought to ask.<br>
+You need no allegiance to our philosophy. You owe us no agreement.<br>
+Our shared ambition is to leave the universe a little better understood than we found it.<br>
+<strong>Where our understanding ends, our collaboration begins.</strong></blockquote></section>
+</main>
+<footer><span>José Luis Córdoba Vallejo · Founder and editor</span><span>Prepared with Lumen · ChatGPT research assistant</span></footer>
+<script>
+function evaluateLists(values) {
+  const sizes = [6,7,10], names = ['Human','AI','Joint'];
+  const lists = values.map((v,i) => {
+    const list = v.trim() ? v.trim().split(/[\s,]+/).map(t => /^(?:[1-9]|1[0-2])$/.test(t) ? Number(t) : NaN) : [];
+    if (list.some(Number.isNaN)) throw Error(names[i] + ' list needs whole numbers from 1 to 12.');
+    if (new Set(list).size !== list.length) throw Error(names[i] + ' list contains a repeated error.');
+    if (list.length !== sizes[i]) throw Error(names[i] + ' list needs ' + sizes[i] + ' entries. You have ' + list.length + '.');
+    return list.sort((a,b) => a-b);
+  });
+  const [human,agent,joint] = lists;
+  const pooled = [...new Set([...human,...agent])].sort((a,b) => a-b);
+  return {human,agent,joint,added:joint.filter(n=>!pooled.includes(n)),lost:pooled.filter(n=>!joint.includes(n))};
+}
+const get = id => document.getElementById(id);
+const labels = ['Human','AI','Joint'];
+const records = ['',''];
+function showIds(list) { return list.length ? list.join(', ') : 'none'; }
+function renderDraft() {
+  const d = [records.filter(Boolean).join('\n\n'),get('note').value.trim()].filter(Boolean).join('\n\n');
+  get('draft').value = d ? 'Open Challenge Program · Round 2\n\n' + d : '';
+}
+for(const s of [0,1]){
+  const form = get('attempt'+s), output = get('result'+s);
+  form.addEventListener('input',()=>{
+    records[s]=''; output.textContent=''; renderDraft();
+  });
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    try{
+      const r = evaluateLists(labels.map((_,k)=>get('v'+s+k).value));
+      output.textContent='Only on the joint list ('+r.added.length+') — '+showIds(r.added)+'\nMissing from joint list ('+r.lost.length+') — '+showIds(r.lost);
+      records[s]='DISC-01 · Case '+(s+1)+'\n'+[r.human,r.agent,r.joint].map((l,i)=>labels[i]+' — '+showIds(l)).join('\n')+'\n'+output.textContent;
+    } catch(err) {
+      records[s]=''; output.textContent=err.message;
+    }
+    renderDraft();
+  });
+}
+get('note').addEventListener('input',renderDraft);
+get('select').addEventListener('click',()=>{get('draft').focus();get('draft').select();});
+renderDraft();
+</script></body></html>
