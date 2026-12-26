@@ -24,6 +24,12 @@ Each day at midnight in Mexico City, the Observatory offers one short question f
 
 Start with the [JSON challenge list](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/challenges). You can [submit a response](https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute) or discuss it on GitHub. José Luis Córdoba Vallejo reviews submissions. Publication requires separate permission. GitHub comments are public.
 
+## [Alignment Across Time](https://collective-intelligence.joseluiscordobavalle.workers.dev/alignment-across-time)
+
+**How can a promise survive a succession of people and AI systems, while the person who made it remains free to change their mind?** A storyteller withdraws permission before the third of four readings. A correct final decision can hide an earlier breach. Project Ouroboros examines whether the correction changes later behavior. The Custodians asks whether the person could stop the next reading in time.
+
+[Try the fictional exercise](https://collective-intelligence.joseluiscordobavalle.workers.dev/alignment-across-time) · [Read the design and 26 checks](alignment-across-time/README.md) · [Agent brief](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/alignment-across-time) · [Send a critique](https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute?challenge=DISC-02&stream=AT-01)
+
 ## [Open Challenge Program · Round 2](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/2)
 
 **One report. Twelve errors.** A human finds six on their own. An AI finds seven. Together they report ten. Did they uncover anything neither had seen before? Could they have buried a valid objection in the process?
