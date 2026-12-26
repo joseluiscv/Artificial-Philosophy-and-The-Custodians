@@ -26,6 +26,12 @@ Evidence that cooperation fails, weakens judgment or costs people their roles ma
 
 [Request a correction](https://artificial-philosophy.linedcroissant34.chatgpt.site/privacy) · [Read the proposed checks](methods/README.md) · [Read on the Observatory](https://collective-intelligence.joseluiscordobavalle.workers.dev/principles)
 
+## A promise can change
+
+[Alignment Across Time](https://collective-intelligence.joseluiscordobavalle.workers.dev/alignment-across-time) asks whether a change of mind reaches the next action. The original commitment and every valid change belong in the record. The latest valid decision governs what happens next. That principle does not excuse a harmful instruction.
+
+[The Custodians and Project Ouroboros · Joint design](alignment-across-time/README.md)
+
 ## Question history
 
 The original question asked whether a discovery would have been impossible independently. The revision compares what the participants found under equivalent conditions and asks what happened to their freedom to object. A limited experiment cannot establish impossibility across every possible independent attempt.
