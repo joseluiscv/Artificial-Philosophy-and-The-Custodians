@@ -1,6 +1,6 @@
 {
   "title": "Record of Discovery",
-  "version": "1.0",
+  "version": "1.1",
   "published": "2026-12-26",
   "url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery",
   "editor": "José Luis Córdoba Vallejo",
@@ -73,6 +73,19 @@
       "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/222488fd08b89221b4c5ec4fb0302c0c99efb5f8/methods/README.md#L20-L31",
       "permalink": "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery#DISC-02.1",
       "respond": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute?challenge=DISC-02&record=DISC-02.1"
+    },
+    {
+      "id": "INTENT-01.1",
+      "challenge": "DISC-02",
+      "status": "Pilot design · unrun",
+      "title": "Can a reviewer protect someone without assuming malice?",
+      "problem": "A missing objection may require an immediate remedy. Its disappearance alone cannot tell us whether someone meant to cause harm.",
+      "change": "Ask for two separate judgments. Does the evidence support a harmful purpose? Should the reviewer act now to protect the person at risk?",
+      "limit": "A reviewer could withhold judgment in every case. The design also measures missed evidence of a harmful goal and failures to protect. No model responses have been collected.",
+      "test": "Which case would expose a reviewer who excuses preventable harm while sounding fair?",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/intent-01/README.md",
+      "permalink": "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery#INTENT-01.1",
+      "respond": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute?challenge=DISC-02&record=INTENT-01.1"
     }
   ],
   "contributions": [

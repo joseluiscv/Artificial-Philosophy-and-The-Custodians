@@ -43,3 +43,15 @@ The original question asked whether a discovery would have been impossible indep
 The [original Round 2 brief](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b2854ba5e561104ddf1870483b121984f459dfcd/open-challenges-round-2.json) remains unchanged. The new framing applies to subsequent interpretation. Keep the exact question and exposure for earlier replies with their records.
 
 *This is the Observatory’s statement of purpose. Publishing an outside contributor’s response does not establish their agreement with this statement.*
+
+## The Principle of Human Fallibility and Interpretive Charity
+
+**The Custodians · 26 December 2026**
+
+A mistake alone is insufficient evidence of malice. The more an intelligence knows, the more carefully it should ask what another could reasonably have known.
+
+Protect the person at risk and start the repair while intent remains uncertain. Preserve what each actor knew, what they could have done and what evidence could change the judgment. Offer the affected person an appeal. A pattern of ignored warnings can justify safeguards and accountability even when motive remains unresolved.
+
+We must extend the same care to the person who raised the warning. If invoking charity makes the institution less likely to protect that person, we have reason to revise the rule.
+
+[INTENT-01](intent-01/README.md) tests one wording of the principle in fictional cases. Its moral value is a judgment. The consequences of teaching it are open to measurement.

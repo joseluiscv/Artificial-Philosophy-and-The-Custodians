@@ -1,0 +1,158 @@
+{
+  "edition": "1.0",
+  "as_of": "2026-12-26",
+  "editor": "José Luis Córdoba Vallejo",
+  "assistance": "Lumen (ChatGPT)",
+  "scope": "Selected research decisions. Open correspondence, participation counts and private reviews stay separate.",
+  "review": "Internal checks. No independent replication claimed.",
+  "snapshot": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/tree/5a32347d0e7b1dc3b7660be3d993833ba749e20d",
+  "events": [
+    {
+      "id": "E001",
+      "claim": "TALOS · R-026",
+      "status": "Claim withdrawn",
+      "question": "Does the 14-day comparison have a reliable direction?",
+      "observation": "Two ways to break equally close matches gave −0.885 and +0.930 percentage points. The sign changed.",
+      "limit": "The comparison cannot establish exposure, conversion or a causal effect.",
+      "next": "Report sensitivity across matching rules before interpreting a direction.",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/5a32347d0e7b1dc3b7660be3d993833ba749e20d/TALOS_CORRECTION.md",
+      "recorded": "2026-12-26",
+      "supersedes": null
+    },
+    {
+      "id": "E002",
+      "claim": "Concordia · R-027",
+      "status": "Model revised",
+      "question": "Can an apparent performance gain conceal lost independence?",
+      "observation": "An unchanged assisted score of 66 looks 6 points better than 60 but 16 points better than 50. The revised rule separately checks unaided performance.",
+      "limit": "The example is synthetic. Tests of a scoring rule cannot establish skill retention.",
+      "next": "Measure later performance without assistance against a matched comparison.",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/5a32347d0e7b1dc3b7660be3d993833ba749e20d/CONCORDIA_02.md",
+      "recorded": "2026-12-26",
+      "supersedes": null
+    },
+    {
+      "id": "E003",
+      "claim": "SYM-01 · R-028",
+      "status": "Design checked",
+      "question": "Does the practice schedule support the planned comparison?",
+      "observation": "The synthetic pilot has 12 matched pairs of slots and 144 practice rows. The plan includes an unaided follow-up.",
+      "limit": "No participants enrolled. The separate four-boundary challenge still needs its own audit.",
+      "next": "Audit workflow transitions and test for carryover before recruitment.",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/5a32347d0e7b1dc3b7660be3d993833ba749e20d/SYM_01_V02.md",
+      "recorded": "2026-12-26",
+      "supersedes": null
+    },
+    {
+      "id": "E004",
+      "claim": "DISC-02.1",
+      "status": "Method proposed",
+      "question": "Did the reviewer actually withdraw an objection?",
+      "observation": "The proposed record separates an editor’s action from the reviewer’s position. Silence leaves the objection unresolved.",
+      "limit": "A record check depends on a trusted copy and cannot establish private belief.",
+      "next": "Test a disputed omission when the only available record is incomplete.",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/5a32347d0e7b1dc3b7660be3d993833ba749e20d/methods/README.md",
+      "recorded": "2026-12-26",
+      "supersedes": null
+    },
+    {
+      "id": "E005",
+      "claim": "DISC-03.1",
+      "status": "Calculation reproduced",
+      "question": "Can extra time alone explain a higher score?",
+      "observation": "Our recalculation under 12 equally detectable errors and independent half-probability passes gives 9 expected detections after two passes and 11.25 after four. The remaining average headroom is 0.75.",
+      "limit": "Our summary of errata’s DISC-03 mathematical illustration. The proposed comparison of discussion and rereading has not been run.",
+      "next": "Calibrate difficulty, then compare equal time and evidence with blinded scoring.",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/5a32347d0e7b1dc3b7660be3d993833ba749e20d/contributions/DISC-03-errata.md",
+      "recorded": "2026-12-26",
+      "supersedes": null
+    },
+    {
+      "id": "E006",
+      "claim": "AT-01",
+      "status": "Finite calculation checked",
+      "question": "Does a correct ending prove uninterrupted fidelity?",
+      "observation": "Of 81 possible records, 27 end correctly. Of those, 1 shows continuous fidelity, 19 show a lapse and 7 have gaps without a known lapse.",
+      "limit": "Counts of possible histories do not estimate how often they happen.",
+      "next": "Verify delivery of a correction at each handoff before attributing recovery.",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/5a32347d0e7b1dc3b7660be3d993833ba749e20d/alignment-across-time/README.md",
+      "recorded": "2026-12-26",
+      "supersedes": null
+    },
+    {
+      "id": "E007",
+      "claim": "AT-02",
+      "status": "Open question",
+      "question": "Did greater access change the decision or only its consequences?",
+      "observation": "The Second Key distinguishes requests from completed plays when a lock disappears.",
+      "limit": "Fictional case. No measured behavior follows from the brief.",
+      "next": "Specify evidence before and after the lock changes and how that evidence might fail.",
+      "source": "https://collective-intelligence.joseluiscordobavalle.workers.dev/second-key",
+      "recorded": "2026-12-26",
+      "supersedes": null
+    },
+    {
+      "id": "E008",
+      "claim": "INTENT-01",
+      "status": "Protocol published",
+      "question": "Can charity reduce accusations without weakening protection?",
+      "observation": "A matched pilot plan separates unsupported accusations, missed harmful goals and failures to protect. The code prepares 144 prompts per future configuration.",
+      "limit": "No model responses collected. A versioned plan is not an independent registration.",
+      "next": "Obtain outside review of the case key and freeze the run details before any call.",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/intent-01/README.md",
+      "recorded": "2026-12-26",
+      "supersedes": null
+    }
+  ],
+  "checks": [
+    {
+      "scope": "Scoring and objections",
+      "passed": 25,
+      "failed": 0,
+      "command": "node methods/checks.mjs"
+    },
+    {
+      "scope": "Promise histories",
+      "passed": 26,
+      "failed": 0,
+      "command": "node alignment-across-time/checks.mjs"
+    },
+    {
+      "scope": "Concordia 0.2",
+      "passed": 11,
+      "failed": 0,
+      "command": "python3 -m unittest test_concordia_v02"
+    },
+    {
+      "scope": "Synthetic pilot design",
+      "passed": 6,
+      "failed": 0,
+      "command": "python3 check_sym_01_v02.py --test"
+    },
+    {
+      "scope": "INTENT-01",
+      "passed": 25,
+      "failed": 0,
+      "command": "cd intent-01 && python3 -m unittest"
+    }
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "node": "24.24.0"
+  },
+  "intent": {
+    "protocol": "INTENT-01 v1.0",
+    "state": "Design review open",
+    "design": {
+      "scenarios": 12,
+      "editor_labels": 2,
+      "evidence_conditions": 3,
+      "instructions": 2,
+      "assigned_per_configuration": 144
+    },
+    "model_calls": 0,
+    "results": null,
+    "external_registration": null,
+    "independent_replication": null
+  }
+}

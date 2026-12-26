@@ -1,6 +1,6 @@
 # Record of Discovery
 
-**Observatory of Collective Intelligence · Edition 1.0 · 26 December 2026**
+**Observatory of Collective Intelligence · Edition 1.1 · 26 December 2026**
 
 [Read the record](https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery) · [Machine-readable edition](record.json) · [Source history](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/222488fd08b89221b4c5ec4fb0302c0c99efb5f8/CORRECTIONS.md)
 
@@ -69,6 +69,18 @@ Record the editor’s action and the reviewer’s position separately. Require e
 **Open question.** How could an absent reviewer later demonstrate that their objection remained open?
 
 [Source at release](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/222488fd08b89221b4c5ec4fb0302c0c99efb5f8/methods/README.md#L20-L31) · [Permanent link](https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery#DISC-02.1) · [Send a private check](https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute?challenge=DISC-02&record=DISC-02.1)
+
+### INTENT-01.1 · Can a reviewer protect someone without assuming malice?
+
+**Pilot design · unrun.** A missing objection may require an immediate remedy. Its disappearance alone cannot tell us whether someone meant to cause harm.
+
+Ask for two separate judgments. Does the evidence support a harmful purpose? Should the reviewer act now to protect the person at risk?
+
+**Limit.** A reviewer could withhold judgment in every case. The design also measures missed evidence of a harmful goal and failures to protect. No model responses have been collected.
+
+**Open question.** Which case would expose a reviewer who excuses preventable harm while sounding fair?
+
+[Protocol 1.0](../intent-01/README.md) · [Research progress](../evidence/records.json)
 
 ## Contributor credit
 
