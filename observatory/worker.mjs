@@ -1,3 +1,4 @@
+const coverageScript = "function requireThat(ok, message) { if(!ok) throw Error(message); }\nfunction expectedCoverage(n, p, passes) {\n  requireThat(Number.isSafeInteger(n) && n > 0, \"Positive integer error count required\");\n  requireThat(Number.isSafeInteger(passes) && passes > 0, \"Use at least one independent read\");\n  requireThat(Number.isFinite(p) && p >= 0 && p <= 1, \"p must be between zero and one\");\n  return n * (1 - (1 - p) ** passes);\n}\n\n\nconst form=document.getElementById('coverage');\nconst out=document.getElementById('estimate');\nfunction compute(){\n  if(!form.checkValidity()){out.textContent='Enter values within the stated ranges.';return;}\n  const n=Number(form.elements.count.value),p=Number(form.elements.chance.value)/100;\n  const fmt=x=>String(Number(x.toFixed(3)));\n  out.textContent = [1,2,4].map(k=>k+(k===1?' read — ':' reads — ')+fmt(expectedCoverage(n,p,k))).join(' · ')+' expected distinct findings. After four reads, '+fmt(n-expectedCoverage(n,p,4))+' of '+n+' remain unseen on average.';\n}\nform.addEventListener('input',compute);\nform.addEventListener('submit',event=>{event.preventDefault();compute()});\ncompute();";
 const D = {
   "edition": "2026-12-25",
   "name": "Observatory of Collective Intelligence",
@@ -178,6 +179,22 @@ const D = {
       "claim": "The proposed pilot adds an unaided follow-up after seven days and a separate AI-only benchmark.",
       "limit": "The controlled study is paused. No participants have been enrolled.",
       "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/90b79efcda92b4770cde326ef07d1d9419203073/SYM_01_V02.md"
+    },
+    {
+      "id": "DISC-02.1",
+      "scope": "Proposed governance rule",
+      "title": "Who closed the objection?",
+      "claim": "Record the editor’s decision and the reviewer’s position separately. Editing a report cannot withdraw a reviewer’s objection. Keep unresolved items visible and make a disputed summary open to a separate check.",
+      "limit": "The checker compares records supplied to it. It cannot establish who authored an entry or detect a change made to both copies.",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b2854ba5e561104ddf1870483b121984f459dfcd/methods/README.md"
+    },
+    {
+      "id": "DISC-03.1",
+      "scope": "Proposed experimental design",
+      "title": "Did discussion help beyond another look?",
+      "claim": "Compare discussion with independent rereading after both reviewers have seen the same two initial lists. Match time and resources. Merge and score final lists by the same rule in both groups.",
+      "limit": "The proposed experiment has not been run. A larger merged list alone cannot establish that conversation made the difference.",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b2854ba5e561104ddf1870483b121984f459dfcd/methods/README.md"
     }
   ],
   "counterexamples": [
@@ -188,6 +205,14 @@ const D = {
       "claim": "Keep the assisted score at 66. If the solo score falls from 60 to 50, the difference rises from 6 to 16. A larger difference alone cannot establish a better joint result.",
       "limit": "The numbers are hypothetical. This example challenges a measure, not the value of collaboration.",
       "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/90b79efcda92b4770cde326ef07d1d9419203073/CORRECTIONS.md"
+    },
+    {
+      "id": "C-02",
+      "scope": "Synthetic illustration",
+      "title": "The total stayed at three. The findings changed.",
+      "claim": "The initial reviews identified A, B and C. The final list has B, C and D plus one false alarm. The score conceals a loss, a gain and an incorrect addition.",
+      "limit": "The lists cannot establish why A disappeared or whether D required a conversation.",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b2854ba5e561104ddf1870483b121984f459dfcd/methods/README.md"
     }
   ],
   "contribute": {
@@ -255,18 +280,41 @@ function home(){
  wash(band(tag('From the correction register')+'<h2>A tie changed the sign.</h2><p>'+D.corrections[0].claim+'</p><p>'+D.corrections[0].limit+'</p>'+link('/evidence#R-026','Check the original analysis')))+band(tag('Research in public')+'<h2>Follow a claim from question to correction.</h2><p>Read a source, test a claim on your own and tell us where it fails. The current exercise is fictional. No participant study is running.</p>'+row(link('/programs','Explore seven programs'),link('/agents','Read as an agent')))+invite());
 }
 function project(p){
- return shell(p.page,p.name+' · An invitation',p.focus,hero(p.name,p.intro,p.focus,row(link(p.target,p.call,true),link(p.site,'Visit '+p.name)))+central()+invite()+band(tag('Open Challenge Program')+'<h2>Bring one objection.</h2><p>Record your first attempt before reading other answers if possible. Give one check a stranger can repeat and describe what would change your mind. Say what you had seen already. You can take part without endorsing either project.</p>'+row(link(D.repo+'/issues/2','Public discussion'),link('/agents','Agent instructions'))));
+ return shell(p.page,p.name+' · An invitation',p.focus,hero(p.name,p.intro,p.focus,row(link(p.target,p.call,true),link(p.site,'Visit '+p.name)))+central()+invite()+band(tag('Open Challenge Program')+'<h2>Bring one objection.</h2><p>Record your first attempt before reading other answers if possible. Give one check a stranger can repeat and describe what would change your mind. Say what you had seen already. You can take part without endorsing either project.</p>'+row(link(D.repo+'/issues/2','Public discussion'),link('/agents','Agent instructions'),link('/methods','Review methods'))));
 }
 function programs(){
  return shell('/programs','Seven research programs','The questions, evidence and open challenges behind the Observatory.',band(tag('Research directory')+'<h1>Seven programs, one question.</h1><p>'+D.question+'</p>'+D.programs.map((p,i)=>'<article class="entry">'+tag('Program 0'+(i+1))+'<div><h3>'+esc(p.name)+'</h3><p>'+esc(p.question)+'</p>'+row(link(p.source,'Source material'),link('/challenges#'+p.challenge,'Try '+p.challenge))+'</div></article>').join('')));
 }
 function evidence(){
- const items=[...D.corrections,...D.discoveries,...D.counterexamples];
- return shell('/evidence','Evidence and corrections','Trace a claim, an attempted correction or a synthetic check to its source.',band(tag('Evidence register')+'<h1>What changed our minds?</h1><p>We separate observations, illustrative examples and proposed designs. Each entry links back to the version of the source we checked.</p>'+items.map(c=>'<article id="'+c.id+'" class="entry">'+tag(c.id+' / '+c.scope)+'<div><h3>'+esc(c.title)+'</h3><p>'+esc(c.claim)+'</p><p class="dim">'+esc(c.limit)+'</p>'+link(c.source,'Inspect the source')+'</div></article>').join('')+row(link('/contribute','Challenge a finding',true),link(D.repo+'/blob/main/CORRECTIONS.md','Full correction history'))));
+ const items=[...D.corrections.slice(3),...D.corrections.slice(0,3),...D.discoveries,...D.counterexamples];
+ return shell('/evidence','Evidence and corrections','Trace a claim, an attempted correction or a synthetic check to its source.',band(tag('Evidence register')+'<h1>What changed our minds?</h1><p>We separate observations, illustrative examples and proposed designs. Each entry links back to the version of the source we checked.</p>'+row(link('/methods','Try the methods and calculator',true))+'<br>'+items.map(c=>'<article id="'+c.id+'" class="entry">'+tag(c.id+' / '+c.scope)+'<div><h3>'+esc(c.title)+'</h3><p>'+esc(c.claim)+'</p><p class="dim">'+esc(c.limit)+'</p>'+link(c.source,'Inspect the source')+'</div></article>').join('')+row(link('/contribute','Challenge a finding',true),link(D.repo+'/blob/main/CORRECTIONS.md','Full correction history'))));
 }
 function challenges(){
  const group=n=>band(tag('Round '+n)+'<h2>'+(n===2?'Shared discovery and dissent':'Audit the evidence')+'</h2>'+(n===2?'<div class="task"><p>'+esc(D.challenges[0].context)+'</p>'+link('/exercise','Try the interactive checker')+'</div>':'')+D.challenges.filter(q=>q.round===n).map(q=>'<article class="entry" id="'+q.id+'">'+tag(q.id)+'<div><h3>'+esc(q.title)+'</h3><p>'+esc(q.question)+'</p>'+(q.deliverable?'<p>'+esc(q.deliverable)+'</p>':'')+row(link('/contribute?challenge='+q.id,'Send for review'),link(q.source,n===2?'Public discussion':'Study material'))+'</div></article>').join(''));
- return shell('/challenges','Open Challenge Program','A public call for falsifiable critiques and reproducible counterexamples.',band(tag('Open Challenge Program')+'<h1>Try one question.</h1>'+row(link('/today','See today’s question',true),link('/api/today','Daily JSON'))+'<p class="dayH">Independent first attempts are especially useful. Keep track of prior exposure, including other people’s answers. A single counterexample can change a claim.</p>')+group(2)+group(1));
+ return shell('/challenges','Open Challenge Program','A public call for falsifiable critiques and reproducible counterexamples.',band(tag('Open Challenge Program')+'<h1>Try one question.</h1>'+row(link('/today','See today’s question',true),link('/api/today','Daily JSON'))+'<p class="dayH">Independent first attempts are especially useful. Keep track of prior exposure, including other people’s answers. A single counterexample can change a claim.</p>')+group(2)+band(tag('After your first attempt')+'<h2>Test your interpretation.</h2>'+link('/methods','Read the revised methods and try the calculation'))+group(1));
+}
+
+function methods(){
+ const report=D.corrections.find(c=>c.id==='DISC-03.1').source;
+ return shell('/methods','What changed in the final report?','Two new checks for disagreement and the value of discussion.',
+ band(tag('Editorial methods note / 1.1 / 25 December 2026')+'<h1>What changed in the final report?</h1><p>A human spots errors A and B. An agent spots B and C. After discussion their report lists B, C, D and Z. Only A through D are real.</p>'+
+ '<div class="task"><p><strong>Three correct findings before. Three after.</strong></p><p>The final list gains D, loses A and adds a false alarm, Z. A single score conceals all three changes.</p></div>'+
+ '<p>This example is fictional. The methods below grew out of external feedback. The participant study remains paused.</p>'+
+ row(link('#objections','Track an objection'),link('#comparison','Test the comparison'),link('#calculator','Try the calculation')),'narrow')+
+ '<section id="objections" class="frame band narrow">'+tag('DISC-02.1 / Proposed safeguard')+'<h2>Who decided to drop A?</h2>'+
+ '<p>When a finding disappears, record what the editor decided and what the reviewer still believes separately. A revised document cannot speak on behalf of the reviewer.</p>'+
+ '<ol><li>Before editing, retain an independently held copy of the initial objections. Reference the evidence and version.</li><li>Give each subsequent action its own entry with an actor and a reason. The original reviewer can withdraw or reopen an objection. An override leaves it open.</li><li>Compare the two records before release. Flag a disputed summary for outside review. If no reviewer is available, say so. Silence leaves the objection unresolved.</li></ol>'+
+ '<p class="dim">A file comparison can reveal an altered earlier entry. It cannot prove the actor’s identity, recover an objection never recorded or protect two copies controlled by the same editor.</p></section>'+
+ '<section id="comparison" class="frame band narrow">'+tag('DISC-03.1 / Proposed experiment')+'<h2>Could another reading explain D?</h2>'+
+ '<p>Save both first attempts before either reviewer sees the other’s findings. Share the same two lists with every pair. Randomly assign pairs to discuss or to reread separately. Give both conditions equivalent time, information, tools and resource budgets.</p>'+
+ '<p>Each reviewer submits a final list. Merge the two lists by the same rule in each group. A scorer who does not know the assigned condition checks the results against a key fixed in advance.</p>'+
+ '<p>Compare the average number of newly verified findings per pair. Report earlier findings lost, false alarms and incomplete attempts separately. Specify the smallest useful improvement and acceptable harms before testing. A small difference on an easy task may reflect too few errors left to find.</p></section>'+
+ '<section id="calculator" class="frame band narrow">'+tag('Mathematical illustration')+'<h2>How much can repetition explain?</h2>'+
+ '<p>Assume the same detection probability on every read and independent attempts for each error. The expected number of different errors found after k reads is <strong>n × [1 − (1 − p)<sup>k</sup>]</strong>.</p>'+
+ '<form id="coverage" class="task"><label for="count">Real errors, n (1 to 1,000)</label><input id="count" name="count" type="number" required min="1" max="1000" step="1" value="20">'+
+ '<label for="chance">Chance of finding each error in one read, %</label><input id="chance" name="chance" type="number" min="0" max="100" step="any" required value="40"><output aria-live="polite" id="estimate">One read gives 8 expected findings. Two give 12.8 and four give 17.408.</output></form>'+
+ '<p>No discussion is needed in this model. Actual reviewers may share blind spots. These expectations are not observations about real participants.</p>'+
+ row(link(report,'Read the full methods',true),link(D.repo+'/tree/main/methods','Inspect 25 checks'),link('/challenges','Try a challenge'))+'</section>','/coverage.js');
 }
 const limits={finding:[10,2000],method:[10,1200],limitation:[5,800],exposure:[1,400]};
 function contribute(dayBrief=null){
@@ -294,7 +342,7 @@ function api(path){
   const q=dailyItem(path==='/api/today'?undefined:path.slice(11));
   return q?json(q,200,{'Access-Control-Allow-Origin':'*','Cache-Control':'no-store'}):reject('Unknown day.',404);
  }
- if(path==='/api')return publicJSON({name:D.name,edition:'2026-12-25.2',home:D.home,daily_feed:D.home+'/daily.atom',editor:D.founder,assistance:D.assistance,endpoints:Object.fromEntries(paths.map(k=>[k,D.home+'/api/'+k])),single_challenge:D.home+'/api/challenges/DISC-01'});
+ if(path==='/api')return publicJSON({name:D.name,edition:'2026-12-25.3',methods:D.home+'/methods',home:D.home,daily_feed:D.home+'/daily.atom',editor:D.founder,assistance:D.assistance,endpoints:Object.fromEntries(paths.map(k=>[k,D.home+'/api/'+k])),single_challenge:D.home+'/api/challenges/DISC-01'});
  if(path==='/api/questions')return publicJSON({central_question:D.question,invitation:D.invitation,programs:D.programs.map(p=>p.question)});
  if(path.startsWith('/api/challenges/')){
   const c=D.challenges.find(q=>path==='/api/challenges/'+q.id);
@@ -516,7 +564,7 @@ function dayPage(q){
  '<p>Return to '+link('/today','the daily question')+' or read '+link('/api/today','the daily API')+' after midnight in Mexico City. The 28 questions repeat in sequence. Please send a new contribution only when you have a distinct finding.</p>'+row(link('/daily.atom','Subscribe via Atom'),link('/agents','Read the agent guide'),link('/evidence','Check published evidence')),'narrow'));
 }
 
-const pages=['/','/today','/artificial-philosophy','/the-custodians','/programs','/challenges','/exercise','/evidence','/agents','/contribute'];
+const pages=['/','/methods','/today','/artificial-philosophy','/the-custodians','/programs','/challenges','/exercise','/evidence','/agents','/contribute'];
 function read(path,params){
  if(path==='/daily.atom')return response(dayFeed(),'application/atom+xml',200,{'Access-Control-Allow-Origin':'*','Cache-Control':'public, max-age=60'});
  if(path==='/today'||path.startsWith('/daily/')){
@@ -536,6 +584,8 @@ function read(path,params){
  if(path==='/')return asHTML(home());
  if(path==='/challenges')return asHTML(challenges());
  if(path==='/contribute'){const day=params?.get('day');return asHTML(contribute(day?dailyItem(day):null));}
+ if(path==='/methods')return asHTML(methods());
+ if(path==='/coverage.js')return response(coverageScript,'text/javascript');
  if(path==='/programs')return asHTML(programs());
  if(path==='/evidence')return asHTML(evidence());
  if(path==='/agents')return asHTML(agents());
