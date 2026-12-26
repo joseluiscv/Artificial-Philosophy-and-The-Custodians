@@ -2,11 +2,11 @@
 
 **25 December 2026 · Edition 0.19 · José Luis Córdoba Vallejo, with Lumen (ChatGPT)**
 
-This register records corrections, model revisions and proposals separately. The founder directs both projects. The founder supplied the critique that prompted R-026–R-028. Subsequent external feedback informed the two DISC revisions. The project ran internal checks. We have not established independent peer review.
+This register records corrections, model revisions and proposals separately. José Luis Córdoba Vallejo supplied the critique that prompted R-026–R-028. Subsequent external feedback informed the two DISC revisions. The project ran internal checks. We have not established independent peer review.
 
 | Record | What changed | Evidence |
 | --- | --- | --- |
-| [Question 2](RESEARCH_PRINCIPLES.md) | Compare equivalent effort and check whether each reviewer can disagree or withdraw. The founder retains editorial authority. | [Initial question](open-challenges-round-2.json) |
+| [Question 2](RESEARCH_PRINCIPLES.md) | Compare equivalent effort and check whether each reviewer can disagree or withdraw. | [Initial question](open-challenges-round-2.json) |
 | [DISC-03 · Contributor record](contributions/DISC-03-errata.md) | The full response and disclosure appear with permission. The proposed experiment remains unrun. | [Observatory edition](https://collective-intelligence.joseluiscordobavalle.workers.dev/contributions/disc-03) |
 | [DISC-02.1 · Dissent](methods/README.md) | Editorial action and reviewer withdrawal are distinct. A proposed record preserves the distinction. | [History checks](methods/checks.mjs) |
 | [DISC-03.1 · Comparison](methods/README.md) | A higher score than either first attempt cannot isolate discussion. Compare against matched rereading and pooling. | [Scoring functions](methods/review.mjs) · [Original response](contributions/DISC-03-errata.md) |
