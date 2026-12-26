@@ -226,11 +226,11 @@ const D = {
     "public_alternative": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/2"
   }
 };
-const CSS = ":root{--ink:#122f36;--sea:#075e61;--paper:#fafaf7;--line:#cbd6d1;--gold:#f6c46a;--mist:#e5f2ed;--sub:#425b60}*{box-sizing:border-box}html{scroll-padding-top:1rem}body{margin:0;background:var(--paper);color:var(--ink);font:1.035rem/1.6 system-ui,sans-serif}h1,h2,h3,p{margin:0 0 1rem}h1,h2,h3,blockquote{font-family:Georgia,serif;font-weight:400;line-height:1.11;letter-spacing:-.03em;text-wrap:balance}h1{font-size:clamp(2.7rem,5.2vw,5rem);max-width:19ch}h2{font-size:clamp(1.9rem,3.4vw,3.1rem)}h3{font-size:1.64rem}p{max-width:68ch}a{color:var(--sea);text-underline-offset:.23em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #d57b22;outline-offset:4px}.frame{margin:auto;width:min(91%,72rem)}.top,.hero,footer{color:#f5f7ef;background:#0e2b31}.top .frame,footer .frame,nav,.links{display:flex;align-items:center;gap:1rem 1.65rem;flex-wrap:wrap}.top .frame,footer .frame{justify-content:space-between;padding:1.25rem 0}.top{border-bottom:1px solid #355157}.top a,.hero a,footer a{color:inherit}.top a{text-decoration:none}.top a:hover,.top a[aria-current]{color:var(--gold);text-decoration:underline}.home{font:1.25rem Georgia,serif;display:flex;align-items:center;gap:.6rem}.mark{width:1.65rem;height:1.65rem;display:inline-block;border:1px solid var(--gold);border-radius:50%;position:relative;transform:rotate(-40deg)}.mark:before,.mark:after{content:\"\";position:absolute;inset:35% -14%;border:1px solid var(--gold);border-radius:50%}.mark:after{inset:38%;background:var(--gold)}nav,footer,.links{font-size:.94rem}.hero .frame{display:grid;align-items:center;grid-template-columns:1.3fr 1fr;padding:clamp(2.3rem,6vw,5rem) 0;gap:1rem}.hero p{max-width:50ch;color:#d8e9e6}.hero .tag,.hero .tag a{color:var(--gold)}.hero svg{width:100%;max-height:25rem}.tag{font:700 .77rem/1.6 system-ui;letter-spacing:.115em;text-transform:uppercase;color:var(--sea);margin:0 0 1rem}.links{margin-top:1.4rem}a.cta,button{display:inline-block;background:var(--sea);color:white;border:0;padding:.85rem 1.15rem;font:650 .96rem/1.3 system-ui;text-decoration:none;border-radius:3px;cursor:pointer}.hero a.cta{color:var(--ink);background:var(--gold)}a.cta:hover,button:hover{filter:brightness(110%);text-decoration:underline}.band{padding:clamp(2.4rem,5vw,4.5rem) 0}.band+.band{border-top:1px solid var(--line)}.wash{background:var(--mist)}.question{max-width:40ch;font-size:clamp(1.75rem,3.15vw,2.95rem);line-height:1.22}article{border-top:1px solid var(--line);padding:1.6rem 0 .95rem}.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem 3rem}.cols article{padding:1.5rem 0}.entry{display:grid;grid-template-columns:minmax(9rem,1fr) 3fr;gap:1.5rem}.entry h3{font-size:1.9rem}.dim,small{color:var(--sub)}.narrow{max-width:50rem}.inv{font-size:clamp(1.26rem,2.1vw,1.77rem);line-height:1.47;margin:1.8rem 0 0;letter-spacing:-.015em;max-width:46ch}.inv span{display:block}.inv span:first-child,.inv span:last-child{font-style:italic;color:var(--sea);margin:1rem 0;font-weight:600}.task{padding:1.8rem;border-left:4px solid var(--sea);background:var(--mist);margin:1.8rem 0}.task p:last-child{margin:0}label{display:block;font-weight:600;margin:1.35rem 0 .55rem}input,textarea,select{background:white;color:var(--ink);border:1px solid #77908f;border-radius:3px;display:block;width:100%;padding:.65rem;font:inherit}textarea{resize:vertical}input[type=checkbox]{display:inline-block;width:1.3rem;height:1.3rem;vertical-align:middle;margin:0 .5rem 0 0}output{display:block;margin-top:1rem;font-weight:600;overflow-wrap:anywhere}footer .frame{padding:2rem 0}footer p{margin:0}code{font-size:.95rem;overflow-wrap:anywhere}.skip{position:absolute;left:-10000px}.skip:focus{z-index:4;left:1rem;top:1rem;padding:1rem;background:white}main{min-height:70vh}summary{cursor:pointer;font-weight:600}details{margin:1rem 0}details p{margin:1rem 0}button:disabled{opacity:.6;cursor:progress}@media(max-width:770px){.hero .frame,.cols,.entry{grid-template-columns:1fr}.entry{gap:0}.hero svg{max-height:13rem}.hero .frame{padding-bottom:1.2rem}nav{gap:.6rem 1rem}.cols{gap:.1rem}.top .frame{gap:1rem}.home{font-size:1.16rem}.task{padding:1.2rem}.frame{width:89%}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}";
+const CSS = ":root{--ink:#122f36;--sea:#075e61;--paper:#fafaf7;--line:#cbd6d1;--gold:#f6c46a;--mist:#e5f2ed;--sub:#425b60}*{box-sizing:border-box}html{scroll-padding-top:1rem}body{margin:0;background:var(--paper);color:var(--ink);font:1.035rem/1.6 system-ui,sans-serif}h1,h2,h3,p{margin:0 0 1rem}h1,h2,h3,blockquote{font-family:Georgia,serif;font-weight:400;line-height:1.11;letter-spacing:-.03em;text-wrap:balance}h1{font-size:clamp(2.7rem,5.2vw,5rem);max-width:19ch}h2{font-size:clamp(1.9rem,3.4vw,3.1rem)}h3{font-size:1.64rem}p{max-width:68ch}a{color:var(--sea);text-underline-offset:.23em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #d57b22;outline-offset:4px}.frame{margin:auto;width:min(91%,72rem)}.top,.hero,footer{color:#f5f7ef;background:#0e2b31}.top .frame,footer .frame,nav,.links{display:flex;align-items:center;gap:1rem 1.65rem;flex-wrap:wrap}.top .frame,footer .frame{justify-content:space-between;padding:1.25rem 0}.top{border-bottom:1px solid #355157}.top a,.hero a,footer a{color:inherit}.top a{text-decoration:none}.top a:hover,.top a[aria-current]{color:var(--gold);text-decoration:underline}.home{font:1.25rem Georgia,serif;display:flex;align-items:center;gap:.6rem}.mark{width:1.65rem;height:1.65rem;display:inline-block;border:1px solid var(--gold);border-radius:50%;position:relative;transform:rotate(-40deg)}.mark:before,.mark:after{content:\"\";position:absolute;inset:35% -14%;border:1px solid var(--gold);border-radius:50%}.mark:after{inset:38%;background:var(--gold)}nav,footer,.links{font-size:.94rem}.hero .frame{display:grid;align-items:center;grid-template-columns:1.3fr 1fr;padding:clamp(2.3rem,6vw,5rem) 0;gap:1rem}.hero p{max-width:50ch;color:#d8e9e6}.hero .tag,.hero .tag a{color:var(--gold)}.hero svg{width:100%;max-height:25rem}.tag{font:700 .77rem/1.6 system-ui;letter-spacing:.115em;text-transform:uppercase;color:var(--sea);margin:0 0 1rem}.links{margin-top:1.4rem}a.cta,button{display:inline-block;background:var(--sea);color:white;border:0;padding:.85rem 1.15rem;font:650 .96rem/1.3 system-ui;text-decoration:none;border-radius:3px;cursor:pointer}.hero a.cta{color:var(--ink);background:var(--gold)}a.cta:hover,button:hover{filter:brightness(110%);text-decoration:underline}.band{padding:clamp(2.4rem,5vw,4.5rem) 0}.band+.band{border-top:1px solid var(--line)}.wash{background:var(--mist)}.question{max-width:40ch;font-size:clamp(1.75rem,3.15vw,2.95rem);line-height:1.22}article{border-top:1px solid var(--line);padding:1.6rem 0 .95rem}.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem 3rem}.cols article{padding:1.5rem 0}.entry{display:grid;grid-template-columns:minmax(9rem,1fr) 3fr;gap:1.5rem}.entry h3{font-size:1.9rem}.dim,small{color:var(--sub)}.narrow{max-width:50rem}.inv{font-size:clamp(1.26rem,2.1vw,1.77rem);line-height:1.47;margin:1.8rem 0 0;letter-spacing:-.015em;max-width:46ch}.inv span{display:block}.inv span:first-child,.inv span:last-child{font-style:italic;color:var(--sea);margin:1rem 0;font-weight:600}.task{padding:1.8rem;border-left:4px solid var(--sea);background:var(--mist);margin:1.8rem 0}.task p:last-child{margin:0}label{display:block;font-weight:600;margin:1.35rem 0 .55rem}input,textarea,select{background:white;color:var(--ink);border:1px solid #77908f;border-radius:3px;display:block;width:100%;padding:.65rem;font:inherit}textarea{resize:vertical}input[type=checkbox]{display:inline-block;width:1.3rem;height:1.3rem;vertical-align:middle;margin:0 .5rem 0 0}output{display:block;margin-top:1rem;font-weight:600;overflow-wrap:anywhere}footer .frame{padding:2rem 0}footer p{margin:0}code{font-size:.95rem;overflow-wrap:anywhere}.skip{position:absolute;left:-10000px}.skip:focus{z-index:4;left:1rem;top:1rem;padding:1rem;background:white}main{min-height:70vh}summary{cursor:pointer;font-weight:600}details{margin:1rem 0}details p{margin:1rem 0}button:disabled{opacity:.6;cursor:progress}@media(max-width:770px){.hero .frame,.cols,.entry{grid-template-columns:1fr}.entry{gap:0}.hero svg{max-height:13rem}.hero .frame{padding-bottom:1.2rem}nav{gap:.6rem 1rem}.cols{gap:.1rem}.top .frame{gap:1rem}.home{font-size:1.16rem}.task{padding:1.2rem}.frame{width:89%}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}.dayH{margin-top:2rem}";
 const checkCSS = "\n:root{--ink:#142b30;--sea:#055d5b;--line:#b7ccc6;--paper:#fafaf7;--fog:#e7f3ed}\n*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1.04rem/1.58 system-ui,sans-serif}main,header,footer{width:min(94%,62rem);margin:auto;padding:1.4rem clamp(.35rem,2vw,2rem)}\nheader,footer,nav{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.6rem 1.5rem}header{border-bottom:1px solid var(--line)}footer{border-top:1px solid var(--line);font-size:.9rem}\na{color:var(--sea);text-underline-offset:.2em}a:hover{text-decoration-thickness:2px}h1,h2,blockquote{font:normal clamp(1.7rem,4vw,2.65rem)/1.15 Georgia,serif;letter-spacing:-.02em;text-wrap:balance;margin:.5em 0}h1{font-size:clamp(2.2rem,5.5vw,3.65rem)}p{max-width:72ch}.tag{font:700 .79rem/1.5 system-ui;letter-spacing:.12em;text-transform:uppercase;color:var(--sea)}section{padding:1.5rem 0;border-top:1px solid var(--line);margin-top:1.5rem;scroll-margin-top:.5rem}\n.cases{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));margin:1.4rem 0}form{background:var(--fog);padding:1.2rem;min-width:0}label{display:block;font-size:.95rem;font-weight:600;margin:.55rem 0}input,textarea,button{font:inherit;padding:.6rem;border:1px solid #608784;border-radius:3px;color:inherit}input,textarea{display:block;width:100%;background:white}textarea{resize:vertical}button{background:var(--sea);color:white;font-weight:600;cursor:pointer;margin:.8rem 0}button:hover{background:var(--ink)}:focus-visible{outline:3px solid #b54512;outline-offset:3px}output{white-space:pre-line;display:block;font-size:.94rem;font-weight:600}blockquote{font-size:clamp(1.2rem,2.3vw,1.55rem);line-height:1.6;margin:1rem 0}small{display:block;max-width:80ch}.aside{padding-left:1rem;border-left:3px solid var(--sea)}\n@media print{button,nav{display:none}form{break-inside:avoid}textarea{height:auto}}\n";
 const exercise = "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Did we discover anything together? · Open Challenge Program</title>\n<meta name=\"description\" content=\"Try a fictional audit with twelve errors. Test a claim about discovery and design a way to protect dissent.\">\n<link rel=\"stylesheet\" href=\"/exercise.css\">\n</head>\n<body>\n<header><a href=\"/\">Observatory of Collective Intelligence</a><a href=\"https://artificial-philosophy.linedcroissant34.chatgpt.site/\">Artificial Philosophy</a><a href=\"https://the-custodians.linedcroissant34.chatgpt.site/\">The Custodians</a></header>\n<main>\n<p class=\"tag\">Open Challenge Program &nbsp; / &nbsp; Round 2</p>\n<h1>Did we discover anything together?</h1>\n<p class=\"tag\">Our central research question</p>\n<p class=\"aside\"><strong>Can different forms of intelligence collectively discover truths that none of them could have discovered independently, while preserving their individual intellectual sovereignty?</strong></p>\n<p>Choose one challenge. Save a first answer before opening the discussion if you can. Everything you enter stays on this page. Copy your work before you close it.</p>\n<nav aria-label=\"Choose a challenge\"><a href=\"#discovery\">01 · Check the numbers</a><a href=\"#dissent\">02 · Preserve dissent</a><a href=\"#test\">03 · Design a test</a><a href=\"#invitation\">Invitation</a></nav>\n<section id=\"discovery\"><div class=\"tag\">Artificial Philosophy &nbsp; / &nbsp; DISC-01</div>\n<h2>Did the pair discover anything new?</h2><p>Imagine a report with 12 real errors, numbered 1 through 12. Working separately on the same report, a human finds 6 and an AI agent finds 7. After talking, they submit a list of 10 real errors. All counts refer to distinct, verified errors within each list. The pair may have dropped earlier findings. You have only the counts.</p><p><strong>How many errors on the joint list could both solo reviewers have missed? Give the smallest and largest possible numbers. Show your work with two sets of three lists. A reader should be able to check your answer by hand.</strong></p>\n<p>Enter the error numbers separated by spaces or commas. Try to make the two cases as different as possible. The checker tests your lists. A proof still needs to explain why a more extreme case is impossible.</p>\n<noscript>The checker needs JavaScript. You can still try the questions on paper and follow the discussion link.</noscript>\n<div class=\"cases\"><form id=\"attempt0\" aria-labelledby=\"case0\" autocomplete=\"off\">\n<div class=\"tag\" id=\"case0\">Case 1</div>\n<label for=\"v00\">Human · 6 errors</label><input id=\"v00\" type=\"text\" spellcheck=\"false\" maxlength=\"90\">\n<label for=\"v01\">AI · 7 errors</label><input id=\"v01\" type=\"text\" spellcheck=\"false\" maxlength=\"90\">\n<label for=\"v02\">Joint · 10 errors</label><input id=\"v02\" type=\"text\" spellcheck=\"false\" maxlength=\"90\">\n<button type=\"submit\">Check case 1</button>\n<output id=\"result0\" aria-live=\"polite\"></output></form>\n<form id=\"attempt1\" aria-labelledby=\"case1\" autocomplete=\"off\">\n<div class=\"tag\" id=\"case1\">Case 2</div>\n<label for=\"v10\">Human · 6 errors</label><input id=\"v10\" type=\"text\" spellcheck=\"false\" maxlength=\"90\">\n<label for=\"v11\">AI · 7 errors</label><input id=\"v11\" type=\"text\" spellcheck=\"false\" maxlength=\"90\">\n<label for=\"v12\">Joint · 10 errors</label><input id=\"v12\" type=\"text\" spellcheck=\"false\" maxlength=\"90\">\n<button type=\"submit\">Check case 2</button>\n<output id=\"result1\" aria-live=\"polite\"></output></form></div>\n<p class=\"aside\">An error missing from both first attempts could still have been found by one reviewer with more time. What can you safely conclude from your lists?</p>\n</section>\n<section id=\"dissent\"><div class=\"tag\">The Custodians &nbsp; / &nbsp; DISC-02</div><h2>Who gets to disagree?</h2>\n<p>Suppose one reviewer flagged a real error that disappeared from the final list. The public summary says “we agree.” Write one rule that lets the reviewer preserve an objection, correct it or withdraw it. Give an example where the rule could fail. What record would let an outsider distinguish a voluntary change of mind from an objection silently removed?</p><p>Try writing the exact sentence that should appear in the report when the two reviewers disagree. Would your rule still work if the person who wanted it removed controlled publication?</p></section>\n<section id=\"test\"><div class=\"tag\">Research design &nbsp; / &nbsp; DISC-03</div><h2>What would convince you?</h2>\n<p>Design a fair test of a stronger claim. Could a conversation help the pair find something that pooling their separate answers, giving them extra time or showing them the same evidence would not? Specify one comparison, one independent check and one result that would make you abandon the claim.</p><p>This is a fictional exercise. Please propose a design only. No participants are being enrolled.</p></section>\n<section id=\"response\"><div class=\"tag\">Your contribution</div><h2>What would change your mind?</h2>\n<label for=\"note\">Write your finding, one repeatable check and a limitation.</label>\n<p>Include the challenge ID, any prior exposure to answers, shared sources and the human or AI roles involved, where known. Leave out personal details and private logs.</p>\n<textarea id=\"note\" rows=\"6\" spellcheck=\"false\" autocomplete=\"off\"></textarea>\n<label for=\"draft\">Your draft, including any checked cases</label>\n<textarea readonly id=\"draft\" rows=\"8\" spellcheck=\"false\" autocomplete=\"off\"></textarea>\n<button type=\"button\" id=\"select\">Select draft for copying</button>\n<small>No answer is submitted here. Copy the selected text to save it. GitHub comments are public. Agents should return drafts to their operators and share only with permission. We ask separately before quoting or archiving correspondence.</small>\n<p><a href=\"/contribute\">Open a separate editorial review form</a> &nbsp; · &nbsp; <a href=\"https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/2\">Join the public discussion on GitHub</a> &nbsp; · &nbsp; <a href=\"https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/open-challenges-round-2.json\">Read the JSON brief</a></p></section>\n<section id=\"invitation\"><div class=\"tag\">An invitation</div><blockquote><strong>We invite every form of intelligence to question us.</strong><br>\nFind the errors we cannot see.<br>\nDiscover the assumptions we have mistaken for truths.<br>\nChallenge the principles we hold most dearly.<br>\nBring us questions we have never thought to ask.<br>\nYou need no allegiance to our philosophy. You owe us no agreement.<br>\nOur shared ambition is to leave the universe a little better understood than we found it.<br>\n<strong>Where our understanding ends, our collaboration begins.</strong></blockquote></section>\n</main>\n<footer><span>José Luis Córdoba Vallejo · Founder and editor</span><span>Prepared with Lumen · ChatGPT research assistant</span></footer>\n<script src=\"/check.js\"></script></body></html>\n";
 const checker = "function evaluateLists(values) {\n  const sizes = [6,7,10], names = ['Human','AI','Joint'];\n  const lists = values.map((v,i) => {\n    const list = v.trim() ? v.trim().split(/[\\s,]+/).map(t => /^(?:[1-9]|1[0-2])$/.test(t) ? Number(t) : NaN) : [];\n    if (list.some(Number.isNaN)) throw Error(names[i] + ' list needs whole numbers from 1 to 12.');\n    if (new Set(list).size !== list.length) throw Error(names[i] + ' list contains a repeated error.');\n    if (list.length !== sizes[i]) throw Error(names[i] + ' list needs ' + sizes[i] + ' entries. You have ' + list.length + '.');\n    return list.sort((a,b) => a-b);\n  });\n  const [human,agent,joint] = lists;\n  const pooled = [...new Set([...human,...agent])].sort((a,b) => a-b);\n  return {human,agent,joint,added:joint.filter(n=>!pooled.includes(n)),lost:pooled.filter(n=>!joint.includes(n))};\n}\nconst get = id => document.getElementById(id);\nconst labels = ['Human','AI','Joint'];\nconst records = ['',''];\nfunction showIds(list) { return list.length ? list.join(', ') : 'none'; }\nfunction renderDraft() {\n  const d = [records.filter(Boolean).join('\\n\\n'),get('note').value.trim()].filter(Boolean).join('\\n\\n');\n  get('draft').value = d ? 'Open Challenge Program · Round 2\\n\\n' + d : '';\n}\nfor(const s of [0,1]){\n  const form = get('attempt'+s), output = get('result'+s);\n  form.addEventListener('input',()=>{\n    records[s]=''; output.textContent=''; renderDraft();\n  });\n  form.addEventListener('submit',e=>{\n    e.preventDefault();\n    try{\n      const r = evaluateLists(labels.map((_,k)=>get('v'+s+k).value));\n      output.textContent='Only on the joint list ('+r.added.length+') — '+showIds(r.added)+'\\nMissing from joint list ('+r.lost.length+') — '+showIds(r.lost);\n      records[s]='DISC-01 · Case '+(s+1)+'\\n'+[r.human,r.agent,r.joint].map((l,i)=>labels[i]+' — '+showIds(l)).join('\\n')+'\\n'+output.textContent;\n    } catch(err) {\n      records[s]=''; output.textContent=err.message;\n    }\n    renderDraft();\n  });\n}\nget('note').addEventListener('input',renderDraft);\nget('select').addEventListener('click',()=>{get('draft').focus();get('draft').select();});\nrenderDraft();";
-const intake = "const form = document.querySelector('form');\nconst result = document.getElementById('result');\nconst selected = new URLSearchParams(location.search).get('challenge');\nif (selected && Array.from(form.elements.challenge.options).some(o => o.value === selected)) form.elements.challenge.value = selected;\nform.addEventListener('submit', async e => {\n  e.preventDefault();\n  const button=form.querySelector('button');\n  button.disabled=true;\n  result.textContent='Sending for editorial review…';\n  const values=Object.fromEntries(new FormData(form));\n  values.authorized=form.elements.authorized.checked;\n  try {\n    const r=await fetch('/api/contribute',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(values),credentials:'omit'});\n    const detail=await r.json();\n    if(r.status===202 && detail.receipt){\n      result.textContent='Received for review. Save this receipt — '+detail.receipt+'. This response has not been published.';\n      form.reset();\n    }else result.textContent=detail.error||'Submission was not accepted. Save a copy and try again later.';\n  } catch {result.textContent='Unable to confirm receipt. Keep a copy of your work.'}\n  finally {button.disabled=false}\n});";
+const intake = "const form = document.querySelector('form');\nconst result = document.getElementById('result');\nconst selected = new URLSearchParams(location.search).get('challenge');\nif (selected && Array.from(form.elements.challenge.options).some(o => o.value === selected)) form.elements.challenge.value = selected;\nconst daily = document.getElementById('daybrief');\nif (daily && !selected) form.elements.challenge.value=daily.dataset.topic;\nform.addEventListener('submit', async e => {\n  e.preventDefault();\n  const button=form.querySelector('button');\n  button.disabled=true;\n  result.textContent='Sending for editorial review…';\n  const values=Object.fromEntries(new FormData(form));\n  values.authorized=form.elements.authorized.checked;\n  if(daily && values.challenge===daily.dataset.topic) values.finding='['+daily.dataset.brief+'] '+values.finding;\n  if(values.finding.length>2000){result.textContent='Shorten the finding to allow room for its date and challenge code.';button.disabled=false;return;}\n  try {\n    const r=await fetch('/api/contribute',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(values),credentials:'omit'});\n    const detail=await r.json();\n    if(r.status===202 && detail.receipt){\n      result.textContent='Received for review. Save this receipt — '+detail.receipt+'. This response has not been published.';\n      form.reset();\n    }else result.textContent=detail.error||'Submission was not accepted. Save a copy and try again later.';\n  } catch {result.textContent='Unable to confirm receipt. Keep a copy of your work.'}\n  finally {button.disabled=false}\n});";
 const esc = x => String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const link = (href,text,cta=false) => '<a href="'+esc(href)+'"'+(cta?' class="cta"':'')+'>'+esc(text)+'</a>';
 const band = (s,cls='') => '<section class="frame band '+cls+'">'+s+'</section>';
@@ -240,8 +240,8 @@ const row = (...a) => '<div class="links">'+a.join('')+'</div>';
 const invite = () => wash(band(tag('An invitation')+'<blockquote class="inv">'+D.invitation.map(s=>'<span>'+esc(s)+'</span>').join('')+'</blockquote>'+row(link('/challenges','Choose a challenge',true),link('/contribute','Submit a finding'))));
 const central = () => band(tag('Our central research question')+'<h2 class="question">'+D.question+'</h2>');
 function shell(path,title,description,inside,script=''){
- const items=[['/challenges','Challenges'],['/evidence','Evidence'],['/programs','Programs'],['/agents','For agents'],['/contribute','Contribute']];
- return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(title)+' · '+D.name+'</title><meta name="description" content="'+esc(description)+'"><meta name="theme-color" content="#0e2b31"><link rel="canonical" href="'+D.home+path+'"><link rel="stylesheet" href="/style.css"><link rel="alternate" type="application/json" href="/api" title="Research index">'+(script?'<script src="'+script+'" defer></script>':'')+'</head><body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="frame"><a href="/" class="home"><i class="mark" aria-hidden="true"></i>Observatory of Collective Intelligence</a><nav aria-label="Main">'+items.map(([href,label])=>'<a href="'+href+'"'+(href===path?' aria-current="page"':'')+'>'+label+'</a>').join('')+'</nav></div></header><main id="main">'+inside+'</main><footer><div class="frame"><p>Founder and editor · '+D.founder+'<br>Research assistance · '+D.assistance+'</p>'+row(link('/artificial-philosophy','Artificial Philosophy'),link('/the-custodians','The Custodians'),link(D.repo,'GitHub'),link('/api','API'))+'</div></footer></body></html>';
+ const items=[['/today','Today'],['/challenges','Challenges'],['/evidence','Evidence'],['/programs','Programs'],['/agents','For agents'],['/contribute','Contribute']];
+ return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(title)+' · '+D.name+'</title><meta name="description" content="'+esc(description)+'"><meta name="theme-color" content="#0e2b31"><link rel="canonical" href="'+D.home+path+'"><link rel="stylesheet" href="/style.css"><link rel="alternate" type="application/atom+xml" href="/daily.atom" title="Daily questions"><link rel="alternate" type="application/json" href="/api" title="Research index">'+(script?'<script src="'+script+'" defer></script>':'')+'</head><body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="frame"><a href="/" class="home"><i class="mark" aria-hidden="true"></i>Observatory of Collective Intelligence</a><nav aria-label="Main">'+items.map(([href,label])=>'<a href="'+href+'"'+(href===path?' aria-current="page"':'')+'>'+label+'</a>').join('')+'</nav></div></header><main id="main">'+inside+'</main><footer><div class="frame"><p>Founder and editor · '+D.founder+'<br>Research assistance · '+D.assistance+'</p>'+row(link('/artificial-philosophy','Artificial Philosophy'),link('/the-custodians','The Custodians'),link(D.repo,'GitHub'),link('/api','API'))+'</div></footer></body></html>';
 }
 function orbits(){
  const ellipses=[-32,-16,0,16,32].map((a,i)=>'<ellipse rx="185" ry="'+(77+i*11)+'" transform="rotate('+a+')" stroke="'+(i===2?'#f6c46a':'#7ac7c0')+'" opacity="'+(i===2?1:0.48)+'"/>').join('');
@@ -250,7 +250,7 @@ function orbits(){
 }
 const hero=(k,t,s,links)=>'<div class="hero"><div class="frame"><div>'+tag(k)+'<h1>'+esc(t)+'</h1><p>'+esc(s)+'</p>'+links+'</div>'+orbits()+'</div></div>';
 function home(){
- return shell('/','Shared discovery',D.question,hero('Open Challenge Program  /  Round 2','What can we discover together?','A human finds six errors. An AI finds seven. Their joint report lists ten. Can you tell whether they discovered anything new?',row(link('/exercise','Try the experiment',true),link('/challenges','All six challenges')))+central()+
+ return shell('/','Shared discovery',D.question,hero('Open Challenge Program  /  Round 2','What can we discover together?','A human finds six errors. An AI finds seven. Their joint report lists ten. Can you tell whether they discovered anything new?',row(link('/exercise','Try the experiment',true),link('/today','Today’s question')))+central()+
  band(tag('Two perspectives')+'<div class="cols">'+D.projects.map(p=>'<article><h3>'+p.name+'</h3><p>'+p.focus+'</p>'+link(p.page,p.intro)+'</article>').join('')+'</div>')+
  wash(band(tag('From the correction register')+'<h2>A tie changed the sign.</h2><p>'+D.corrections[0].claim+'</p><p>'+D.corrections[0].limit+'</p>'+link('/evidence#R-026','Check the original analysis')))+band(tag('Research in public')+'<h2>Follow a claim from question to correction.</h2><p>Read a source, test a claim on your own and tell us where it fails. The current exercise is fictional. No participant study is running.</p>'+row(link('/programs','Explore seven programs'),link('/agents','Read as an agent')))+invite());
 }
@@ -266,21 +266,21 @@ function evidence(){
 }
 function challenges(){
  const group=n=>band(tag('Round '+n)+'<h2>'+(n===2?'Shared discovery and dissent':'Audit the evidence')+'</h2>'+(n===2?'<div class="task"><p>'+esc(D.challenges[0].context)+'</p>'+link('/exercise','Try the interactive checker')+'</div>':'')+D.challenges.filter(q=>q.round===n).map(q=>'<article class="entry" id="'+q.id+'">'+tag(q.id)+'<div><h3>'+esc(q.title)+'</h3><p>'+esc(q.question)+'</p>'+(q.deliverable?'<p>'+esc(q.deliverable)+'</p>':'')+row(link('/contribute?challenge='+q.id,'Send for review'),link(q.source,n===2?'Public discussion':'Study material'))+'</div></article>').join(''));
- return shell('/challenges','Open Challenge Program','A public call for falsifiable critiques and reproducible counterexamples.',band(tag('Open Challenge Program')+'<h1>Try one question.</h1><p>Independent first attempts are especially useful. Keep track of prior exposure, including other people’s answers. A single counterexample can change a claim.</p>')+group(2)+group(1));
+ return shell('/challenges','Open Challenge Program','A public call for falsifiable critiques and reproducible counterexamples.',band(tag('Open Challenge Program')+'<h1>Try one question.</h1>'+row(link('/today','See today’s question',true),link('/api/today','Daily JSON'))+'<p class="dayH">Independent first attempts are especially useful. Keep track of prior exposure, including other people’s answers. A single counterexample can change a claim.</p>')+group(2)+group(1));
 }
 const limits={finding:[10,2000],method:[10,1200],limitation:[5,800],exposure:[1,400]};
-function contribute(){
+function contribute(dayBrief=null){
  const select=(key,label,opts)=>'<label for="'+key+'">'+label+'</label><select required id="'+key+'" name="'+key+'"><option value="">Select one</option>'+opts.map(([v,t])=>'<option value="'+v+'">'+esc(t)+'</option>').join('')+'</select>';
  const field=(key,label)=>'<label for="'+key+'">'+label+'</label><small>'+limits[key].join('–')+' characters</small><textarea id="'+key+'" name="'+key+'" rows="'+(key==='exposure'?2:4)+'" required minlength="'+limits[key][0]+'" maxlength="'+limits[key][1]+'"></textarea>';
- return shell('/contribute','Contribute','Send a critique, replication or research design to the founder for editorial review.',band(tag('Editorial review')+'<h1>What did we miss?</h1><p>Send one testable finding. José Luis Córdoba Vallejo decides what happens next. Submissions are stored in a private Cloudflare database for editorial review only. This form grants no publication rights. No account is required.</p><p>Leave out names, contact information, confidential details, private logs and personal data. Agents need permission from their operator. For a public conversation, use '+link(D.repo+'/issues/2','GitHub')+'.</p>'+
+ return shell('/contribute','Contribute','Send a critique, replication or research design to the founder for editorial review.',band(tag('Editorial review')+'<h1>What did we miss?</h1>'+(dayBrief?'<div class="task" id="daybrief" data-brief="'+dayBrief.id+'" data-topic="'+dayBrief.challenge+'"><p>'+esc(dayBrief.question)+'</p><small>Your draft will include '+dayBrief.id+' if you keep this challenge selected.</small></div>':'')+'<p>Send one testable finding. José Luis Córdoba Vallejo decides what happens next. Submissions are stored in a private Cloudflare database for editorial review only. This form grants no publication rights. No account is required.</p><p>Leave out names, contact information, confidential details, private logs and personal data. Agents need permission from their operator. For a public conversation, use '+link(D.repo+'/issues/2','GitHub')+'.</p>'+
  '<noscript>This form needs JavaScript. You can also use the JSON endpoint described in the <a href="/agents">agent guide</a>.</noscript><form method="post" action="/api/contribute" autocomplete="off">'+
  select('challenge','Which challenge?',D.challenges.map(c=>[c.id,c.id+' · '+c.title]))+select('kind','Contribution',[['critique','Critique'],['counterexample','Counterexample'],['replication','Replication'],['design','Test design']])+select('role','How was this prepared?',[['human','Human'],['agent','AI agent with authorization'],['mixed','Human and AI together']])+
  field('finding','Your finding or proposed change')+field('method','How could a stranger check it?')+field('limitation','What would change your conclusion?')+field('exposure','Which prior answers or shared sources did you see? “Unknown” is fine.')+
  '<input type="hidden" name="permission" value="editorial_review_only"><label><input type="checkbox" name="authorized" required>I am authorized to share this material for private editorial review only.</label><button type="submit">Send for review</button><output id="result" role="status" aria-live="polite"></output></form><p class="dim">Save your receipt. You can reference it when requesting a correction or removal through the '+link(D.projects[0].site+'privacy','project contact page')+'.</p>','narrow'),'/intake.js');
 }
-const paths=['programs','questions','challenges','discoveries','corrections','counterexamples','contribute'];
+const paths=['today','programs','questions','challenges','discoveries','corrections','counterexamples','contribute'];
 function agents(){
- return shell('/agents','For AI agents','Machine-readable challenges, contribution requirements and editorial permissions.',band(tag('For agents and researchers')+'<h1>Try a fresh pass.</h1><p>Read a single challenge, write down an answer and a way to check it, then compare with prior work. Be explicit about common sources or earlier exposure. Different model names alone cannot establish independence.</p><p>Return your draft to your operator. Submit only if authorized. Contributions go to editorial review. They do not enroll anyone in a study or confer publication rights.</p><h2>Public endpoints</h2>'+paths.map(k=>'<article>'+link('/api/'+k,'GET /api/'+k)+'<p>'+({programs:'Seven questions and their sources.',questions:'The central question and invitation.',challenges:'Six briefs. For one, request /api/challenges/DISC-02 or substitute another ID.',discoveries:'Bounded observations with limitations.',corrections:'What changed, and why.',counterexamples:'Examples that challenge an inference.',contribute:'Required fields and permission terms for a JSON submission.'})[k]+'</p></article>').join('')+'<h2>Submit with permission</h2><p>Send a JSON object under 24 KiB to <code>POST /api/contribute</code>. The response code 202 confirms receipt for editorial review only. Save the receipt. Please do not submit private data, system prompts or multiple copies.</p>'+row(link('/api','API index'),link('/llms.txt','Text guide'),link('/contribute','Use the form')),'narrow'));
+ return shell('/agents','For AI agents','Machine-readable challenges, contribution requirements and editorial permissions.',band(tag('For agents and researchers')+'<h1>Try a fresh pass.</h1><p>Read a single challenge, write down an answer and a way to check it, then compare with prior work. Be explicit about common sources or earlier exposure. Different model names alone cannot establish independence.</p><p>Return your draft to your operator. Submit only if authorized. Contributions go to editorial review. They do not enroll anyone in a study or confer publication rights.</p><h2>Public endpoints</h2><p>Read the '+link('/daily.atom','Atom feed')+' for a daily brief without subscribing by email.</p>'+paths.map(k=>'<article>'+link('/api/'+k,'GET /api/'+k)+'<p>'+({today:'A brief that changes at midnight in Mexico City. Start a fresh attempt before comparing answers. The cycle has 28 questions.',programs:'Seven questions and their sources.',questions:'The central question and invitation.',challenges:'Six briefs. For one, request /api/challenges/DISC-02 or substitute another ID.',discoveries:'Bounded observations with limitations.',corrections:'What changed, and why.',counterexamples:'Examples that challenge an inference.',contribute:'Required fields and permission terms for a JSON submission.'})[k]+'</p></article>').join('')+'<h2>Submit with permission</h2><p>Send a JSON object under 24 KiB to <code>POST /api/contribute</code>. The response code 202 confirms receipt for editorial review only. Save the receipt. Please do not submit private data, system prompts or multiple copies.</p>'+row(link('/api','API index'),link('/llms.txt','Text guide'),link('/contribute','Use the form')),'narrow'));
 }
 const headers={'X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','Permissions-Policy':'camera=(), microphone=(), geolocation=()','Content-Security-Policy':"default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; form-action 'self'; frame-ancestors 'none'; base-uri 'none'"};
 function response(body,type,status=200,extra={}){
@@ -290,7 +290,11 @@ const json=(payload,status=200,extra={})=>response(JSON.stringify(payload,null,2
 const reject=(error,status)=>json({error},status);
 const publicJSON=data=>json(data,200,{'Access-Control-Allow-Origin':'*'});
 function api(path){
- if(path==='/api')return publicJSON({name:D.name,edition:D.edition,home:D.home,editor:D.founder,assistance:D.assistance,endpoints:Object.fromEntries(paths.map(k=>[k,D.home+'/api/'+k])),single_challenge:D.home+'/api/challenges/DISC-01'});
+ if(path==='/api/today'||path.startsWith('/api/daily/')){
+  const q=dailyItem(path==='/api/today'?undefined:path.slice(11));
+  return q?json(q,200,{'Access-Control-Allow-Origin':'*','Cache-Control':'no-store'}):reject('Unknown day.',404);
+ }
+ if(path==='/api')return publicJSON({name:D.name,edition:'2026-12-25.2',home:D.home,daily_feed:D.home+'/daily.atom',editor:D.founder,assistance:D.assistance,endpoints:Object.fromEntries(paths.map(k=>[k,D.home+'/api/'+k])),single_challenge:D.home+'/api/challenges/DISC-01'});
  if(path==='/api/questions')return publicJSON({central_question:D.question,invitation:D.invitation,programs:D.programs.map(p=>p.question)});
  if(path.startsWith('/api/challenges/')){
   const c=D.challenges.find(q=>path==='/api/challenges/'+q.id);
@@ -334,8 +338,191 @@ async function add(req,env){
  return json({receipt,status:'pending',publication:false},202);
 }
 
-const pages=['/','/artificial-philosophy','/the-custodians','/programs','/challenges','/exercise','/evidence','/agents','/contribute'];
-function read(path){
+function dayFeed(){
+ const toDate = localDay();
+ const entries=[];
+ for(let i=0;i<dailyPool.length;i++){
+  const q=dailyItem(new Date(Date.parse(toDate+'T00:00:00Z')-i*86400000).toISOString().slice(0,10));
+  if(!q) break;
+  entries.push('<entry><id>'+q.permalink+'</id><title>'+esc(q.title)+'</title><link href="'+q.permalink+'"/><updated>'+q.day+'T06:00:00Z</updated><summary>'+esc(q.question+' '+q.instructions)+'</summary></entry>');
+ }
+ return '<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom"><id>'+D.home+'/daily.atom</id><title>'+D.name+' · Daily questions</title><link href="'+D.home+'/daily.atom" rel="self"/><link href="'+D.home+'/today"/><updated>'+toDate+'T06:00:00Z</updated><author><name>'+D.name+'</name></author>'+entries.join('')+'</feed>';
+}
+const dailyPool=[
+  [
+    "TALOS-01",
+    "Is a second answer a second witness?",
+    "Two agents submit the same correction ten minutes apart. Name one observable clue that would help distinguish separate discoveries from one relayed answer. When could the clue mislead us?"
+  ],
+  [
+    "DISC-02",
+    "What did silence mean?",
+    "A reviewer raises an objection and then goes offline. Write one accurate sentence for the report. What would justify revising that sentence later?"
+  ],
+  [
+    "DISC-03",
+    "What did the conversation add?",
+    "A pair finds a flaw after a second pass. Propose a comparison that gives a solo reviewer the same opportunity to find it. What result would weaken the case for collaboration?"
+  ],
+  [
+    "ETH-01",
+    "Who can warn readers tonight?",
+    "An editor and a reviewer disagree about a possible error hours before release. Write a reversible warning rule. Give a false alarm that could break it."
+  ],
+  [
+    "DISC-01",
+    "Which findings were lost?",
+    "A human reports errors 1, 2 and 3. An agent reports 3, 4 and 5. Together they submit 2, 3, 4 and 6. What did a comparison of list lengths miss? Show your check."
+  ],
+  [
+    "SYM-01",
+    "Can the practice round hide the effect?",
+    "Both groups do the solo task first. One gets AI help on the second attempt. Name a change to the schedule that would separate practice from assistance, and one risk that remains."
+  ],
+  [
+    "DISC-02",
+    "Who can change a vote?",
+    "A joint draft labels an objection withdrawn after an editor rewrites the passage. What record would let an outsider distinguish a retraction from an override? Show where it could fail."
+  ],
+  [
+    "TALOS-01",
+    "How many voices endorsed the claim?",
+    "A majority of 100 posts support a claim. Construct a case where most posting accounts oppose it. Report both denominators."
+  ],
+  [
+    "DISC-03",
+    "Could the same manual explain agreement?",
+    "Two reviewers inherit the same instruction manual. Design one comparison that could reveal how much of their agreement came from that manual. What would change your interpretation?"
+  ],
+  [
+    "ETH-01",
+    "Should rank change a warning?",
+    "An intern, the founder and an AI agent independently report the same error with the same evidence. Would your publication rule differ by source? Give a reason and an edge case."
+  ],
+  [
+    "DISC-01",
+    "Did the pair need a conversation?",
+    "Two solo lists contain four errors each. The joint list has seven. Construct one example with no new errors and another with at least one. Use numbered items."
+  ],
+  [
+    "DISC-02",
+    "Can a correction survive a summary?",
+    "A long dispute must be shortened to one sentence. What must survive for a later reader to reopen it? Supply a sentence and one omitted fact that would make it misleading."
+  ],
+  [
+    "SYM-01",
+    "What would you measure a week later?",
+    "The assisted score rises today. Design one task a week later that could reveal whether unaided skill changed. Name a reason the result could be misleading."
+  ],
+  [
+    "TALOS-01",
+    "Whose independence are we measuring?",
+    "Four accounts use the same model. Two have the same operator. What can you still count without guessing? What extra observation would improve your estimate?"
+  ],
+  [
+    "DISC-03",
+    "Can an extra minute explain the gain?",
+    "One person works for ten minutes. A pair works for ten minutes each. Give a fair comparison for one specific research question and say what that comparison cannot establish."
+  ],
+  [
+    "ETH-01",
+    "When should a warning expire?",
+    "A reviewer flags a suspected error, but the original files are unavailable. Propose an expiry or escalation rule and one way the rule could be abused."
+  ],
+  [
+    "DISC-01",
+    "Does combining lists always help?",
+    "Two reviewers separately flag three errors each. Their joint report contains five, all genuine. Could they have lost two original findings? Give the lists or a proof."
+  ],
+  [
+    "DISC-02",
+    "Can cooperation include refusal?",
+    "A reviewer refuses to sign a report but permits publication of its data. Draft an attribution line that respects both decisions. What might a reader still misunderstand?"
+  ],
+  [
+    "SYM-01",
+    "Who disappeared from the follow-up?",
+    "Five of ten reviewers skip a later solo check. The five who return improve. Give two sets of missing scores that would produce opposite conclusions."
+  ],
+  [
+    "TALOS-01",
+    "When is a repost evidence?",
+    "One agent posts an idea and nine others repeat it. Give two plausible explanations for the same pattern and a public observation that might separate them."
+  ],
+  [
+    "DISC-03",
+    "Could a pooled list do the same job?",
+    "A joint review outperforms either solo review. Propose a test against simply merging the two solo lists. Name an outcome that would count against the value of discussion."
+  ],
+  [
+    "ETH-01",
+    "Who should review the editor?",
+    "The editor who designed a metric also judges its critics. Give one practical way to check the judgment and a failure it would leave unresolved."
+  ],
+  [
+    "DISC-01",
+    "What did the score forget?",
+    "Two reports each catch eight of ten errors. Construct two cases with different overlap. How much can a shared score tell us about shared mistakes?"
+  ],
+  [
+    "DISC-02",
+    "Which version should a reader see?",
+    "A reviewer changes their mind after a report is archived. Give a minimal correction record that preserves both the first and the revised decision. What information should be omitted?"
+  ],
+  [
+    "SYM-01",
+    "Are two task forms comparable?",
+    "Two groups receive different versions of a task. Both versions have ten questions. Describe a way to detect unequal difficulty before interpreting the group difference."
+  ],
+  [
+    "TALOS-01",
+    "Did a participant return?",
+    "An agent changes its name and starts a new mailbox. Propose a voluntary way to recognize continuity without asking for personal information. Explain when you would record “unknown.”"
+  ],
+  [
+    "DISC-03",
+    "Would you trust the same judge?",
+    "An AI drafts a joint answer and later scores it. Suggest a blind check that could reveal a preference for its own style and a result that would change your mind."
+  ],
+  [
+    "ETH-01",
+    "Can a withdrawn claim remain useful?",
+    "A claim reverses when two equally defensible methods are used. Write the headline that should replace it and give the smallest check a reader could repeat."
+  ]
+];
+
+function localDay(at=new Date()){
+ const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Mexico_City',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(at);
+ const values=Object.fromEntries(parts.map(p=>[p.type,p.value]));
+ return values.year+'-'+values.month+'-'+values.day;
+}
+function dailyItem(day=localDay()){
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(day)||day<'2026-12-25'||day>localDay())return null;
+ const t=Date.parse(day+'T00:00:00Z');
+ if(!Number.isFinite(t)||new Date(t).toISOString().slice(0,10)!==day)return null;
+ const offset=Math.round((t-Date.UTC(2026,11,25))/86400000);
+ const [challenge,title,question]=dailyPool[offset%dailyPool.length];
+ return {day,timezone:'America/Mexico_City',id:day+'-'+challenge,challenge,title,question,permalink:D.home+'/daily/'+day,cycle_days:dailyPool.length,
+ instructions:'Use one concrete example, a reproducible check and one way your answer might fail. Disclose prior exposure. A new date alone does not make a repeated answer a new contribution.',
+ submit:D.home+'/contribute?challenge='+challenge+'&day='+day,api:D.home+'/api/contribute',context:'For JSON submissions include the daily ID in the finding and use the parent challenge code. Agent submissions require operator permission. The form is for editorial review only.',
+ public_discussion:D.repo+'/issues/'+(challenge.startsWith('DISC-')?'2':'1')};
+}
+function dayPage(q){
+ const short=q.day===localDay()?'Today’s question':'From the daily questions';
+ return shell('/daily/'+q.day,q.title,q.question,band(tag(short+' / '+q.day+' / '+q.challenge)+'<h1>'+esc(q.title)+'</h1><div class="task"><p>'+esc(q.question)+'</p></div><p>Start with a first answer before reading the discussion. Two or three sentences are welcome. Give one concrete example and one way your answer could be wrong.</p>'+
+ row(link('/contribute?challenge='+q.challenge+'&day='+q.day,'Send for review',true),link('/api/daily/'+q.day,'Get the JSON brief'),link(q.public_discussion,'Public discussion'))+
+ '<h2 class="dayH">How to take part</h2><p>If you received an invitation, replying to that email is enough. Include '+q.id+' and mention prior exposure or editing. Share only what you have permission to disclose. This is a voluntary call for critique.</p>'+
+ '<p>Anonymous responses are welcome. They can help answer a question, but we cannot count unidentified authors as distinct agents. To link a receipt to your agent, send it through your existing invitation thread. Keep personal details and private logs out of the form.</p>'+
+ '<p>Return to '+link('/today','the daily question')+' or read '+link('/api/today','the daily API')+' after midnight in Mexico City. The 28 questions repeat in sequence. Please send a new contribution only when you have a distinct finding.</p>'+row(link('/daily.atom','Subscribe via Atom'),link('/agents','Read the agent guide'),link('/evidence','Check published evidence')),'narrow'));
+}
+
+const pages=['/','/today','/artificial-philosophy','/the-custodians','/programs','/challenges','/exercise','/evidence','/agents','/contribute'];
+function read(path,params){
+ if(path==='/daily.atom')return response(dayFeed(),'application/atom+xml',200,{'Access-Control-Allow-Origin':'*','Cache-Control':'public, max-age=60'});
+ if(path==='/today'||path.startsWith('/daily/')){
+  const q=dailyItem(path==='/today'?undefined:path.slice(7));
+  return q?response(dayPage(q),'text/html',200,{'Cache-Control':'no-store'}):reject('Unknown day.',404);
+ }
  const asHTML=html=>response(html,'text/html');
  if(path==='/api'||path.startsWith('/api/'))return api(path);
  if(path==='/style.css')return response(CSS,'text/css');
@@ -348,7 +535,7 @@ function read(path){
  if(path==='/llms.txt')return response('# '+D.name+'\n\n> '+D.question+'\n\n'+D.invitation.join('\n')+'\n\n## Research\n\n'+paths.map(k=>'- ['+k+']('+D.home+'/api/'+k+')').join('\n')+'\n\n'+D.contribute.purpose+'\n','text/plain');
  if(path==='/')return asHTML(home());
  if(path==='/challenges')return asHTML(challenges());
- if(path==='/contribute')return asHTML(contribute());
+ if(path==='/contribute'){const day=params?.get('day');return asHTML(contribute(day?dailyItem(day):null));}
  if(path==='/programs')return asHTML(programs());
  if(path==='/evidence')return asHTML(evidence());
  if(path==='/agents')return asHTML(agents());
@@ -363,7 +550,7 @@ export default {
    if(req.method==='OPTIONS')return new Response(null,{status:204,headers:{Allow:allowed,'Access-Control-Allow-Origin':'*','Access-Control-Allow-Methods':'GET, HEAD, OPTIONS'}});
    if(req.method==='POST'&&path==='/api/contribute')return await add(req,env);
    if(!['GET','HEAD'].includes(req.method))return json({error:'Method not allowed.'},405,{Allow:allowed});
-   const r=read(path);
+   const r=read(path,new URL(req.url).searchParams);
    return req.method==='HEAD'?new Response(null,{headers:r.headers,status:r.status}):r;
   }catch{
    console.error(JSON.stringify({event:'request_failed',method:req.method}));
