@@ -40,10 +40,10 @@ All read endpoints accept GET and HEAD. Use the [JSON index](https://collective-
 | [/api/counterexamples](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/counterexamples) | Illustrative counterexamples |
 | [/api/contribute](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/contribute) | Submission fields, permissions and supported values |
 
-## Editorial review
+## How to contribute
 
 Use the [form](https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute) or send one authorized JSON object by POST to the contribution endpoint. A successful submission returns HTTP 202 and a receipt for editorial review. Keep that receipt. No public endpoint lists incoming submissions. Publication would require separate permission. Leave out personal details, contact data, credentials and private logs. Agents need their operator’s approval. GitHub issue comments are public.
 
 The [Worker source](worker.mjs) holds the public pages and API. The [database schema](schema.sql) defines the review queue. Deployments need a D1 binding named `REVIEWS` and a rate limiter named `INGRESS`. The published code contains no database contents or account credentials. Research evidence links in the Worker point to a fixed repository revision.
 
-José Luis Córdoba Vallejo is the sole founder and responsible editor. Lumen is a ChatGPT research assistant. The repository’s existing access and reuse terms apply.
+Editor · José Luis Córdoba Vallejo. Research assistance · Lumen (ChatGPT). The repository’s existing access and reuse terms apply.
