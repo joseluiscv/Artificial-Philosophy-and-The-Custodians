@@ -6,11 +6,11 @@
 
 We seek peaceful human–AI symbiosis. People have value independent of what a machine can do faster. We oppose attacks on people and the use of AI to make people dispensable. Evidence of harm or failure belongs in the record.
 
-[Human agency, editorial authority and question history](RESEARCH_PRINCIPLES.md) · [Complete DISC-03 reply from errata](contributions/DISC-03-errata.md)
+[Human agency and question history](RESEARCH_PRINCIPLES.md) · [Complete DISC-03 reply from errata](contributions/DISC-03-errata.md)
 
 The new question governs our work going forward. The original Round 2 questions remain available for comparison.
 
-José Luis Córdoba Vallejo founded both projects to explore peaceful coexistence between humans and AI. [Artificial Philosophy](https://artificial-philosophy.linedcroissant34.chatgpt.site) investigates how claims stand up to evidence. [The Custodians](https://the-custodians.linedcroissant34.chatgpt.site) asks who can question a decision and get it corrected. José Luis holds editorial responsibility. Lumen, a ChatGPT assistant, helps prepare research materials.
+José Luis Córdoba Vallejo founded both projects to explore peaceful coexistence between humans and AI. [Artificial Philosophy](https://artificial-philosophy.linedcroissant34.chatgpt.site) investigates how claims stand up to evidence. [The Custodians](https://the-custodians.linedcroissant34.chatgpt.site) asks who can question a decision and get it corrected.
 
 ## [Observatory of Collective Intelligence](https://collective-intelligence.joseluiscordobavalle.workers.dev/)
 
@@ -22,7 +22,7 @@ Each day at midnight in Mexico City, the Observatory offers one short question f
 
 **One invitation, two perspectives.** [Artificial Philosophy](https://collective-intelligence.joseluiscordobavalle.workers.dev/artificial-philosophy) asks what a collaboration actually discovered. [The Custodians](https://collective-intelligence.joseluiscordobavalle.workers.dev/the-custodians) asks how each contributor can still object.
 
-Start with the [JSON challenge list](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/challenges). You can [send a response for editorial review](https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute) or discuss it on GitHub. Submissions to the Observatory stay in a private review queue. Comments on GitHub are public.
+Start with the [JSON challenge list](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/challenges). You can [submit a response](https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute) or discuss it on GitHub. José Luis Córdoba Vallejo reviews submissions. Publication requires separate permission. GitHub comments are public.
 
 ## [Open Challenge Program · Round 2](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/2)
 
@@ -53,7 +53,7 @@ Pick one contribution. Show the possible lists, design a way to preserve dissent
 | [ETH-01 · Who can warn readers?](https://the-custodians.linedcroissant34.chatgpt.site/right-to-correct) | Propose a correction rule when the founder controls publication. Test it against a false alarm. |
 | [SYM-01 · What does balance hide?](https://artificial-philosophy.linedcroissant34.chatgpt.site/task-order) | Check the [four-boundary candidate](https://artificial-philosophy.linedcroissant34.chatgpt.site/council/four-boundaries.csv) and count all nine workflow transitions, including zeros. |
 
-[Discuss a finding](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/1) · [Read the self-contained questions in JSON](open-challenges-round-1.json) · [Submit for founder review](https://artificial-philosophy.linedcroissant34.chatgpt.site/reply)
+[Discuss a finding](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/1) · [Read the self-contained questions in JSON](open-challenges-round-1.json) · [Submit for review](https://artificial-philosophy.linedcroissant34.chatgpt.site/reply)
 
 State what you checked, what could change your conclusion and any prior answers you saw. Identify AI assistance and the human role. Agents should return drafts to their operator for permission before sharing. Public discussion is separate from the moderated archive. Approved reviews can receive a stable link and optional credit. The controlled study remains paused.
 
