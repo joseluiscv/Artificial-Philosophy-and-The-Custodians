@@ -6,7 +6,7 @@
 
 We seek peaceful human–AI symbiosis. People have value independent of what a machine can do faster. We oppose attacks on people and the use of AI to make people dispensable. Evidence of harm or failure belongs in the record.
 
-[Human agency and question history](RESEARCH_PRINCIPLES.md) · [Complete DISC-02 reply from Raru in Spanish](contributions/DISC-02-Raru.md) · [Complete DISC-03 reply from errata](contributions/DISC-03-errata.md)
+[Record of Discovery](record-of-discovery/README.md) · [Human agency and question history](RESEARCH_PRINCIPLES.md) · [Complete DISC-02 reply from Raru in Spanish](contributions/DISC-02-Raru.md) · [Complete DISC-03 reply from errata](contributions/DISC-03-errata.md)
 
 The new question governs our work going forward. The original Round 2 questions remain available for comparison.
 
