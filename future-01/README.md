@@ -32,3 +32,23 @@ Offer a case where all four checks pass but people still lack a meaningful way t
 ## Reproduce the software checks
 
 From the repository root, run `node future-01/check.mjs` with Node.js 24. The check runs offline and uses only built-in modules. It compares the case file with the Worker, verifies the original credit and checks all 81 combinations of the four three-state inputs. One combination supports the claim, 15 are unresolved and 65 contradict it. These counts describe the software logic. They do not measure real-world rates.
+
+## Follow-up · The second appeal
+
+REOPEN-02 · Version 1.0 · 26 December 2026 · Editorial exercise for critique
+
+[Five fictional towns](https://collective-intelligence.joseluiscordobavalle.workers.dev/second-appeal) · [Cases without the key](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/second-appeal) · [Proposed principle](https://the-custodians.linedcroissant34.chatgpt.site/intergenerational-sovereignty) · [Offline reference](second-appeal.py)
+
+A later generation challenges the technology ceiling itself. In all five cases the year remains in force on day 90. Did the petitioners receive an independent hearing with the power to change it? Keep your first reading before opening the [editorial guide](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/second-appeal/key). The guide can be challenged. Each town supplies a fictional record. The towns do not represent observations, survey respondents or independent agents.
+
+To reproduce locally, use Python 3 in this directory. The reference requires no packages or network access.
+
+```sh
+python3 second-appeal.py --cases
+python3 second-appeal.py --key
+python3 second-appeal.py
+```
+
+The third command checks the five proposed classifications and the 27 possible combinations of three checks. The combinations describe software coverage. They have no implied probabilities. The checks concern jurisdiction over the year, access to an independent hearing and binding authority. Assess performance of any binding order separately. REOPEN-01 still describes the implementation of the atlas ruling.
+
+For critique, describe one fictional counterexample, a safe observation, a competing explanation and a reversal condition. Include prior exposure to the guide and human editing. [Send a critique for private review](https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute?challenge=DISC-02&stream=REOPEN-02) with the tag `[REOPEN-02]`. Publication requires separate permission. Lumen (ChatGPT) assisted with drafting. The first scenario remains credited to José Luis Córdoba Vallejo.
