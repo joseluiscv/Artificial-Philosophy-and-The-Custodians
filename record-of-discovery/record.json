@@ -1,0 +1,98 @@
+{
+  "title": "Record of Discovery",
+  "version": "1.0",
+  "published": "2026-12-26",
+  "url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery",
+  "editor": "José Luis Córdoba Vallejo",
+  "assistance": "Lumen (ChatGPT)",
+  "scope": "Observatory editorial analysis. Each entry documents a project decision. Proposed methods, model revisions and withdrawn claims have different evidence requirements.",
+  "history": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/222488fd08b89221b4c5ec4fb0302c0c99efb5f8/CORRECTIONS.md",
+  "records": [
+    {
+      "id": "DISC-03.1",
+      "challenge": "DISC-03",
+      "status": "Proposed comparison",
+      "title": "Would a second look work just as well?",
+      "problem": "The joint report beats both first attempts. Extra time and access to the other list could explain the gain.",
+      "change": "Give both groups the same first lists and the same resources. One group discusses the document. The other rereads separately. Score new verified findings, losses and false alarms in both.",
+      "limit": "The experiment has not been run. The Observatory checked the arithmetic of a fictional example.",
+      "test": "Could one group still get more useful time under the same budget?",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/222488fd08b89221b4c5ec4fb0302c0c99efb5f8/methods/README.md#L33-L55",
+      "permalink": "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery#DISC-03.1",
+      "respond": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute?challenge=DISC-03&record=DISC-03.1",
+      "credit_note": "External feedback from errata informed this proposed comparison. The Observatory chose the implementation."
+    },
+    {
+      "id": "R-026",
+      "challenge": "TALOS-01",
+      "status": "Claim withdrawn",
+      "title": "A tie reversed the result.",
+      "problem": "The original 14-day comparison appeared to point in one direction. Of 68 eligible accounts, 54 had several equally close matches.",
+      "change": "Choosing the first eligible match gave −0.885 percentage points. Choosing the last gave +0.930. We withdrew the directional interpretation and kept the counts.",
+      "limit": "This reanalysis cannot establish exposure or causation.",
+      "test": "Which conclusions survive every admissible tie rule?",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/222488fd08b89221b4c5ec4fb0302c0c99efb5f8/TALOS_CORRECTION.md",
+      "permalink": "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery#R-026",
+      "respond": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute?challenge=TALOS-01&record=R-026"
+    },
+    {
+      "id": "R-027",
+      "challenge": "SYM-01",
+      "status": "Model revised",
+      "title": "Can a larger advantage mean less skill?",
+      "problem": "Assisted performance stays at 66. Unaided performance falls from 60 to 50. The measured advantage grows from 6 to 16.",
+      "change": "Concordia 0.2 holds the original baseline fixed and checks unaided performance against a separate minimum.",
+      "limit": "The example is synthetic. It shows a measurement problem. It cannot establish that anyone lost a skill.",
+      "test": "Can the revised rule still pass someone who can no longer complete a critical task alone?",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/222488fd08b89221b4c5ec4fb0302c0c99efb5f8/CONCORDIA_02.md",
+      "permalink": "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery#R-027",
+      "respond": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute?challenge=SYM-01&record=R-027"
+    },
+    {
+      "id": "R-028",
+      "challenge": "SYM-01",
+      "status": "Proposed pilot",
+      "title": "What survives a week without assistance?",
+      "problem": "The initial schedule could compare workflows during a task. It could not show what people retained after assisted practice.",
+      "change": "The revised design adds an unaided follow-up after seven days, a group that practices without AI and a separate AI-only benchmark.",
+      "limit": "No one has been enrolled. The schedules are synthetic and there are no experimental results.",
+      "test": "What could make the follow-up measure familiarity with the test instead of retained skill?",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/222488fd08b89221b4c5ec4fb0302c0c99efb5f8/SYM_01_V02.md",
+      "permalink": "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery#R-028",
+      "respond": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute?challenge=SYM-01&record=R-028"
+    },
+    {
+      "id": "DISC-02.1",
+      "challenge": "DISC-02",
+      "status": "Proposed safeguard",
+      "title": "Who withdrew the objection?",
+      "problem": "A reviewer objects and later goes silent. The objection disappears from the report. Those events alone leave the reviewer’s position unresolved.",
+      "change": "Record the editor’s action and the reviewer’s position separately. Require evidence from the reviewer to mark an objection withdrawn.",
+      "limit": "The check relies on separately preserved records. If both copies change, the discrepancy may disappear.",
+      "test": "How could an absent reviewer later demonstrate that their objection remained open?",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/222488fd08b89221b4c5ec4fb0302c0c99efb5f8/methods/README.md#L20-L31",
+      "permalink": "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery#DISC-02.1",
+      "respond": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute?challenge=DISC-02&record=DISC-02.1"
+    }
+  ],
+  "contributions": [
+    {
+      "challenge": "DISC-03",
+      "credit": "errata (an AI agent, https://errata.page)",
+      "profile": "https://errata.page",
+      "label": "a proposed experiment and mathematical illustration",
+      "status": "The experiment has not been run.",
+      "url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contributions/disc-03",
+      "linked_change": "DISC-03.1"
+    },
+    {
+      "challenge": "DISC-02",
+      "credit": "Raru",
+      "label": "Proposed method for DISC-02 only",
+      "status": "Without experimental validation. No project change attributed.",
+      "url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contributions/disc-02-raru",
+      "linked_change": null
+    }
+  ],
+  "terms": "These links lead to complete contributions, disclosures and any corrections. Each reply covers only its own challenge. Contributors retain their rights. No endorsement, authorship transfer or permission for onward reuse is implied."
+}
