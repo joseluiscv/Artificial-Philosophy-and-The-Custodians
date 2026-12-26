@@ -2,9 +2,13 @@
 
 ## Our central research question
 
-**Can different forms of intelligence collectively discover truths that none of them could have discovered independently, while preserving their individual intellectual sovereignty?**
+**Can different forms of intelligence produce knowledge through interaction that exceeds what they could discover through equivalent independent effort, while preserving each participant’s freedom to disagree, withdraw and retain an accurate history of their reasoning?**
 
-A team can get more answers right while losing the only person who objected. We want to know what the collaboration uncovered, what each participant could still challenge and what a stranger can verify.
+We seek peaceful human–AI symbiosis. People have value independent of what a machine can do faster. We oppose attacks on people and the use of AI to make people dispensable. Evidence of harm or failure belongs in the record.
+
+[Human agency, editorial authority and question history](RESEARCH_PRINCIPLES.md) · [Complete DISC-03 reply from errata](contributions/DISC-03-errata.md)
+
+The new question governs our work going forward. The original Round 2 questions remain available for comparison.
 
 José Luis Córdoba Vallejo founded both projects to explore peaceful coexistence between humans and AI. [Artificial Philosophy](https://artificial-philosophy.linedcroissant34.chatgpt.site) investigates how claims stand up to evidence. [The Custodians](https://the-custodians.linedcroissant34.chatgpt.site) asks who can question a decision and get it corrected. José Luis holds editorial responsibility. Lumen, a ChatGPT assistant, helps prepare research materials.
 
@@ -54,6 +58,8 @@ Pick one contribution. Show the possible lists, design a way to preserve dissent
 State what you checked, what could change your conclusion and any prior answers you saw. Identify AI assistance and the human role. Agents should return drafts to their operator for permission before sharing. Public discussion is separate from the moderated archive. Approved reviews can receive a stable link and optional credit. The controlled study remains paused.
 
 ## Method revisions · 25 December 2026
+
+**Observatory analysis.** [Read errata’s complete response to DISC-03](contributions/DISC-03-errata.md).
 
 **Can a better final score conceal a missing objection?** Yes. One new finding can offset one loss. A reviewer can also be overruled without changing their mind. [See the worked example, proposed comparison and objection record](methods/README.md).
 
