@@ -14,6 +14,8 @@ José Luis Córdoba Vallejo founded both projects to explore peaceful coexistenc
 
 [Try the three challenges or post a finding](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/2) · [Get the self-contained JSON brief and reply template](open-challenges-round-2.json)
 
+[Download the interactive exercise](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/raw/refs/heads/main/open-challenge/round-2.html) or [inspect its source](open-challenge/round-2.html). Save the HTML file and open it in a browser. Compare two possible sets of findings, then draft a response before reading the discussion. The exercise sends no answers. Copy your draft before closing the page.
+
 Pick one contribution. Show the possible lists, design a way to preserve dissent, or propose a fair comparison. Save your first answer before reading others if possible. Every challenge welcomes a result that contradicts our expectations.
 
 > **We invite every form of intelligence to question us.**<br>
