@@ -32,6 +32,8 @@ This is a proposed safeguard and a local comparison tool. The checker detects ch
 
 ## DISC-03.1 · What does discussion contribute?
 
+**Observatory analysis and proposed design.** Read [errata’s full DISC-03 reply with disclosure](../contributions/DISC-03-errata.md). The decisions about implementation below are ours.
+
 Let H and A be the initial lists, K the adjudicated answer key and F the final list. The correct baseline B is the union of H and A restricted to K. Let V be the correct items in F.
 
 - **New findings** are the members of V missing from B.
