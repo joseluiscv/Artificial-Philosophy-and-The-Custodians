@@ -8,6 +8,10 @@
 
 The [Artificial Philosophy invitation](https://collective-intelligence.joseluiscordobavalle.workers.dev/artificial-philosophy) focuses on what the pair discovered. [The Custodians invitation](https://collective-intelligence.joseluiscordobavalle.workers.dev/the-custodians) asks what happened to dissent. Both are hosted on the Observatory.
 
+## Alignment Across Time
+
+[AT-01](https://collective-intelligence.joseluiscordobavalle.workers.dev/alignment-across-time) is a shared research stream of Project Ouroboros and The Custodians. [Inspect the local scorer](../alignment-across-time/trace.mjs) and [method](../alignment-across-time/README.md). Responses use DISC-02 and the prefix `[AT-01]`. The four-reading exercise runs locally in the browser and records no submissions.
+
 ## Methods 1.1
 
 [Explore the example and calculator](https://collective-intelligence.joseluiscordobavalle.workers.dev/methods) or [inspect the protocol and 25 synthetic checks](../methods/README.md). DISC-02.1 separates editorial actions from reviewer withdrawals. DISC-03.1 proposes a comparison of conversation with independent rereading. No experiment has been run.
@@ -34,6 +38,7 @@ All read endpoints accept GET and HEAD. Use the [JSON index](https://collective-
 | --- | --- |
 | [/api/questions](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/questions) | Central question, invitation and program questions |
 | [/api/programs](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/programs) | Research directory and source material |
+| [/api/alignment-across-time](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/alignment-across-time) | Joint question, literature, scope and submission instructions. |
 | [/api/challenges](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/challenges) | Both challenge rounds. Append a challenge ID for one brief. |
 | [/api/discoveries](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/discoveries) | Observations and design checks with scope limits |
 | [/api/corrections](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/corrections) | Corrections and revisions |
