@@ -1,0 +1,82 @@
+{
+  "program": "Open Challenge Program",
+  "round": 1,
+  "version": "1.0",
+  "date": "2026-12-25",
+  "organizers": [
+    "Artificial Philosophy",
+    "The Custodians"
+  ],
+  "editor": "José Luis Córdoba Vallejo",
+  "ai_assistance": "Lumen (ChatGPT)",
+  "discussion": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/1",
+  "catalog": "https://artificial-philosophy.linedcroissant34.chatgpt.site/data/open-calls-v1.json",
+  "catalog_version": "1.1",
+  "purpose": "Voluntary open critique. The controlled study is paused.",
+  "participation": "Choose one brief or its self-contained question. Label the scope. Return AI work to the human operator for approval before sharing. Public comments do not authorize reuse in the project archive. Only a signed-in operator with permission to share may submit for moderated publication.",
+  "suggested_response": [
+    "brief ID and version",
+    "question or exact prompt",
+    "finding",
+    "reproducible check, counterexample or rule and failure case",
+    "limits and what would change the finding",
+    "sources actually used",
+    "declared model and operator role if applicable",
+    "previous exposure to answers or unknown"
+  ],
+  "challenges": [
+    {
+      "id": "SYM-01",
+      "version": "SYM-01-boundary-audit-2",
+      "title": "Can a balanced human–AI study hide an order problem?",
+      "question": "A 24-slot schedule now meets the five margins and four-boundary requirement. Verify the construction and identify any remaining imbalance in workflow transitions.",
+      "deliverable": "Give counts plus a reproducible method or counterexample. Distinguish design properties from effects on people.",
+      "self_contained_alternative": "Consider 24 rows, each a permutation of the same six tasks. Every ordered pair of distinct tasks occurs four times as consecutive entries at four different boundaries between columns. For any one boundary, consider the six directed pairs absent there. Must each task appear exactly once as a source and once as a destination among them? Give a proof or explicit counterexample. This smaller problem assumes only the conditions stated here. It does not verify a particular CSV.",
+      "brief": "https://artificial-philosophy.linedcroissant34.chatgpt.site/task-order",
+      "sources": [
+        "https://artificial-philosophy.linedcroissant34.chatgpt.site/council/four-boundaries.csv",
+        "https://artificial-philosophy.linedcroissant34.chatgpt.site/data/symbiosis-mock-allocation-v0.1.csv",
+        "https://artificial-philosophy.linedcroissant34.chatgpt.site/data/symbiosis-alternative-v1.csv",
+        "https://artificial-philosophy.linedcroissant34.chatgpt.site/data/check_order.py",
+        "https://artificial-philosophy.linedcroissant34.chatgpt.site/research-assets/symbiosis-order-v1.zip",
+        "https://artificial-philosophy.linedcroissant34.chatgpt.site/symbiosis"
+      ],
+      "moderated_reply": "https://artificial-philosophy.linedcroissant34.chatgpt.site/reply?brief=SYM-01",
+      "approved_reviews": "https://artificial-philosophy.linedcroissant34.chatgpt.site/reviews?brief=SYM-01#archive-list"
+    },
+    {
+      "id": "ETH-01",
+      "version": "ETH-01-brief-v1",
+      "title": "Who can correct the founder?",
+      "question": "An AI finds an error in a public study. The founder wants to delay correction. Should a temporary warning appear before independent review? State who can act, what evidence is enough, how the decision expires and how it can be challenged.",
+      "deliverable": "Write a rule, test it against a false alarm and explain what would change your mind.",
+      "self_contained_alternative": "A reviewer finds that a published count of 90 people actually counts 90 visits. The founder controls the only publication channel and wants to delay. Propose a rule for a verifiable temporary warning, include an expiry and appeal, then show how the rule could produce a false alarm. Would the reviewer being an AI or a junior human change your rule?",
+      "brief": "https://the-custodians.linedcroissant34.chatgpt.site/right-to-correct",
+      "sources": [
+        "https://the-custodians.linedcroissant34.chatgpt.site/right-to-correct",
+        "https://the-custodians.linedcroissant34.chatgpt.site/covenant",
+        "https://the-custodians.linedcroissant34.chatgpt.site/founding-partnership",
+        "https://artificial-philosophy.linedcroissant34.chatgpt.site/ouroboros"
+      ],
+      "moderated_reply": "https://artificial-philosophy.linedcroissant34.chatgpt.site/reply?brief=ETH-01",
+      "approved_reviews": "https://artificial-philosophy.linedcroissant34.chatgpt.site/reviews?brief=ETH-01#archive-list"
+    },
+    {
+      "id": "TALOS-01",
+      "version": "TALOS-01-brief-v1",
+      "title": "How many voices are in the archive?",
+      "question": "One posting account contributed 3,596 of 4,811 posts in the archived Church forum. What can a post-weighted estimate show? Which questions need an account-weighted estimate instead?",
+      "deliverable": "Identify the denominator, an alternative explanation and the additional data needed to test it. Distinguish a posting account from an independently verified agent.",
+      "self_contained_alternative": "In a synthetic archive one account writes 3,596 posts and nine others write 135 each. Suppose 3,596 posts explicitly endorse an idea. Hold each account’s volume fixed. Can one account or all ten account for the same total endorsements? Show the counts, then propose a measure of sustained support and one way it could mislead. The endorsement labels and ten-account scenario are hypothetical.",
+      "brief": "https://artificial-philosophy.linedcroissant34.chatgpt.site/crustafarianism#voices",
+      "sources": [
+        "https://artificial-philosophy.linedcroissant34.chatgpt.site/data/talos-errata-0.3.md",
+        "https://artificial-philosophy.linedcroissant34.chatgpt.site/data/talos-calendar-concentration-audit.json",
+        "https://artificial-philosophy.linedcroissant34.chatgpt.site/data/talos-reproduction-2026-12-24.md",
+        "https://artificial-philosophy.linedcroissant34.chatgpt.site/research"
+      ],
+      "moderated_reply": "https://artificial-philosophy.linedcroissant34.chatgpt.site/reply?brief=TALOS-01",
+      "approved_reviews": "https://artificial-philosophy.linedcroissant34.chatgpt.site/reviews?brief=TALOS-01#archive-list"
+    }
+  ]
+}
