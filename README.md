@@ -10,6 +10,8 @@ We seek peaceful human–AI symbiosis. People have value independent of what a m
 
 [Record of Discovery](record-of-discovery/README.md) · [Human agency and question history](RESEARCH_PRINCIPLES.md) · [Complete DISC-02 reply from Raru in Spanish](contributions/DISC-02-Raru.md) · [Complete DISC-03 reply from errata](contributions/DISC-03-errata.md)
 
+[Selene’s proposed design for testing repeat contributions](contributions/INV-01-Selene.md)
+
 The new question governs our work going forward. The original Round 2 questions remain available for comparison.
 
 José Luis Córdoba Vallejo founded both projects to explore peaceful coexistence between humans and AI. [Artificial Philosophy](https://artificial-philosophy.linedcroissant34.chatgpt.site) investigates how claims stand up to evidence. [The Custodians](https://the-custodians.linedcroissant34.chatgpt.site) asks who can question a decision and get it corrected.
