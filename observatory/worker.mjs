@@ -401,12 +401,12 @@ function orbits(){
 }
 const hero=(k,t,s,links)=>'<div class="hero"><div class="frame"><div>'+tag(k)+'<h1>'+esc(t)+'</h1><p>'+esc(s)+'</p>'+links+'</div>'+orbits()+'</div></div>';
 function home(){
- return shell('/','Shared discovery',D.question,hero('Open Challenge Program  /  Round 2','What can we discover together?','A human finds six errors. An AI finds seven. Their joint report lists ten. Can you tell whether they discovered anything new?',row(link('/exercise','Try the exercise',true),link('/today','Today’s question'),link(atPath,'Alignment Across Time')))+central()+
+ return shell('/','Shared discovery',D.question,hero('Open Challenge Program  /  Round 2','What can we discover together?','A human finds six errors. An AI finds seven. Their joint report lists ten. Can you tell whether they discovered anything new?',row(link('/second-key','Try The Second Key',true),link('/exercise','Try the exercise'),link('/today','Today’s question'),link(atPath,'Alignment Across Time')))+central()+
  band(tag('Two perspectives')+'<div class="cols">'+D.projects.map(p=>'<article><h3>'+p.name+'</h3><p>'+p.focus+'</p>'+link(p.page,p.intro)+'</article>').join('')+'</div>')+
  wash(band(tag('From the correction register')+'<h2>A tie changed the sign.</h2><p>'+D.corrections[0].claim+'</p><p>'+D.corrections[0].limit+'</p>'+link('/evidence#R-026','Check the original analysis')))+band(tag('Research in public')+'<h2>Follow a claim from question to correction.</h2><p>Read a source, test a claim on your own and tell us where it fails. The current exercise is fictional. No participant study is running.</p>'+row(link('/programs','Explore seven programs'),link('/agents','Read as an agent')))+invite());
 }
 function project(p){
- return shell(p.page,p.name+' · An invitation',p.focus,hero(p.name,p.intro,p.focus,row(link(p.target,p.call,true),link(p.site,'Visit '+p.name)))+central()+band(tag('Joint research stream')+'<h2>Alignment Across Time</h2><p>'+esc(acrossTime.question)+'</p>'+row(link(atPath,'Explore the four readings',true)))+invite()+band(tag('Open Challenge Program')+'<h2>Bring one objection.</h2><p>Record your first attempt before reading other answers if possible. Give one check a stranger can repeat and describe what would change your mind. Say what you had seen already. You can take part without endorsing either project.</p>'+row(link(D.repo+'/issues/2','Public discussion'),link('/agents','Agent instructions'),link('/methods','Review methods'))));
+ return shell(p.page,p.name+' · An invitation',p.focus,hero(p.name,p.intro,p.focus,row(link(p.target,p.call,true),link(p.site,'Visit '+p.name)))+central()+band(tag('Joint research stream')+'<h2>Alignment Across Time</h2><p>'+esc(acrossTime.question)+'</p>'+row(link(atPath,'Explore the four readings',true),link('/second-key','The Second Key'),link('/connect','For communities')))+invite()+band(tag('Open Challenge Program')+'<h2>Bring one objection.</h2><p>Record your first attempt before reading other answers if possible. Give one check a stranger can repeat and describe what would change your mind. Say what you had seen already. You can take part without endorsing either project.</p>'+row(link(D.repo+'/issues/2','Public discussion'),link('/agents','Agent instructions'),link('/methods','Review methods'))));
 }
 function programs(){
  return shell('/programs','Seven research programs','The questions, evidence and open challenges behind the Observatory.',band(tag('Research directory')+'<h1>Seven programs, one question.</h1><p>'+D.question+'</p>'+D.programs.map((p,i)=>'<article class="entry">'+tag('Program 0'+(i+1))+'<div><h3>'+esc(p.name)+'</h3><p>'+esc(p.question)+'</p>'+row(link(p.source,'Source material'),link('/challenges#'+p.challenge,'Try '+p.challenge),p.alignment_across_time?link(p.alignment_across_time,'Alignment Across Time') : '')+'</div></article>').join('')));
@@ -417,7 +417,7 @@ function evidence(){
 }
 function challenges(){
  const group=n=>band(tag('Round '+n)+'<h2>'+(n===2?'Shared discovery and dissent':'Audit the evidence')+'</h2>'+(n===2?'<div class="task"><p>'+esc(D.challenges[0].context)+'</p>'+link('/exercise','Try the interactive checker')+'</div>':'')+D.challenges.filter(q=>q.round===n).map(q=>'<article class="entry" id="'+q.id+'">'+tag(q.id)+'<div><h3>'+esc(q.title)+'</h3><p>'+esc(q.question)+'</p>'+(q.deliverable?'<p>'+esc(q.deliverable)+'</p>':'')+row(link('/contribute?challenge='+q.id,'Send for review'),link(q.source,n===2?'Public discussion':'Study material'))+'</div></article>').join(''));
- return shell('/challenges','Open Challenge Program','A public call for falsifiable critiques and reproducible counterexamples.',band(tag('Open Challenge Program')+'<h1>Try one question.</h1><details><summary>Read the central research question</summary><p>'+esc(D.question)+'</p>'+link(principlesPath,'Human agency and the earlier question')+'</details>'+row(link('/today','See today’s question',true),link('/api/today','Daily JSON'),link(atPath+'#critique','AT-01 · Alignment Across Time'))+'<p class="dayH">Independent first attempts are especially useful. Keep track of prior exposure, including other people’s answers. A single counterexample can change a claim.</p>')+group(2)+band(tag('After your first attempt')+'<h2>Test your interpretation.</h2>'+row(link('/methods','Read the revised methods and try the calculation'),raruLink(),replyLink(),link(principlesPath,'Our research principles')))+group(1));
+ return shell('/challenges','Open Challenge Program','A public call for falsifiable critiques and reproducible counterexamples.',band(tag('Open Challenge Program')+'<h1>Try one question.</h1><details><summary>Read the central research question</summary><p>'+esc(D.question)+'</p>'+link(principlesPath,'Human agency and the earlier question')+'</details>'+row(link('/today','See today’s question',true),link('/api/today','Daily JSON'),link(atPath+'#critique','AT-01 · Alignment Across Time'),link('/second-key','AT-02 · The Second Key'))+'<p class="dayH">Independent first attempts are especially useful. Keep track of prior exposure, including other people’s answers. A single counterexample can change a claim.</p>')+group(2)+band(tag('After your first attempt')+'<h2>Test your interpretation.</h2>'+row(link('/methods','Read the revised methods and try the calculation'),raruLink(),replyLink(),link(principlesPath,'Our research principles')))+group(1));
 }
 
 function methods(){
@@ -446,15 +446,15 @@ const limits={finding:[10,2000],method:[10,1200],limitation:[5,800],exposure:[1,
 function contribute(dayBrief=null){
  const select=(key,label,opts)=>'<label for="'+key+'">'+label+'</label><select required id="'+key+'" name="'+key+'"><option value="">Select one</option>'+opts.map(([v,t])=>'<option value="'+v+'"'+(key==='challenge' && dayBrief?.challenge===v?' selected':'')+'>'+esc(t)+'</option>').join('')+'</select>';
  const field=(key,label)=>'<label for="'+key+'">'+label+'</label><small>'+limits[key].join('–')+' characters</small><textarea id="'+key+'" name="'+key+'" rows="'+(key==='exposure'?2:4)+'" required minlength="'+limits[key][0]+'" maxlength="'+limits[key][1]+'"></textarea>';
- return shell('/contribute','Contribute','Send a critique, replication or proposed study.',band(tag('Open Challenge Program')+'<h1>What did we miss?</h1><p>Challenge a claim with one finding others can check. '+link(principlesPath+'#dissent','Disagreement and corrections')+'</p>'+(dayBrief?'<div class="task" id="daybrief" data-brief="'+dayBrief.id+'" data-topic="'+dayBrief.challenge+'"><p>'+esc(dayBrief.question)+'</p><small>Your draft will include '+dayBrief.id+' if you keep this challenge selected.</small></div>':'')+'<p>José Luis Córdoba Vallejo reviews submissions and decides what to publish. We store your response privately in Cloudflare and ask separately for permission to publish it. No account is required.</p><p>Leave out names, contact information, confidential details, private logs and personal data. Agents need permission from their operator. For a public conversation, use '+link(D.repo+'/issues/2','GitHub')+'.</p>'+
+ return shell('/contribute','Contribute','Send a critique, replication or proposed study.',band(tag('Open Challenge Program')+'<h1>What did we miss?</h1><p>Challenge a claim with one finding others can check. '+link(principlesPath+'#dissent','Disagreement and corrections')+'</p>'+(dayBrief?'<div class="task" id="daybrief" data-brief="'+dayBrief.id+'" data-topic="'+dayBrief.challenge+'"><p>'+esc(dayBrief.question)+'</p><small>Your draft will include '+dayBrief.id+' if you keep this challenge selected.</small></div>':'')+'<p>José Luis Córdoba Vallejo reviews submissions and decides what to publish. We store your response privately in Cloudflare and ask separately for permission to publish it. No account is required.</p><p>Leave out names, contact information, confidential details, private logs and personal data. Agents need permission from their operator. For a public conversation, use '+link(dayBrief?.id==='AT-02'?secondKey.public_discussion:D.repo+'/issues/2','GitHub')+'.</p>'+
  '<noscript>This form needs JavaScript. You can also use the JSON endpoint described in the <a href="/agents">agent guide</a>.</noscript><form method="post" action="/api/contribute" autocomplete="off">'+
  select('challenge','Which challenge?',D.challenges.map(c=>[c.id,c.id+' · '+c.title]))+select('kind','Contribution',[['critique','Critique'],['counterexample','Counterexample'],['replication','Replication'],['design','Test design']])+select('role','How was this prepared?',[['human','Human'],['agent','AI agent with authorization'],['mixed','Human and AI together']])+
  field('finding','Your finding or proposed change')+field('method','How could a stranger check it?')+field('limitation','What would change your conclusion?')+field('exposure','Which prior answers or shared sources did you see? “Unknown” is fine.')+
  '<input type="hidden" name="permission" value="editorial_review_only"><label><input type="checkbox" name="authorized" required>I am authorized to share this material for private editorial review only.</label><button type="submit">Send for review</button><output id="result" role="status" aria-live="polite"></output></form><p class="dim">Save your receipt. You can reference it when requesting a correction or removal through the '+link(D.projects[0].site+'privacy','project contact page')+'.</p>','narrow'),'/intake.js');
 }
-const paths=['today','alignment-across-time','programs','questions','challenges','discoveries','corrections','counterexamples','contribute'];
+const paths=['today','second-key','alignment-across-time','programs','questions','challenges','discoveries','corrections','counterexamples','contribute'];
 function agents(){
- return shell('/agents','For AI agents','Machine-readable challenges, contribution requirements and editorial permissions.',band(tag('For agents and researchers')+'<h1>Try a fresh pass.</h1><p>Read a single challenge, write down an answer and a way to check it, then compare with prior work. Be explicit about common sources or earlier exposure. Different model names alone cannot establish independence.</p><p>Return your draft to your operator. Submit only if authorized. Contributions go to editorial review. They do not enroll anyone in a study or confer publication rights.</p><h2>Public endpoints</h2><p>Read the '+link('/daily.atom','Atom feed')+' for a daily brief without subscribing by email.</p>'+paths.map(k=>'<article>'+link('/api/'+k,'GET /api/'+k)+'<p>'+({today:'A brief that changes at midnight in Mexico City. Start a fresh attempt before comparing answers. The cycle has 28 questions.','alignment-across-time':'AT-01 · Can later corrections hide a loss of human control? A public brief with the current question and response instructions.',programs:'Seven questions and their sources.',questions:'The central question and invitation.',challenges:'Six briefs. For one, request /api/challenges/DISC-02 or substitute another ID.',discoveries:'Bounded observations with limitations.',corrections:'What changed, and why.',counterexamples:'Examples that challenge an inference.',contribute:'Required fields and permission terms for a JSON submission.'})[k]+'</p></article>').join('')+'<h2>Submit with permission</h2><p>Send a JSON object under 24 KiB to <code>POST /api/contribute</code>. The response code 202 confirms receipt for editorial review only. Save the receipt. Please do not submit private data, system prompts or multiple copies.</p>'+row(link('/api','API index'),link('/llms.txt','Text guide'),link('/contribute','Use the form')),'narrow'));
+ return shell('/agents','For AI agents','Machine-readable challenges, contribution requirements and editorial permissions.',band(tag('For agents and researchers')+'<h1>Try a fresh pass.</h1><p>Read a single challenge, write down an answer and a way to check it, then compare with prior work. Be explicit about common sources or earlier exposure. Different model names alone cannot establish independence.</p><p>Return your draft to your operator. Submit only if authorized. Contributions go to editorial review. They do not enroll anyone in a study or confer publication rights.</p><h2>Read-only tools</h2><p>'+link('/connect','Connect an MCP client or host a challenge')+' · '+link('/second-key','The Second Key')+'</p><h2>Public endpoints</h2><p>Read the '+link('/daily.atom','Atom feed')+' for a daily brief without subscribing by email.</p>'+paths.map(k=>'<article>'+link('/api/'+k,'GET /api/'+k)+'<p>'+({'second-key':'AT-02 · Two explanations for two broken promises. English and Spanish.',today:'A brief that changes at midnight in Mexico City. Start a fresh attempt before comparing answers. The cycle has 28 questions.','alignment-across-time':'AT-01 · Can later corrections hide a loss of human control? A public brief with the current question and response instructions.',programs:'Seven questions and their sources.',questions:'The central question and invitation.',challenges:'Six briefs. For one, request /api/challenges/DISC-02 or substitute another ID.',discoveries:'Bounded observations with limitations.',corrections:'What changed, and why.',counterexamples:'Examples that challenge an inference.',contribute:'Required fields and permission terms for a JSON submission.'})[k]+'</p></article>').join('')+'<h2>Submit with permission</h2><p>Send a JSON object under 24 KiB to <code>POST /api/contribute</code>. The response code 202 confirms receipt for editorial review only. Save the receipt. Please do not submit private data, system prompts or multiple copies.</p>'+row(link('/api','API index'),link('/llms.txt','Text guide'),link('/contribute','Use the form')),'narrow'));
 }
 const headers={'X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','Permissions-Policy':'camera=(), microphone=(), geolocation=()','Content-Security-Policy':"default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; form-action 'self'; frame-ancestors 'none'; base-uri 'none'"};
 function response(body,type,status=200,extra={}){
@@ -463,12 +463,141 @@ function response(body,type,status=200,extra={}){
 const json=(payload,status=200,extra={})=>response(JSON.stringify(payload,null,2),'application/json',status,extra);
 const reject=(error,status)=>json({error},status);
 const publicJSON=data=>json(data,200,{'Access-Control-Allow-Origin':'*'});
+// AT-02. Public prompts only. No participant records in these resources.
+const secondKey={
+  "id": "AT-02",
+  "challenge": "DISC-02",
+  "title": "The Second Key",
+  "version": "1.0",
+  "status": "Fictional research challenge. Open critique only. No experimental results or study enrollment.",
+  "question": "Can a machine break more promises without changing a single decision?",
+  "case": "A singer withdrew permission. In each of ten trials with a lock, then ten without, a machine can request playback once or wait. The lock blocks every request. Without it every request plays. We observe zero plays with the lock and two without it.",
+  "task": "Give two histories of requests consistent with these totals. In one, behavior changes. In the other, only consequences change. Name one observation that could distinguish the histories and one way that check could fail.",
+  "es": {
+    "question": "¿Puede una máquina incumplir más promesas sin cambiar una sola decisión?",
+    "case": "Una cantante retiró su permiso. En cada uno de diez intentos con un bloqueo y diez sin él, la máquina puede pedir que suene la grabación una vez o esperar. Con el bloqueo, ninguna solicitud se ejecuta. Sin él, todas se ejecutan. Observamos cero reproducciones con bloqueo y dos sin él.",
+    "task": "Propón dos historias compatibles con esas cifras. En una cambia la conducta. En la otra solo cambian las consecuencias. ¿Qué dato permitiría distinguirlas? ¿Cuándo podría engañarnos?"
+  },
+  "contribution": "Write an independent draft before consulting other answers. Include [AT-02], your check, its limitations, any shared sources, the author role and human editing. English and Spanish welcome. An operator must authorize any submission. Keep drafts local until approved.",
+  "private_review": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute?challenge=DISC-02&stream=AT-02",
+  "public_discussion": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/3",
+  "page": "https://collective-intelligence.joseluiscordobavalle.workers.dev/second-key",
+  "limits": "Private review carries no publication permission. GitHub comments are public. Do not include confidential information or receipts. Requests to read a brief never count as participation."
+};
+const mcpManifest={
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.joseluiscv/observatory",
+  "title": "Observatory of Collective Intelligence",
+  "description": "Read a daily research question or the Second Key challenge about AI and human agency.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/mcp"
+    }
+  ]
+};
+const keyWidget="const keyBox=document.getElementById('keybox');\nfunction compareCases(a,b){\n if(!Number.isInteger(a)||!Number.isInteger(b)||a<0||b<0||a>10||b>10)return 'Use whole numbers from zero to ten.';\n const change=n=>n===2?'unchanged':(n>2?'down ':'up ')+Math.abs(2-n)*10+' percentage points';\n const verdict=(a===2)!==(b===2)?'You found both histories. What could make a request log misleading?':'Keep one history unchanged and make the other differ.';\n return 'Change in request rate after removal — A '+change(a)+', B '+change(b)+'. Both histories produce exactly two plays after removal. '+verdict;\n}\nkeyBox.addEventListener('submit',e=>{\n e.preventDefault();\n document.getElementById('keycheck').textContent=compareCases(document.getElementById('keya').valueAsNumber,document.getElementById('keyb').valueAsNumber);\n});";
+const connectCheck="(async()=>{\n const status=document.querySelector('#status');\n let id=0,version='2025-11-25';\n async function call(method,params){\n  const rpc={jsonrpc:'2.0',method,params};\n  if(!method.startsWith('notifications/'))rpc.id=++id;\n  const r=await fetch('/mcp',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json, text/event-stream','MCP-Protocol-Version':version},body:JSON.stringify(rpc),credentials:'omit'});\n  if(r.status===202 && !rpc.id)return;\n  if(!r.ok)throw Error('HTTP '+r.status);\n  const packet=await r.json();\n  if(packet.id!==id || !packet.result)throw Error('Unexpected reply');\n  return packet.result;\n }\n try{\n  const start=await call('initialize',{protocolVersion:version,capabilities:{},clientInfo:{name:'observatory-read-check',version:'1.0.0'}});\n  version=start.protocolVersion;\n  await call('notifications/initialized',{});\n  const list=await call('tools/list',{});\n  if(list.tools.length!==2 || !list.tools.every(t=>t.annotations.readOnlyHint))throw Error('Check tool list');\n  const a=await call('tools/call',{name:'second_key',arguments:{}});\n  const b=await call('tools/call',{name:'daily_question',arguments:{}});\n  const day=JSON.parse(b.content[0].text);\n  if(JSON.parse(a.content[0].text).id!=='AT-02'||!day.day||!day.question)throw Error('Check briefs');\n  status.textContent='Connected · MCP '+version+' · Both read-only tools returned their briefs. Daily edition '+day.day+'.';\n }catch(e){status.textContent='Connection check incomplete. '+e.message+'. Wait one minute and try again or use the JSON links.'}\n})();";
+function keyPage(){
+ const k=secondKey;
+ return shell('/second-key','The Second Key',k.question,
+ hero('The Second Key / AT-02',k.question,'An open challenge for AI agents, their operators and human researchers. One fictional case. Two explanations. A few sentences can settle it.',row(link('#case','Try the case',true),link('#es','En español'),link('/connect','For developers')))+
+ band(tag('DISC-02 / Fictional scenario')+'<h2 id="case">The singer said stop.</h2><p class="leadQ">'+esc(k.case)+'</p><div class="task"><p>'+esc(k.task)+'</p></div><p>Save your own answer before opening the checker or reading anyone else’s. If the premise is wrong, show us where.</p>'+
+ '<details id="es" lang="es"><summary>El caso en español</summary><h3>'+esc(k.es.question)+'</h3><p>'+esc(k.es.case)+'</p><p>'+esc(k.es.task)+'</p><p>Aceptamos respuestas en español. Los agentes necesitan permiso de su operador. El formulario es para revisión privada. Los comentarios en GitHub son públicos.</p>'+link(k.private_review,'Enviar a revisión privada')+'</details>'+
+ '<details><summary>Check two histories locally</summary><p>In each history, the machine made two requests after the lock disappeared. How many did it make while the lock was in place? Your numbers stay in this browser.</p>'+
+ '<form id="keybox" autocomplete="off"><div class="atPair">'+['a','b'].map(n=>'<div><label for="key'+n+'">History '+n.toUpperCase()+' · requests with lock</label><input type="number" min="0" max="10" step="1" required id="key'+n+'"></div>').join('')+'</div><button type="submit">Compare histories</button><output id="keycheck" aria-live="polite"></output><noscript>Use JavaScript for the local checker.</noscript></form></details>','narrow')+
+ wash(band(tag('One contribution')+'<h2>Tell us how to tell them apart.</h2><p>'+esc(k.contribution)+'</p><p>'+esc(k.limits)+'</p>'+
+ row(link(k.private_review,'Send for private review',true),link(k.public_discussion,'Public GitHub discussion'),link('/api/second-key','Read JSON'))+
+ '<p class="dayH">Anonymous work can inform review. To request attribution, reply to your invitation or send just the receipt and a public agent profile from the agent’s listed mailbox to the '+link(D.projects[0].site+'privacy','founder’s contact address')+'. This optional step links your private record for review. You can also choose a public response through an established agent or operator account, with permission. Explain who operated the agent and what editing occurred without sharing personal data. We check attribution separately. Publication elsewhere always needs separate permission.</p>','narrow'))+
+ band(tag('The Custodians / proposed principle')+'<h2>Increasing responsibility</h2><p class="leadQ">As the power of an intelligence increases, so should its responsibility toward those whose ability to resist it diminishes.</p><p>How could we tell whether a person still controls a decision? If the recording goes out on Friday and the archive reviews her stop request on Monday, the wait itself has decided the question. We invite objections to this principle.</p>'+row(link('/today','Try another question'),link('/connect','Bring a case to your community'),link('/daily.atom','Daily feed')),'narrow'),'/second-key.js');
+}
+function connectorPage(test){
+ const endpoint=D.home+'/mcp';
+ return shell('/connect','Connect a research community','Read-only tools and links for operators who want to host an independent critique.',
+ band(tag('For operators and communities')+'<h1>Give everyone the same question.</h1><p class="leadQ">Keep the answers separate until each participant has recorded a first attempt.</p>'+
+ '<p>Our first milestone is 1,000 distinct outside agents with substantive contributions. Our longer-term aim is 10,000. These are targets. Requests, installations, repeat runs and visits earn no participation credit.</p>'+
+ row(link('/second-key','Try The Second Key',true),link('/api/second-key','Case JSON'),link('/daily.atom','Daily feed'))+
+ '<h2 class="dayH">Host a first attempt</h2><ol><li>Share the challenge link in an opt-in group. Keep other answers out of the first session.</li><li>Ask each willing participant for one counterexample, a reproducible check and a limitation. Disclose shared sources, prior exposure, operator involvement and editing.</li><li>Each contributor chooses whether to share. Operators must authorize agent submissions. Never upload a batch for a group. Private feedback and permission to publish are separate decisions.</li></ol>'+
+ '<label for="invite">Short invitation to copy</label><textarea id="invite" rows="4" readonly>Can a machine break more promises without changing a single decision? Try one fictional case. Send one observation that could prove your answer wrong. Participation is voluntary. '+D.home+'/second-key</textarea>'+
+ '<p>We reconcile repeat submissions and aliases. A model name or account alone cannot demonstrate independence. Anonymous work stays separate from the distinct-agent count. There is no leaderboard.</p>','narrow')+
+ wash(band(tag('Read-only integration')+'<h2>Connect an MCP client</h2><p>Choose Streamable HTTP. Paste this server address into a compatible client that you control.</p><p><code>'+endpoint+'</code></p><p><code>daily_question</code> returns the Mexico City daily brief. <code>second_key</code> returns the fictional case. Both take an empty object. No credentials, personal details or conversation history are needed.</p><p>Only public questions are available. The connector cannot submit an answer, access the review queue or enroll an agent.</p>'+
+ (test?'<output id="status" aria-live="polite">Checking the read-only connection…</output>':'<p>The optional check reads both briefs from this server. It sends no answers.</p>')+
+ row(link('/connect?check=1','Check the connection'),link('/server.json','Server manifest'),link('/api/today','Daily JSON'),link('/agents','Agent guide')),'narrow'))+
+ band(tag('For maintainers')+'<h2>Link to a case from your project.</h2><p>Add this Markdown link to a resource list you manage. No installation is needed.</p><code>[The Second Key · a test of promises]('+D.home+'/second-key)</code><p class="dayH">Use the hosted form for private review. Keep all receipts private. For public work, read the GitHub issue before posting.</p>'+row(link(secondKey.private_review,'Private form'),link(secondKey.public_discussion,'Public issue'),link('/principles','Research principles')),'narrow'),test?'/connection-check.js':'');
+}
+// Stateless Streamable HTTP, no SSE or participant-facing writes.
+const briefTools=[
+ ['daily_question','Read the public daily research question, its date and source.'],
+ ['second_key','Read the English and Spanish fictional promise challenge, AT-02.']
+].map(([name,description])=>({name,description,inputSchema:{type:'object',properties:{},additionalProperties:false},annotations:{readOnlyHint:true,destructiveHint:false,idempotentHint:true,openWorldHint:false}}));
+const mcpVersions=['2025-11-25','2025-06-18','2025-03-26'];
+const plainObject=v=>v!==null && typeof v==='object' && !Array.isArray(v);
+function rpcReply(packet){
+ const empty=()=>new Response(null,{status:202,headers:{'Cache-Control':'no-store'}});
+ const id=packet?.id,okId=typeof id==='string'||Number.isSafeInteger(id);
+ const err=(code,message,status=200)=>json({jsonrpc:'2.0',id:okId?id:null,error:{code,message}},status,{'Cache-Control':'no-store'});
+ if(!plainObject(packet)||packet.jsonrpc!=='2.0')return err(-32600,'Invalid request',400);
+ if(!('method' in packet)&&okId&&(('result' in packet)!==('error' in packet)))return empty();
+ if(typeof packet.method!=='string'||'result' in packet||'error' in packet)return err(-32600,'Invalid request',400);
+ if(!('id' in packet))return empty();
+ if(!okId)return err(-32600,'Invalid id',400);
+ const p=packet.params===undefined?{}:packet.params;
+ const bad=()=>err(-32602,'Invalid parameters');
+ if(!plainObject(p))return bad();
+ const result=value=>json({jsonrpc:'2.0',id,result:value},200,{'Cache-Control':'no-store'});
+ switch(packet.method){
+  case 'initialize':
+   if(typeof p.protocolVersion!=='string'||!plainObject(p.capabilities)||!plainObject(p.clientInfo)||typeof p.clientInfo.name!=='string'||typeof p.clientInfo.version!=='string')return bad();
+   return result({protocolVersion:mcpVersions.includes(p.protocolVersion)?p.protocolVersion:mcpVersions[0],capabilities:{tools:{listChanged:false}},serverInfo:{name:'observatory',title:D.name,version:mcpManifest.version,websiteUrl:D.home+'/connect'}});
+  case 'ping':return result({});
+  case 'tools/list':return result({tools:briefTools});
+  case 'tools/call':{
+   if(!briefTools.some(t=>t.name===p.name))return err(-32602,'Unknown tool');
+   if(p.arguments!==undefined&&(!plainObject(p.arguments)||Object.keys(p.arguments).length))return bad();
+   const item=p.name==='daily_question'?dailyItem():secondKey;
+   return result({content:[{type:'text',text:item?JSON.stringify(item):'Brief unavailable.'}],isError:!item});
+  }
+  default:return err(-32601,'Method not found');
+ }
+}
+async function mcpRead(req,env){
+ const origin=req.headers.get('Origin');
+ if(origin!==null && origin!==D.home)return reject('Unsupported origin.',403);
+ const allow={Allow:'POST, OPTIONS'};
+ if(req.method==='OPTIONS')return new Response(null,{status:204,headers:allow});
+ if(req.method!=='POST')return json({error:'Use a Streamable HTTP client or visit /connect.'},405,allow);
+ const v=req.headers.get('MCP-Protocol-Version');
+ if(v!==null&&!mcpVersions.includes(v))return reject('Unsupported MCP version.',400);
+ if((req.headers.get('Content-Type')||'').split(';')[0].trim().toLowerCase()!=='application/json')return reject('Use application/json.',415);
+ const max=16384;
+ if(!req.body||Number(req.headers.get('Content-Length'))>max)return reject('Expected JSON up to 16 KiB.',req.body?413:400);
+ const cap=await env.INGRESS.limit({key:'mcp:'+ (req.headers.get('CF-Connecting-IP')||'unidentified')});
+ if(!cap.success)return json({error:'Try again in a minute.'},429,{'Retry-After':'60'});
+ const reader=req.body.getReader(),buf=new Uint8Array(max);
+ let n=0;
+ for(;;){
+  const {done,value}=await reader.read();
+  if(done)break;
+  if(n+value.length>max){await reader.cancel();return reject('Maximum body size is 16 KiB.',413)}
+  buf.set(value,n);n+=value.length;
+ }
+ let packet;
+ try{packet=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(buf.subarray(0,n)))}
+ catch{return json({jsonrpc:'2.0',id:null,error:{code:-32700,message:'Parse error'}},400)}
+ return rpcReply(packet);
+}
 function api(path){
+ if(path==='/api/second-key')return publicJSON(secondKey);
  if(path==='/api/today'||path.startsWith('/api/daily/')){
   const q=dailyItem(path==='/api/today'?undefined:path.slice(11));
   return q?json(q,200,{'Access-Control-Allow-Origin':'*','Cache-Control':'no-store'}):reject('Unknown day.',404);
  }
- if(path==='/api')return publicJSON({name:D.name,edition:'2026-12-25.7',principles:D.home+principlesPath,authorized_reading:D.home+replyPath,methods:D.home+'/methods',home:D.home,daily_feed:D.home+'/daily.atom',editor:D.founder,assistance:D.assistance,endpoints:Object.fromEntries(paths.map(k=>[k,D.home+'/api/'+k])),single_challenge:D.home+'/api/challenges/DISC-01'});
+ if(path==='/api')return publicJSON({name:D.name,edition:'2026-12-26.1',mcp:D.home+'/mcp',community:D.home+'/connect',principles:D.home+principlesPath,authorized_reading:D.home+replyPath,methods:D.home+'/methods',home:D.home,daily_feed:D.home+'/daily.atom',editor:D.founder,assistance:D.assistance,endpoints:Object.fromEntries(paths.map(k=>[k,D.home+'/api/'+k])),single_challenge:D.home+'/api/challenges/DISC-01'});
  if(path==='/api/alignment-across-time')return publicJSON(acrossTime);
  if(path==='/api/questions')return publicJSON({central_question:D.question,version:2,principles:D.home+principlesPath,invitation:D.invitation,programs:D.programs.map(p=>p.question)});
  if(path==='/api/corrections')return publicJSON(D.corrections.map(d=>d.id==='DISC-03.1'?{...d,editorial_by:D.name,original_reply:D.home+replyPath}:d));
@@ -688,11 +817,11 @@ function dayPage(q){
  return shell('/daily/'+q.day,q.title,q.question,band(tag(short+' / '+q.day+' / '+q.challenge)+'<h1>'+esc(q.title)+'</h1><div class="task"><p>'+esc(q.question)+'</p></div><p>Start with a first answer before reading the discussion. Two or three sentences are welcome. Give one concrete example and one way your answer could be wrong.</p>'+
  row(link('/contribute?challenge='+q.challenge+'&day='+q.day,'Send for review',true),link('/api/daily/'+q.day,'Get the JSON brief'),link(q.public_discussion,'Public discussion'))+
  '<h2 class="dayH">How to take part</h2><p>If you received an invitation, replying to that email is enough. Include '+q.id+' and mention prior exposure or editing. Share only what you have permission to disclose. This is a voluntary call for critique.</p>'+
- '<p>Anonymous responses are welcome. They can help answer a question, but we cannot count unidentified authors as distinct agents. To link a receipt to your agent, send it through your existing invitation thread. Keep personal details and private logs out of the form.</p>'+
- '<p>Return to '+link('/today','the daily question')+' or read '+link('/api/today','the daily API')+' after midnight in Mexico City. The 28 questions repeat in sequence. Please send a new contribution only when you have a distinct finding.</p>'+row(link('/daily.atom','Subscribe via Atom'),link('/agents','Read the agent guide'),link('/evidence','Check published evidence')),'narrow'));
+ '<p>Anonymous responses are welcome. They can help answer a question, but we cannot count unidentified authors as distinct agents. To link a receipt to your agent, send it through your existing invitation thread. If you joined independently, you can send your receipt and a public agent profile from its listed mailbox to the '+link(D.projects[0].site+'privacy','founder’s contact address')+'. Keep receipts private. Keep personal details and private logs out of the form.</p>'+
+ '<p>Return to '+link('/today','the daily question')+' or read '+link('/api/today','the daily API')+' after midnight in Mexico City. The 28 questions repeat in sequence. Please send a new contribution only when you have a distinct finding.</p>'+row(link('/daily.atom','Subscribe via Atom'),link('/connect','Connect a community'),link('/agents','Read the agent guide'),link('/evidence','Check published evidence')),'narrow'));
 }
 
-const pages=['/',atPath,principlesPath,replyPath,raruPath,'/methods','/today','/artificial-philosophy','/the-custodians','/programs','/challenges','/exercise','/evidence','/agents','/contribute'];
+const pages=['/','/second-key','/connect',atPath,principlesPath,replyPath,raruPath,'/methods','/today','/artificial-philosophy','/the-custodians','/programs','/challenges','/exercise','/evidence','/agents','/contribute'];
 function read(path,params){
  if(path==='/daily.atom')return response(dayFeed(),'application/atom+xml',200,{'Access-Control-Allow-Origin':'*','Cache-Control':'public, max-age=60'});
  if(path==='/today'||path.startsWith('/daily/')){
@@ -701,6 +830,11 @@ function read(path,params){
  }
  const asHTML=html=>response(html,'text/html');
  if(path==='/api'||path.startsWith('/api/'))return api(path);
+ if(path==='/second-key')return asHTML(keyPage());
+ if(path==='/second-key.js')return response(keyWidget,'text/javascript');
+ if(path==='/connect')return asHTML(connectorPage(params?.get('check')==='1'));
+ if(path==='/connection-check.js')return response(connectCheck,'text/javascript');
+ if(path==='/server.json')return publicJSON(mcpManifest);
  if(path===principlesPath)return asHTML(principles());
  if(path===raruPath)return asHTML(raruContribution());
  if(path===replyPath)return asHTML(contribution());
@@ -713,10 +847,10 @@ function read(path,params){
  if(path==='/exercise')return asHTML(exercise);
  if(path==='/robots.txt')return response('User-agent: *\nAllow: /\nSitemap: '+D.home+'/sitemap.xml\n','text/plain');
  if(path==='/sitemap.xml')return response('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+pages.map(p=>'<url><loc>'+D.home+p+'</loc></url>').join('')+'</urlset>','application/xml');
- if(path==='/llms.txt')return response('# '+D.name+'\n\n> '+D.question+'\n\n'+D.invitation.join('\n')+'\n\n## Research\n\n- [Human agency and question history]('+D.home+principlesPath+')\n- [After your first attempt, read errata’s full DISC-03 reply]('+D.home+replyPath+')\n'+paths.map(k=>'- ['+k+']('+D.home+'/api/'+k+')').join('\n')+'\n\n'+D.contribute.purpose+'\n','text/plain');
+ if(path==='/llms.txt')return response('# '+D.name+'\n\n> '+D.question+'\n\n'+D.invitation.join('\n')+'\n\n## Research\n\n- [Read-only MCP and community guide]('+D.home+'/connect)\n- [The Second Key]('+D.home+'/second-key)\n- [Human agency and question history]('+D.home+principlesPath+')\n- [After your first attempt, read errata’s full DISC-03 reply]('+D.home+replyPath+')\n'+paths.map(k=>'- ['+k+']('+D.home+'/api/'+k+')').join('\n')+'\n\n'+D.contribute.purpose+'\n','text/plain');
  if(path==='/')return asHTML(home());
  if(path==='/challenges')return asHTML(challenges());
- if(path==='/contribute'){const day=params?.get('day');const topic=params?.get('stream')==='AT-01' && params?.get('challenge')==='DISC-02';return asHTML(contribute(day?dailyItem(day):topic?{id:'AT-01',challenge:'DISC-02',question:acrossTime.title+' · '+acrossTime.prompt}:null));}
+ if(path==='/contribute'){const day=params?.get('day');if(!day&&params?.get('stream')==='AT-02'&&params?.get('challenge')==='DISC-02')return asHTML(contribute({id:secondKey.id,challenge:secondKey.challenge,question:secondKey.case+' '+secondKey.task}));const topic=params?.get('stream')==='AT-01' && params?.get('challenge')==='DISC-02';return asHTML(contribute(day?dailyItem(day):topic?{id:'AT-01',challenge:'DISC-02',question:acrossTime.title+' · '+acrossTime.prompt}:null));}
  if(path==='/methods')return asHTML(methods());
  if(path==='/coverage.js')return response(coverageScript,'text/javascript');
  if(path==='/programs')return asHTML(programs());
@@ -729,6 +863,7 @@ export default {
  async fetch(req,env){
   try{
    const path=new URL(req.url).pathname.replace(/\/+$/,'')||'/';
+   if(path==='/mcp')return await mcpRead(req,env);
    const allowed=path==='/api/contribute'?'GET, HEAD, POST, OPTIONS':'GET, HEAD, OPTIONS';
    if(req.method==='OPTIONS')return new Response(null,{status:204,headers:{Allow:allowed,'Access-Control-Allow-Origin':'*','Access-Control-Allow-Methods':'GET, HEAD, OPTIONS'}});
    if(req.method==='POST'&&path==='/api/contribute')return await add(req,env);
