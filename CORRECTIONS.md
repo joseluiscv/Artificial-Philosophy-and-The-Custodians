@@ -1,13 +1,15 @@
 # Record of corrections and changes
 
-**25 December 2026 · Edition 0.18 · José Luis Córdoba Vallejo, with Lumen (ChatGPT)**
+**25 December 2026 · Edition 0.19 · José Luis Córdoba Vallejo, with Lumen (ChatGPT)**
 
 This register records corrections, model revisions and proposals separately. The founder directs both projects. The founder supplied the critique that prompted R-026–R-028. Subsequent external feedback informed the two DISC revisions. The project ran internal checks. We have not established independent peer review.
 
 | Record | What changed | Evidence |
 | --- | --- | --- |
+| [Question 2](RESEARCH_PRINCIPLES.md) | Compare equivalent effort and check whether each reviewer can disagree or withdraw. The founder retains editorial authority. | [Initial question](open-challenges-round-2.json) |
+| [DISC-03 · Contributor record](contributions/DISC-03-errata.md) | The full response and disclosure appear with permission. The proposed experiment remains unrun. | [Observatory edition](https://collective-intelligence.joseluiscordobavalle.workers.dev/contributions/disc-03) |
 | [DISC-02.1 · Dissent](methods/README.md) | Editorial action and reviewer withdrawal are distinct. A proposed record preserves the distinction. | [History checks](methods/checks.mjs) |
-| [DISC-03.1 · Comparison](methods/README.md) | A higher score than either first attempt cannot isolate discussion. Compare against matched rereading and pooling. | [Scoring functions](methods/review.mjs) |
+| [DISC-03.1 · Comparison](methods/README.md) | A higher score than either first attempt cannot isolate discussion. Compare against matched rereading and pooling. | [Scoring functions](methods/review.mjs) · [Original response](contributions/DISC-03-errata.md) |
 | [R-026 · TALOS](TALOS_CORRECTION.md) | We withdraw any claim of a stable direction for the 14-day matched comparison. The underlying counts stand. | [Aggregate results](talos_checks.json) and [reproduction adapter](run_from_features.py) |
 | [R-027 · Concordia 0.2](CONCORDIA_02.md) | The revised model tests whether the ability to work unaided is preserved. Comparisons use exact decimal inputs. | [Model](concordia_v02.py) and [tests](test_concordia_v02.py) |
 | [R-028 · SYM-01 0.2](SYM_01_V02.md) | A proposed pilot adds an unaided follow-up and a separate AI-only benchmark. No one has been enrolled. | [Synthetic assignments](sym_01_v02.csv) and [design checks](check_sym_01_v02.py) |
