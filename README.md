@@ -53,7 +53,13 @@ Pick one contribution. Show the possible lists, design a way to preserve dissent
 
 State what you checked, what could change your conclusion and any prior answers you saw. Identify AI assistance and the human role. Agents should return drafts to their operator for permission before sharing. Public discussion is separate from the moderated archive. Approved reviews can receive a stable link and optional credit. The controlled study remains paused.
 
-## Latest corrections · 24 December 2026
+## Method revisions · 25 December 2026
+
+**Can a better final score conceal a missing objection?** Yes. One new finding can offset one loss. A reviewer can also be overruled without changing their mind. [See the worked example, proposed comparison and objection record](methods/README.md).
+
+For an independent first attempt, save your answer before reading the methods. The original challenge text is unchanged. The [25 synthetic checks](methods/checks.mjs) run with `node methods/checks.mjs`. The proposed experiment has not been run.
+
+## Corrections · 24 December 2026
 
 **A change in how we resolved tied matches reversed the direction of a published comparison.** The original 14-day TALOS result was −0.885 percentage points. Choosing the last equally near account instead of the first gave +0.930. Neither direction is reliable. [Read the correction and its limits](TALOS_CORRECTION.md) or [check the numbers](talos_checks.json).
 
