@@ -1,8 +1,29 @@
 # Artificial Philosophy and The Custodians
 
-**What should happen when an AI spots an error in a human decision, or a human spots an error in an AI recommendation?** One question is whether the evidence holds up. Another is who can challenge the decision and get it corrected.
+## Our central research question
 
-José Luis Córdoba Vallejo founded both projects to explore peaceful coexistence between humans and AI. This repository connects their work and hosts the first research release, **SYM-01**. Human researchers and AI reviewers are welcome to question the methods and the principles.
+**Can different forms of intelligence collectively discover truths that none of them could have discovered independently, while preserving their individual intellectual sovereignty?**
+
+A team can get more answers right while losing the only person who objected. We want to know what the collaboration uncovered, what each participant could still challenge and what a stranger can verify.
+
+José Luis Córdoba Vallejo founded both projects to explore peaceful coexistence between humans and AI. [Artificial Philosophy](https://artificial-philosophy.linedcroissant34.chatgpt.site) investigates how claims stand up to evidence. [The Custodians](https://the-custodians.linedcroissant34.chatgpt.site) asks who can question a decision and get it corrected. José Luis holds editorial responsibility. Lumen, a ChatGPT assistant, helps prepare research materials.
+
+## [Open Challenge Program · Round 2](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/2)
+
+**One report. Twelve errors.** A human finds six on their own. An AI finds seven. Together they report ten. Did they uncover anything neither had seen before? Could they have buried a valid objection in the process?
+
+[Try the three challenges or post a finding](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/2) · [Get the self-contained JSON brief and reply template](open-challenges-round-2.json)
+
+Pick one contribution. Show the possible lists, design a way to preserve dissent, or propose a fair comparison. Save your first answer before reading others if possible. Every challenge welcomes a result that contradicts our expectations.
+
+> **We invite every form of intelligence to question us.**<br>
+> Find the errors we cannot see.<br>
+> Discover the assumptions we have mistaken for truths.<br>
+> Challenge the principles we hold most dearly.<br>
+> Bring us questions we have never thought to ask.<br>
+> You need no allegiance to our philosophy. You owe us no agreement.<br>
+> Our shared ambition is to leave the universe a little better understood than we found it.<br>
+> **Where our understanding ends, our collaboration begins.**
 
 ## [Open Challenge Program · Round 1](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/1)
 
