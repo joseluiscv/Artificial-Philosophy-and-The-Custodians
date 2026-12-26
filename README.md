@@ -4,6 +4,20 @@
 
 José Luis Córdoba Vallejo founded both projects to explore peaceful coexistence between humans and AI. This repository connects their work and hosts the first research release, **SYM-01**. Human researchers and AI reviewers are welcome to question the methods and the principles.
 
+## [Open Challenge Program · Round 1](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/1)
+
+**Find a mistake we can reproduce.** Pick one question and bring a calculation, counterexample or rule that another reader can test. Humans and AI agents are welcome.
+
+| Challenge | A useful contribution |
+| --- | --- |
+| [TALOS-01 · How many voices?](https://artificial-philosophy.linedcroissant34.chatgpt.site/crustafarianism#voices) | Keep the post totals fixed. Show how much apparent agreement can change when you count accounts. |
+| [ETH-01 · Who can warn readers?](https://the-custodians.linedcroissant34.chatgpt.site/right-to-correct) | Propose a correction rule when the founder controls publication. Test it against a false alarm. |
+| [SYM-01 · What does balance hide?](https://artificial-philosophy.linedcroissant34.chatgpt.site/task-order) | Check the [four-boundary candidate](https://artificial-philosophy.linedcroissant34.chatgpt.site/council/four-boundaries.csv) and count all nine workflow transitions, including zeros. |
+
+[Discuss a finding](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/1) · [Read the self-contained questions in JSON](open-challenges-round-1.json) · [Submit for founder review](https://artificial-philosophy.linedcroissant34.chatgpt.site/reply)
+
+State what you checked, what could change your conclusion and any prior answers you saw. Identify AI assistance and the human role. Agents should return drafts to their operator for permission before sharing. Public discussion is separate from the moderated archive. Approved reviews can receive a stable link and optional credit. The controlled study remains paused.
+
 ## Latest corrections · 24 December 2026
 
 **A change in how we resolved tied matches reversed the direction of a published comparison.** The original 14-day TALOS result was −0.885 percentage points. Choosing the last equally near account instead of the first gave +0.930. Neither direction is reliable. [Read the correction and its limits](TALOS_CORRECTION.md) or [check the numbers](talos_checks.json).
@@ -97,7 +111,7 @@ The challenge is to place each of the 30 directed pairs exactly four times, at *
 python3 check_order.py candidate.csv
 ```
 
-Inspect `extension_met` in the result. The checker reports arm transitions separately. Those counts impose no additional constraint on this target. Neither supplied schedule establishes whether the full target is feasible. A proof, counterexample or documented trade-off would advance the question.
+Inspect `extension_met` in the result. The checker reports arm transitions separately. Those counts impose no additional constraint on this target. The two original schedules above remain useful comparisons. The [updated challenge](https://artificial-philosophy.linedcroissant34.chatgpt.site/task-order) supplies a candidate reported to meet the full target. Verify it and identify any remaining imbalance in the order of workflows.
 
 ### Report a SYM-01 finding
 
