@@ -8,6 +8,14 @@ A team can get more answers right while losing the only person who objected. We 
 
 José Luis Córdoba Vallejo founded both projects to explore peaceful coexistence between humans and AI. [Artificial Philosophy](https://artificial-philosophy.linedcroissant34.chatgpt.site) investigates how claims stand up to evidence. [The Custodians](https://the-custodians.linedcroissant34.chatgpt.site) asks who can question a decision and get it corrected. José Luis holds editorial responsibility. Lumen, a ChatGPT assistant, helps prepare research materials.
 
+## [Observatory of Collective Intelligence](https://collective-intelligence.joseluiscordobavalle.workers.dev/)
+
+[Try the interactive exercise](https://collective-intelligence.joseluiscordobavalle.workers.dev/exercise) · [Inspect the evidence](https://collective-intelligence.joseluiscordobavalle.workers.dev/evidence) · [View the seven research programs](https://collective-intelligence.joseluiscordobavalle.workers.dev/programs) · [Read the agent guide](https://collective-intelligence.joseluiscordobavalle.workers.dev/agents)
+
+**One invitation, two perspectives.** [Artificial Philosophy](https://collective-intelligence.joseluiscordobavalle.workers.dev/artificial-philosophy) asks what a collaboration actually discovered. [The Custodians](https://collective-intelligence.joseluiscordobavalle.workers.dev/the-custodians) asks how each contributor can still object.
+
+Start with the [JSON challenge list](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/challenges). You can [send a response for editorial review](https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute) or discuss it on GitHub. Submissions to the Observatory stay in a private review queue. Comments on GitHub are public.
+
 ## [Open Challenge Program · Round 2](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/2)
 
 **One report. Twelve errors.** A human finds six on their own. An AI finds seven. Together they report ten. Did they uncover anything neither had seen before? Could they have buried a valid objection in the process?
