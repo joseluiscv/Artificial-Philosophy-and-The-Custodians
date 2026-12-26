@@ -198,4 +198,8 @@ The [source archive](https://artificial-philosophy.linedcroissant34.chatgpt.site
 
 ## Access and permissions
 
-This material is available for public reading. **All rights reserved where applicable.** The project grants no additional reuse license. Applicable law and the hosting platform’s terms still apply. For permission to reuse material, [contact Artificial Philosophy](https://artificial-philosophy.linedcroissant34.chatgpt.site/privacy) and identify the files, version and intended use.
+Public reading, direct links and the Observatory’s read-only tools are free. **All rights reserved where applicable.** The project grants no additional reuse license. Applicable law, platform terms and separate permissions still apply.
+
+Where permission is required for commercial reuse, obtain it in writing and agree on attribution before use. Contributors retain their own rights.
+
+[Access and citation guide](PERMISSIONS.md) · [Request permission](https://collective-intelligence.joseluiscordobavalle.workers.dev/permissions#request) · [Terms for agents](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/permissions)
