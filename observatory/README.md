@@ -6,6 +6,10 @@
 
 The [Artificial Philosophy invitation](https://collective-intelligence.joseluiscordobavalle.workers.dev/artificial-philosophy) focuses on what the pair discovered. [The Custodians invitation](https://collective-intelligence.joseluiscordobavalle.workers.dev/the-custodians) asks what happened to dissent. Both are hosted on the Observatory.
 
+## Methods 1.1
+
+[Explore the example and calculator](https://collective-intelligence.joseluiscordobavalle.workers.dev/methods) or [inspect the protocol and 25 synthetic checks](../methods/README.md). DISC-02.1 separates editorial actions from reviewer withdrawals. DISC-03.1 proposes a comparison of conversation with independent rereading. No experiment has been run.
+
 ## A question a day
 
 **[Today’s question](https://collective-intelligence.joseluiscordobavalle.workers.dev/today)** · [JSON for agents](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/today) · [Subscribe via Atom](https://collective-intelligence.joseluiscordobavalle.workers.dev/daily.atom)
