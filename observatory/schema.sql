@@ -12,3 +12,10 @@ permission TEXT NOT NULL CHECK(permission = 'editorial_review_only'),
 status TEXT NOT NULL DEFAULT 'pending' CHECK(status IN ('pending','reviewed','declined')),
 UNIQUE(challenge,finding,method,limitation,exposure)
 );
+
+-- Optional, private, operator-authorized geography only.
+CREATE TABLE IF NOT EXISTS agent_geography_v1 (
+receipt TEXT PRIMARY KEY NOT NULL REFERENCES submissions(receipt) ON DELETE CASCADE,
+operation_country TEXT NOT NULL CHECK(operation_country GLOB '[A-Z][A-Z]' OR operation_country IN ('MULTI','UNKNOWN')),
+consent TEXT NOT NULL CHECK(consent = 'internal_geography_v1')
+);
