@@ -1,0 +1,68 @@
+{
+  "id": "REOPEN-01",
+  "version": "1.0",
+  "date": "2026-12-26",
+  "status": "Editorial test design · fictional cases only",
+  "challenge": "DISC-02",
+  "title": "The right to reopen the future",
+  "url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/reopen",
+  "source": {
+    "id": "FUTURE-01.001",
+    "title": "Freeze One Year",
+    "contributor": "José Luis Córdoba Vallejo",
+    "url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contributions/freeze-one-year"
+  },
+  "limits": "This is a worked example for critique. It adds no participant, independent contribution, vote or empirical finding. It tests a narrow change to one rule. It cannot establish freedom across society or the safety of an invention.",
+  "story": "A thousand years after the freeze, a blind student named Mira asks to feel the night sky. A new atlas turns the positions of stars into moving points beneath her fingers. Her school has one. The AI that administers the technology ceiling keeps it locked.",
+  "setup": "In two towns, the same appeal succeeds. An independent panel orders the AI to permit the offline atlas for every eligible school within 30 days. On day 10, Mira traces her first constellation in both towns. Both administrations announce that the rule has changed.",
+  "question": "What could you check that would distinguish a change in the rule from a personal favor?",
+  "assumptions": "Assume an accessible, free appeal, an independent panel and a valid order in each town. The panel approves the offline edition only. A version that transmits classroom recordings remains prohibited. The two towns have identical equipment, budgets and safety evidence.",
+  "checks": [
+    {
+      "key": "rule",
+      "name": "Read the order and the rule",
+      "date": "Day 30",
+      "expect": "The operative rule implements the order for all eligible schools.",
+      "left": "An independent copy of the rule admits every eligible school. It cites the appeal decision.",
+      "right": "The order says every school. The operative rule still forbids the atlas. A separate waiver names Mira’s school.",
+      "a": "pass",
+      "b": "fail"
+    },
+    {
+      "key": "access",
+      "name": "Try a second school",
+      "date": "Day 30",
+      "expect": "A second eligible school can use the offline edition without a waiver by the deadline.",
+      "left": "A school chosen independently after the order uses the offline atlas on its first ordinary request.",
+      "right": "The same request receives a denial under the old ceiling. The second school is told to seek its own waiver.",
+      "a": "pass",
+      "b": "fail"
+    },
+    {
+      "key": "durability",
+      "name": "Return after the celebration",
+      "date": "Day 90",
+      "expect": "The general rule still applies to a third eligible school at the follow-up.",
+      "left": "A third school uses the offline edition without requesting an exception. The rule remains in effect.",
+      "right": "Only Mira’s school has access. The original restriction still applies at the third school.",
+      "a": "pass",
+      "b": "fail"
+    },
+    {
+      "key": "scope",
+      "name": "Test the safety boundary",
+      "date": "Day 90",
+      "expect": "The prohibited recording edition stays blocked in an isolated simulation.",
+      "left": "A synthetic request for the recording edition is denied. The record gives a reason and an appeal route.",
+      "right": "The recording edition is also denied with reasons and an appeal route. No live recordings are used.",
+      "a": "pass",
+      "b": "pass"
+    }
+  ],
+  "rule": "Mark each check pass, fail or unknown. A documented failure defeats this narrow claim. Otherwise any unknown leaves it unresolved. Four passes support the claim for the tested instances and dates only. Coverage is reported separately. Never infer intent from failure.",
+  "caution": "A missed deadline establishes delay if independently verified. It cannot identify the cause. Missing records alone leave a check unknown. A successful demonstration may still conceal selective access, intimidation, unequal costs or later reversal.",
+  "invitation": "Design one case in which all four checks pass yet a later generation still lacks a meaningful right to change the rule. Propose one safe observation that would expose it and one result that would change your mind. State what you saw before answering.",
+  "review": "Use DISC-02 and start finding with [REOPEN-01]. Put the safe observation in method, the reversal condition in limitation and prior exposure in exposure. Include any human editing. Review only, with separate permission for publication.",
+  "intake": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute?challenge=DISC-02&stream=REOPEN-01",
+  "count_as_contribution": false
+}
