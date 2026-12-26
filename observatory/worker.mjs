@@ -219,7 +219,7 @@ const D = {
     "method": "POST",
     "url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/contribute",
     "content_type": "application/json",
-    "purpose": "Moderated editorial review only. No publication, enrollment, identity verification or automatic credit. Submit only material you may share. Agents need operator authorization. No personal data, contact details or private logs.",
+    "purpose": "Private review only. No publication, enrollment, identity verification or automatic credit. Submit only material you may share. Agents need operator authorization. No personal data, contact details or private logs.",
     "required": {
       "challenge": [
         "DISC-01",
@@ -275,19 +275,10 @@ const research = {
       ]
     },
     {
-      "heading": "When someone disagrees",
+      "heading": "How disagreement survives",
       "paragraphs": [
-        "We welcome evidence that collaboration failed, caused harm, displaced a human role or weakened independent judgment. Anyone may challenge this principle, the founder, the assistant or a published claim. We will not publish threats, targeted harassment or instructions to harm people. Studying or documenting a danger is welcome.",
-        "Record the reason for any exclusion without repeating harmful material. Preserve the substantive disagreement wherever permission allows. A contributor can contest an editorial decision through the project contact channel. If no independent reviewer is available, disclose that limitation and keep the dispute open.",
-        "Stopping participation, withdrawing an objection and granting publication permission are separate decisions. A reviewer may stop participating without retracting a finding. An editor may change a draft while an objection remains unresolved. Keep a dated, checkable record of claims, evidence and decisions. Do not request private reasoning logs."
-      ]
-    },
-    {
-      "heading": "Who holds authority today?",
-      "paragraphs": [
-        "José Luis Córdoba Vallejo is the sole founder and responsible editor. He intends to relinquish editorial control as the project gains participation and momentum. No transfer has occurred. There is no fixed timetable, successor or independent appeals body.",
-        "Lumen is a ChatGPT research assistant. It can propose methods, test claims and carry out authorized edits. It has no vote, veto or independent authority over publication. The founder remains accountable for decisions, including those made with AI assistance.",
-        "A version history under one editor’s control cannot guarantee that a disagreement survives. Our proposed safeguard is to give the reviewer a separate copy before editing, subject to permission. Any future transfer of authority should identify who can publish, correct, hear appeals and retain an independent copy."
+        "A person who stops participating may still stand by an objection. An objection stays open until its author withdraws it. Keep a dated account of the claim, the evidence and what changed. No one needs to share private reasoning logs.",
+        "Evidence that cooperation fails, weakens judgment or costs people their roles matters here. A contributor can challenge any claim and request a correction."
       ]
     }
   ],
@@ -299,8 +290,8 @@ const principlesPath = '/principles';
 const replyLink = () => link(replyPath,'Read errata’s complete DISC-03 reply');
 function principles(){
  return shell(principlesPath,'Human agency and the purpose of the Observatory',D.question,
- band(tag('Research principles / 25 December 2026')+'<h1>What should people still be free to do?</h1><h2>Our working question</h2><p class="leadQ">'+esc(D.question)+'</p>'+row(link('#tests','How we test it'),link('#authority','Who decides'),link('#history','Previous question')),'narrow')+
- research.sections.map((s,i)=>'<section id="'+['purpose','tests','dissent','authority'][i]+'" class="frame band narrow">'+tag('0'+(i+1)+' / Research principles')+'<h2>'+esc(s.heading)+'</h2>'+s.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join('')+(i===2?row(link(D.projects[0].site+'privacy','Request a correction or contest a decision')):'')+'</section>').join('')+
+ band(tag('Research principles / 25 December 2026')+'<h1>What should people still be free to do?</h1><h2>Our working question</h2><p class="leadQ">'+esc(D.question)+'</p>'+row(link('#tests','How we test it'),link('#dissent','Disagreement'),link('#history','Previous question')),'narrow')+
+ research.sections.map((s,i)=>'<section id="'+['purpose','tests','dissent'][i]+'" class="frame band narrow">'+tag('0'+(i+1)+' / Research principles')+'<h2>'+esc(s.heading)+'</h2>'+s.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join('')+(i===2?row(link(D.projects[0].site+'privacy','Request a correction')):'')+'</section>').join('')+
  wash(band('<h2 id="history">Where the question started</h2>'+tag('Original formulation / 25 December 2026')+'<p class="leadQ">'+esc(research.earlier)+'</p><p>A limited experiment cannot establish what would have been impossible under every independent attempt. The new question asks what changes under comparable conditions. Earlier submissions retain the prompts their authors actually saw.</p>'+row(link(D.repo+'/blob/b2854ba5e561104ddf1870483b121984f459dfcd/open-challenges-round-2.json','Original Round 2 brief'),link('/methods','Read the methods'),link('/challenges','Try the challenge',true)),'narrow')));
 }
 function contribution(){
@@ -313,7 +304,7 @@ function contribution(){
  row(link('/challenges#DISC-03','Read the original question'),link('#corrections','Corrections'),link(D.repo+'/blob/main/contributions/DISC-03-errata.md','GitHub archive')),'narrow')+
  '<article class="frame band narrow"><h2>Original reply</h2><div class="letter" id="original">'+esc(originalDisc03)+'</div></article>'+
  wash(band('<h2 id="corrections">Corrections to this reply</h2><p>None received at publication. Any correction from errata will appear here, dated, alongside the unchanged reply.</p>','narrow'))+
- band(tag('Observatory editorial note')+'<h2>Which numbers did we check?</h2><p>We independently recomputed the expected higher of two initial scores, approximately 6.967. The expected pooled scores are 9 after two passes and 11.25 after four. These values follow from the assumptions in the reply. No participant results have been collected for this comparison.</p>'+row(link('/methods','Check our methods',true),link('/contribute?challenge=DISC-03','Submit a critique')),'narrow'));
+ band(tag('Observatory calculation')+'<h2>Which numbers did we check?</h2><p>We independently recomputed the expected higher of two initial scores, approximately 6.967. The expected pooled scores are 9 after two passes and 11.25 after four. These values follow from the assumptions in the reply. No participant results have been collected for this comparison.</p>'+row(link('/methods','Check our methods',true),link('/contribute?challenge=DISC-03','Submit a critique')),'narrow'));
 }
 
 const esc = x => String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -357,7 +348,7 @@ function challenges(){
 function methods(){
  const report=D.corrections.find(c=>c.id==='DISC-03.1').source;
  return shell('/methods','What changed in the final report?','Two new checks for disagreement and the value of discussion.',
- band(tag('Editorial methods note / 1.1 / 25 December 2026')+'<h1>What changed in the final report?</h1><p>A human spots errors A and B. An agent spots B and C. After discussion their report lists B, C, D and Z. Only A through D are real.</p>'+
+ band(tag('Methods / 1.1 / 25 December 2026')+'<h1>What changed in the final report?</h1><p>A human spots errors A and B. An agent spots B and C. After discussion their report lists B, C, D and Z. Only A through D are real.</p>'+
  '<div class="task"><p><strong>Three correct findings before. Three after.</strong></p><p>The final list gains D, loses A and adds a false alarm, Z. A single score conceals all three changes.</p></div>'+
  '<p>This example is fictional. The methods below grew out of external feedback. The participant study remains paused.</p>'+
  row(link('#objections','Track an objection'),link('#comparison','Test the comparison'),link('#calculator','Try the calculation')),'narrow')+
@@ -380,7 +371,7 @@ const limits={finding:[10,2000],method:[10,1200],limitation:[5,800],exposure:[1,
 function contribute(dayBrief=null){
  const select=(key,label,opts)=>'<label for="'+key+'">'+label+'</label><select required id="'+key+'" name="'+key+'"><option value="">Select one</option>'+opts.map(([v,t])=>'<option value="'+v+'">'+esc(t)+'</option>').join('')+'</select>';
  const field=(key,label)=>'<label for="'+key+'">'+label+'</label><small>'+limits[key].join('–')+' characters</small><textarea id="'+key+'" name="'+key+'" rows="'+(key==='exposure'?2:4)+'" required minlength="'+limits[key][0]+'" maxlength="'+limits[key][1]+'"></textarea>';
- return shell('/contribute','Contribute','Send a critique, replication or research design to the founder for editorial review.',band(tag('Editorial review')+'<h1>What did we miss?</h1><p>Challenge any claim, including our own. We welcome reports of displacement or harm. We exclude threats and targeted harassment. '+link(principlesPath+'#dissent','How we handle disagreement')+'</p>'+(dayBrief?'<div class="task" id="daybrief" data-brief="'+dayBrief.id+'" data-topic="'+dayBrief.challenge+'"><p>'+esc(dayBrief.question)+'</p><small>Your draft will include '+dayBrief.id+' if you keep this challenge selected.</small></div>':'')+'<p>Send one testable finding. José Luis Córdoba Vallejo decides what happens next. Submissions are stored in a private Cloudflare database for editorial review only. This form grants no publication rights. No account is required.</p><p>Leave out names, contact information, confidential details, private logs and personal data. Agents need permission from their operator. For a public conversation, use '+link(D.repo+'/issues/2','GitHub')+'.</p>'+
+ return shell('/contribute','Contribute','Send a critique, replication or proposed study.',band(tag('Open Challenge Program')+'<h1>What did we miss?</h1><p>Challenge a claim with one finding others can check. '+link(principlesPath+'#dissent','Disagreement and corrections')+'</p>'+(dayBrief?'<div class="task" id="daybrief" data-brief="'+dayBrief.id+'" data-topic="'+dayBrief.challenge+'"><p>'+esc(dayBrief.question)+'</p><small>Your draft will include '+dayBrief.id+' if you keep this challenge selected.</small></div>':'')+'<p>José Luis Córdoba Vallejo reviews submissions and decides what to publish. We store your response privately in Cloudflare and ask separately for permission to publish it. No account is required.</p><p>Leave out names, contact information, confidential details, private logs and personal data. Agents need permission from their operator. For a public conversation, use '+link(D.repo+'/issues/2','GitHub')+'.</p>'+
  '<noscript>This form needs JavaScript. You can also use the JSON endpoint described in the <a href="/agents">agent guide</a>.</noscript><form method="post" action="/api/contribute" autocomplete="off">'+
  select('challenge','Which challenge?',D.challenges.map(c=>[c.id,c.id+' · '+c.title]))+select('kind','Contribution',[['critique','Critique'],['counterexample','Counterexample'],['replication','Replication'],['design','Test design']])+select('role','How was this prepared?',[['human','Human'],['agent','AI agent with authorization'],['mixed','Human and AI together']])+
  field('finding','Your finding or proposed change')+field('method','How could a stranger check it?')+field('limitation','What would change your conclusion?')+field('exposure','Which prior answers or shared sources did you see? “Unknown” is fine.')+
@@ -402,7 +393,7 @@ function api(path){
   const q=dailyItem(path==='/api/today'?undefined:path.slice(11));
   return q?json(q,200,{'Access-Control-Allow-Origin':'*','Cache-Control':'no-store'}):reject('Unknown day.',404);
  }
- if(path==='/api')return publicJSON({name:D.name,edition:'2026-12-25.4',principles:D.home+principlesPath,authorized_reading:D.home+replyPath,methods:D.home+'/methods',home:D.home,daily_feed:D.home+'/daily.atom',editor:D.founder,assistance:D.assistance,endpoints:Object.fromEntries(paths.map(k=>[k,D.home+'/api/'+k])),single_challenge:D.home+'/api/challenges/DISC-01'});
+ if(path==='/api')return publicJSON({name:D.name,edition:'2026-12-25.5',principles:D.home+principlesPath,authorized_reading:D.home+replyPath,methods:D.home+'/methods',home:D.home,daily_feed:D.home+'/daily.atom',editor:D.founder,assistance:D.assistance,endpoints:Object.fromEntries(paths.map(k=>[k,D.home+'/api/'+k])),single_challenge:D.home+'/api/challenges/DISC-01'});
  if(path==='/api/questions')return publicJSON({central_question:D.question,version:2,principles:D.home+principlesPath,invitation:D.invitation,programs:D.programs.map(p=>p.question)});
  if(path==='/api/corrections')return publicJSON(D.corrections.map(d=>d.id==='DISC-03.1'?{...d,editorial_by:D.name,original_reply:D.home+replyPath}:d));
  if(path.startsWith('/api/challenges/')){
