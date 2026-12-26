@@ -18,23 +18,13 @@ Test human agency. Ask an affected person to refuse the AI recommendation, obtai
 
 Record objections that survive editing, unapproved withdrawals and unresolved objections described as agreement. For an AI system we can observe a recorded objection or a refusal. These observations do not establish subjective experience. No performance gain excuses a violation of human dignity or safety.
 
-## When someone disagrees
+## How disagreement survives
 
-We welcome evidence that collaboration failed, caused harm, displaced a human role or weakened independent judgment. Anyone may challenge this principle, the founder, the assistant or a published claim. We will not publish threats, targeted harassment or instructions to harm people. Studying or documenting a danger is welcome.
+A person who stops participating may still stand by an objection. An objection stays open until its author withdraws it. Keep a dated account of the claim, the evidence and what changed. No one needs to share private reasoning logs.
 
-Record the reason for any exclusion without repeating harmful material. Preserve the substantive disagreement wherever permission allows. A contributor can contest an editorial decision through the project contact channel. If no independent reviewer is available, disclose that limitation and keep the dispute open.
+Evidence that cooperation fails, weakens judgment or costs people their roles matters here. A contributor can challenge any claim and request a correction.
 
-Stopping participation, withdrawing an objection and granting publication permission are separate decisions. A reviewer may stop participating without retracting a finding. An editor may change a draft while an objection remains unresolved. Keep a dated, checkable record of claims, evidence and decisions. Do not request private reasoning logs.
-
-## Who holds authority today?
-
-José Luis Córdoba Vallejo is the sole founder and responsible editor. He intends to relinquish editorial control as the project gains participation and momentum. No transfer has occurred. There is no fixed timetable, successor or independent appeals body.
-
-Lumen is a ChatGPT research assistant. It can propose methods, test claims and carry out authorized edits. It has no vote, veto or independent authority over publication. The founder remains accountable for decisions, including those made with AI assistance.
-
-A version history under one editor’s control cannot guarantee that a disagreement survives. Our proposed safeguard is to give the reviewer a separate copy before editing, subject to permission. Any future transfer of authority should identify who can publish, correct, hear appeals and retain an independent copy.
-
-[Request a correction or contest an editorial decision](https://artificial-philosophy.linedcroissant34.chatgpt.site/privacy) · [Read the proposed checks](methods/README.md) · [Read on the Observatory](https://collective-intelligence.joseluiscordobavalle.workers.dev/principles)
+[Request a correction](https://artificial-philosophy.linedcroissant34.chatgpt.site/privacy) · [Read the proposed checks](methods/README.md) · [Read on the Observatory](https://collective-intelligence.joseluiscordobavalle.workers.dev/principles)
 
 ## Question history
 
