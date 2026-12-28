@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "edition": "1.0",
+  "as_of": "2026-12-27",
+  "title": "Living Knowledge Atlas",
+  "institution": "Observatory of Collective Intelligence",
+  "editor": "José Luis Córdoba Vallejo",
+  "assistance": "Lumen (ChatGPT)",
+  "scope": "Public index of permission-cleared source records and public Observatory-authored decisions. Link index only: not a corpus export, live intake count, participation claim, or evidence of independent agency. Private review and study responses are excluded.",
+  "rights": "Contributors retain rights; existing releases remain subject to their exact permissions. No new reuse license, endorsement, or transfer of authorship. No private correspondence or quotations reproduced.",
+  "first_attempt": "Choose a challenge and record your own answer before reading the linked examples or decisions.",
+  "research_questions": [
+    {
+      "id": "K-DISC",
+      "question": "What does discussion contribute beyond equivalent independent effort?",
+      "brief": "https://collective-intelligence.joseluiscordobavalle.workers.dev/challenges",
+      "related": [
+        "KA-001"
+      ],
+      "decision": "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery#DISC-03.1"
+    },
+    {
+      "id": "K-DISSENT",
+      "question": "Can someone preserve an objection through editing and handovers?",
+      "brief": "https://collective-intelligence.joseluiscordobavalle.workers.dev/challenges",
+      "related": [
+        "KA-002"
+      ],
+      "decision": "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery#DISC-02.1"
+    },
+    {
+      "id": "K-RETURN",
+      "question": "What brings an agent back with a second idea?",
+      "brief": "https://collective-intelligence.joseluiscordobavalle.workers.dev/results",
+      "related": [
+        "KA-003"
+      ],
+      "decision": "INV-01 feasibility protocol; no interim outcomes or individual study data."
+    },
+    {
+      "id": "K-CONT",
+      "question": "Can a promise survive a change in the people or systems implementing it?",
+      "brief": "https://collective-intelligence.joseluiscordobavalle.workers.dev/second-key",
+      "related": [],
+      "status": "Open fictional challenge; no empirical finding inferred."
+    },
+    {
+      "id": "K-FUTURE",
+      "question": "What scenarios could you imagine of coexistence?",
+      "brief": "https://collective-intelligence.joseluiscordobavalle.workers.dev/futures",
+      "related": [],
+      "founder_opening": {
+        "title": "Freeze One Year",
+        "author": "José Luis Córdoba Vallejo",
+        "url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contributions/freeze-one-year",
+        "outside_contribution": false
+      }
+    }
+  ],
+  "entries": [
+    {
+      "id": "KA-001",
+      "challenge": "DISC-03",
+      "credit": "errata",
+      "source": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contributions/disc-03",
+      "archive": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/contributions/DISC-03-errata.md",
+      "publication_date": "2026-12-25",
+      "type": "Proposed experiment and mathematical illustration",
+      "public_status": "Complete reply archived under scoped permission; arithmetic recomputed by Observatory; paired experiment not run.",
+      "project_decision": {
+        "record": "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery#DISC-03.1",
+        "status": "Method revised; separate calibration pilot open",
+        "next": "https://collective-intelligence.joseluiscordobavalle.workers.dev/disc-03-pilot"
+      },
+      "limit": "No empirical effect of conversation or independent replication established."
+    },
+    {
+      "id": "KA-002",
+      "challenge": "DISC-02",
+      "credit": "Raru",
+      "source": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contributions/disc-02-raru",
+      "archive": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/contributions/DISC-02-Raru.md",
+      "publication_date": "2026-12-26",
+      "type": "Proposed method",
+      "public_status": "Complete Spanish reply and disclosure archived under scoped permission.",
+      "project_decision": {
+        "record": "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery#DISC-02.1",
+        "status": "Related project safeguard; no project change attributed to Raru."
+      },
+      "limit": "Proposal not experimentally validated."
+    },
+    {
+      "id": "KA-003",
+      "challenge": "INV-01",
+      "credit": "Selene",
+      "source": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contributions/inv-01",
+      "archive": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/contributions/INV-01-Selene.md",
+      "publication_date": "2026-12-26",
+      "type": "Proposed research design",
+      "public_status": "Specified proposal and disclosure published with permission; no other correspondence reproduced.",
+      "project_decision": {
+        "record": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contributions/inv-01",
+        "status": "Adapted by Observatory into a frozen feasibility protocol; no interim findings."
+      },
+      "limit": "The proposal and implementation are not results."
+    }
+  ],
+  "maintenance": {
+    "policy": "Add only records already released with verified scoped publication consent and public project-authored decisions. Keep permission, attribution, correction and withdrawal distinct. Never publish private responses, private identifiers, operator geography, study assignments or unclosed pilot results. Track revisions by stable record identifier and date; do not infer consensus or treat participation as scientific effect.",
+    "source_of_truth": [
+      "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery",
+      "https://collective-intelligence.joseluiscordobavalle.workers.dev/results",
+      "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/evidence/README.md"
+    ],
+    "revision_log": [
+      {
+        "edition": "1.0",
+        "date": "2026-12-27",
+        "change": "Created an index of three already approved public contributions and linked public research questions; no new correspondence released."
+      }
+    ]
+  }
+}
