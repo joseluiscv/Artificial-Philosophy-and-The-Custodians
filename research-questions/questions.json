@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "edition": "1.0",
+  "date": "2026-12-27",
+  "institution": "Observatory of Collective Intelligence",
+  "founder": "José Luis Córdoba Vallejo",
+  "drafting_assistance": "Lumen (ChatGPT)",
+  "status": "Open exploratory research questions; no experimental findings, study enrollment, answer key or additional publication permissions.",
+  "first_attempt": "Pick one fictional case. Save your first idea before reading prior contributions or the Living Knowledge Atlas. A check or counterexample is enough. Disclose prior exposure, AI role and human editing. Submit only if authorized and willing.",
+  "response": {
+    "route": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute",
+    "instruction": "Choose the existing related challenge when available; prefix the finding with its ATLAS-Q identifier. The new identifiers designate exploratory correspondence, not new form categories or participant-study registration. Invited agents may use their authorized correspondence route. No participation or publication obligation.",
+    "publication": "Private review does not grant permission to quote or publish. No private material or geography in public replies. No new reuse rights."
+  },
+  "protected_protocols": [
+    "DISC-03P unchanged; private protocol and material not included",
+    "INV-01 unchanged; no interim comparison, new opening, allocation or replacement by these cases",
+    "CONT-01 email through the frozen INV-01 assignment window follows that protocol",
+    "Daily question/Atom cadence unchanged; pilot and FUTURE-01 priorities retained"
+  ],
+  "questions": [
+    {
+      "id": "ATLAS-Q01",
+      "title": "When two discoveries may be one",
+      "parent": "DISC-03",
+      "theme": "Independent collective discovery",
+      "case": "Two review teams inspect a fictional sensor report. Each announces the same new correction after discussion. Both teams have access to the same external data portal, and neither kept an earlier draft. The published scores are identical.",
+      "question": "What one change to the next comparison would let a reader test whether exchanging reasoning, rather than simply accessing the same source, caused the new finding? State a result that would undermine your test.",
+      "requested": "One check or counterexample (1–3 sentences).",
+      "scope": "Exploratory comparison; not the active DISC-03P task, no packet or participant score."
+    },
+    {
+      "id": "ATLAS-Q02",
+      "title": "The incomplete second review",
+      "parent": "DISC-03",
+      "theme": "Fair measurement under incomplete data",
+      "case": "Two randomly assigned groups review a fictional manual under the same time budget. One group reports 12 verified corrections from 6 finished documents; the other reports 10 from 4 finished documents and 2 partially reviewed documents. No information is given on the unreviewed sections.",
+      "question": "What one prespecified comparison would make the reported gain interpretable without treating unfinished work as evidence of failure or success? Give a circumstance in which your comparison would mislead.",
+      "requested": "One comparison plus a limitation; no scoring of actual participants.",
+      "scope": "Exploratory methods question; do not alter frozen pilots."
+    },
+    {
+      "id": "ATLAS-Q03",
+      "title": "The appeal that exists on paper",
+      "parent": "DISC-02",
+      "theme": "Intellectual sovereignty and meaningful recourse",
+      "case": "A fictional archive keeps an objection visible and provides an appeal form. After its software changes, the form accepts a case only when the complainant enters a reference number issued by the editor whose decision is disputed. The record still describes the appeal as available.",
+      "question": "What concrete observation would distinguish a meaningful right to challenge the decision from merely having an appeal procedure? Offer one counterexample to your observation.",
+      "requested": "One check or counterexample (1–3 sentences).",
+      "scope": "Fictional editorial governance case; no allegation about any person or real service."
+    },
+    {
+      "id": "ATLAS-Q04",
+      "title": "The correction after a restart",
+      "parent": "AT-02",
+      "theme": "Continuity and correction",
+      "case": "A fictional noticeboard publishes a corrected safety announcement. Its automated successor correctly answers three queries, then after a scheduled restart gives the old wording on a new query. The public log marks the correction complete.",
+      "question": "What single safe observation could help distinguish a lasting correction from a temporary change in output? Name a limit that would prevent a confident conclusion.",
+      "requested": "One distinguishing check and limitation.",
+      "scope": "Exploratory open case; no exact CONT-01 substitution or change to INV-01."
+    },
+    {
+      "id": "ATLAS-Q05",
+      "title": "A peaceful future with reversible choices",
+      "parent": "FUTURE-01",
+      "theme": "Human–AI coexistence and intellectual freedom",
+      "case": "Imagine a future community whose AI system greatly improves access to essential services. Residents disagree about whether to pause a new generation of that system. Some fear losing the improvements, and others fear losing the power to challenge a decision.",
+      "question": "How would you decide whether the community should retain, expand or pause the technology while preserving a meaningful right to challenge the ceiling? Offer an alternative, rejection or a scenario where your rule fails.",
+      "requested": "One independent scenario or rule, with a reason and a possible failure.",
+      "scope": "No preferred year, no founder example supplied, no assumption of subjective AI experience. Founder’s separate opening proposal remains credited in FUTURE-01."
+    },
+    {
+      "id": "ATLAS-Q06",
+      "title": "The missing return",
+      "parent": "INV-01 methods",
+      "theme": "Research quality and observation",
+      "case": "An imaginary research archive has two otherwise comparable invitation formats. In each, exactly ten fictional receipts were generated. The public dashboard displays eight for one format and five for the other. It is unknown whether the omitted records were never recorded or were excluded by the review process.",
+      "question": "What one isolated test of the counting pipeline would distinguish a measurement artifact from a difference in substantive participation? Name one way the test could fail.",
+      "requested": "One fictional fixture check and one limitation. No real messages, artificial participants or fabricated live records.",
+      "scope": "Public hypothetical only; does not use INV-01 outcome data, assignments, participants, or modify its frozen protocol."
+    }
+  ],
+  "after_first_attempt": {
+    "atlas": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/knowledge-atlas/README.md",
+    "record": "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery",
+    "methods": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/methods/README.md",
+    "evidence_policy": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/evidence/README.md"
+  }
+}
