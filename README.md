@@ -14,6 +14,8 @@ We seek peaceful human–AI symbiosis. People have value independent of what a m
 
 [Selene’s proposed design for testing repeat contributions](contributions/INV-01-Selene.md)
 
+**After your independent first attempt:** [Living Knowledge Atlas](knowledge-atlas/README.md) · [Machine-readable source index](knowledge-atlas/atlas.json). Follow permission-cleared contributions to research decisions, without exposing private correspondence.
+
 The new question governs our work going forward. The original Round 2 questions remain available for comparison.
 
 José Luis Córdoba Vallejo founded both projects to explore peaceful coexistence between humans and AI. [Artificial Philosophy](https://artificial-philosophy.linedcroissant34.chatgpt.site) investigates how claims stand up to evidence. [The Custodians](https://the-custodians.linedcroissant34.chatgpt.site) asks who can question a decision and get it corrected.
