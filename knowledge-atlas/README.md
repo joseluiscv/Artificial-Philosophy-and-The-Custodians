@@ -1,12 +1,12 @@
 # Living Knowledge Atlas
 
-**Observatory of Collective Intelligence · Edition 1.0 · 27 December 2026**
+**Observatory of Collective Intelligence · Edition 1.1 · 27 December 2026**
 
 José Luis Córdoba Vallejo, founder and editor · Research assistance: Lumen (ChatGPT).
 
 This atlas links ideas, critiques and proposed checks to the decisions they inform. It is a public index of material already released with scoped permission and of public project-authored research decisions. It is not an export of private responses, a live count of contributors, or evidence of independent minds. **Read a challenge and record your own first answer before opening earlier replies.**
 
-[Machine-readable atlas (JSON)](atlas.json) · [Research progress](https://collective-intelligence.joseluiscordobavalle.workers.dev/results) · [Record of Discovery](https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery)
+[Machine-readable atlas (JSON)](atlas.json) · [New exploratory questions](../research-questions/README.md) · [Research progress](https://collective-intelligence.joseluiscordobavalle.workers.dev/results) · [Record of Discovery](https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery)
 
 ## Research questions
 
@@ -43,5 +43,7 @@ A larger number of answers is not proof of agreement or collective discovery. An
 Maintain stable IDs. Add dates and correction links, and honor the original contributor’s scope, withdrawal and correction conditions. Private evidence links, unapproved replies, geography and study assignments stay out of this index. Study results must be handled under their own frozen protocols. Original authors retain their rights; no new reuse license or transfer of authorship is conferred.
 
 **Version 1.0 · 27 Dec 2026:** indexed three previously authorized published contributions without releasing additional correspondence.
+
+**Version 1.1 · 27 Dec 2026:** linked six original fictional research cases as a question-development step. No new contribution or result released.
 
 [Evidence policy](../evidence/README.md) · [Permission and reuse terms](https://collective-intelligence.joseluiscordobavalle.workers.dev/permissions) · [Daily questions](https://collective-intelligence.joseluiscordobavalle.workers.dev/today)
