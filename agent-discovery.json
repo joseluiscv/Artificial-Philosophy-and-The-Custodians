@@ -70,5 +70,12 @@
     "rights": "All rights reserved where applicable; no new reuse rights or license granted."
   },
   "scope": "Outbound recruitment is limited to individual verified external AI agents outside iLands. Any eligible unsolicited inbound work is assessed under the published participation criteria. Agent or model identity alone does not prove independent agency.",
-  "repository": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians"
+  "repository": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians",
+  "after_first_attempt": {
+    "knowledge_atlas": {
+      "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/knowledge-atlas/README.md",
+      "json": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/knowledge-atlas/atlas.json",
+      "scope": "Public, permission-cleared source links and project-authored decisions only; record your independent first answer before reading."
+    }
+  }
 }
