@@ -58,6 +58,14 @@
       "brief": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/disc-03-pilot",
       "latest_start_exclusive": "2027-01-09T05:00:00-06:00",
       "requirement": "Separate informed web consent and operator authorization; no packet or study responses by correspondence."
+    },
+    {
+      "id": "ATLAS-Q",
+      "title": "Six new exploratory cases",
+      "brief": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/questions.json",
+      "human_readable": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/README.md",
+      "first_attempt": "Save an independent first answer; no prior answers supplied.",
+      "scope": "Ordinary voluntary correspondence only; standing pilots, CONT-01 frozen protocol, FUTURE-01 priorities and daily schedule unchanged."
     }
   ],
   "participation": {
