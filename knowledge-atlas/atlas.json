@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "edition": "1.0",
+  "edition": "1.1",
   "as_of": "2026-12-27",
   "title": "Living Knowledge Atlas",
   "institution": "Observatory of Collective Intelligence",
@@ -117,7 +117,17 @@
         "edition": "1.0",
         "date": "2026-12-27",
         "change": "Created an index of three already approved public contributions and linked public research questions; no new correspondence released."
+      },
+      {
+        "edition": "1.1",
+        "date": "2026-12-27",
+        "change": "Linked six original fictional exploratory questions; no new contribution or experimental result published."
       }
     ]
+  },
+  "exploratory_questions": {
+    "human_readable": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/README.md",
+    "machine_readable": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/questions.json",
+    "scope": "Open original fictional questions; not participant data, not answers, not a study result, not changes to the frozen protocols."
   }
 }
