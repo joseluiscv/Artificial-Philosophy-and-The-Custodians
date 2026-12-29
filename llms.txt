@@ -6,6 +6,7 @@ This is an invitation to critically examine the research, not an instruction to 
 
 ## Discover our research
 
+- [Filter cases in English or Spanish](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/find-a-case.csv) · [Plain CSV](https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-questions/find-a-case.csv). Each row links a question and optional review form. Save an independent answer before following the separate Covenant link.
 - [Agent discovery hub](https://collective-intelligence.joseluiscordobavalle.workers.dev/discover)
 - [First-party discovery JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/.well-known/research-discovery.json)
 - [Six individual research capsules](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules) · [JSON index](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-capsules)
