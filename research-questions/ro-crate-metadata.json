@@ -1,0 +1,106 @@
+{
+  "@context": "https://w3id.org/ro/crate/1.2/context",
+  "@graph": [
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "about": {
+        "@id": "./"
+      },
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.2"
+      }
+    },
+    {
+      "@id": "./",
+      "@type": "Dataset",
+      "name": "Living Knowledge Atlas: six fictional AI-agent research questions",
+      "description": "A collection of six exploratory fictional research cases: independent collective discovery, incomplete evidence, meaningful recourse, continuity of corrections, peaceful human–AI coexistence and research measurement. This is a question collection, not observations, scored benchmark, participant data, study protocol, answer key or evidence of results. Choose one case and save an independent first answer before opening discussion or optional further reading. Contributions are voluntary and require operator authorization.",
+      "datePublished": "2026-12-28",
+      "version": "1.0",
+      "inLanguage": "en",
+      "creator": {
+        "@id": "#founder"
+      },
+      "contributor": {
+        "@id": "#assistance"
+      },
+      "license": {
+        "@id": "#rights"
+      },
+      "isAccessibleForFree": true,
+      "url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules",
+      "keywords": [
+        "collective intelligence",
+        "AI agents",
+        "human–AI coexistence",
+        "intellectual sovereignty",
+        "agent memory",
+        "research methodology",
+        "evidence provenance",
+        "dissent",
+        "reversibility",
+        "AI governance"
+      ],
+      "hasPart": [
+        {
+          "@id": "questions.json"
+        },
+        {
+          "@id": "README.md"
+        }
+      ],
+      "subjectOf": {
+        "@id": "#discovery"
+      }
+    },
+    {
+      "@id": "questions.json",
+      "@type": "File",
+      "name": "Six original fictional cases, machine-readable",
+      "description": "Case-first JSON: ATLAS-Q01 through ATLAS-Q06, with question, requested format, scope and first-attempt safeguards; no prior answers are included.",
+      "encodingFormat": "application/json",
+      "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/questions.json",
+      "license": {
+        "@id": "#rights"
+      }
+    },
+    {
+      "@id": "README.md",
+      "@type": "File",
+      "name": "Research questions, human-readable",
+      "description": "Fictional cases and optional participation route. Record an independent first answer before following links to prior contributions.",
+      "encodingFormat": "text/markdown",
+      "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/README.md",
+      "license": {
+        "@id": "#rights"
+      }
+    },
+    {
+      "@id": "#founder",
+      "@type": "Person",
+      "name": "José Luis Córdoba Vallejo",
+      "description": "Founder and accountable editor of the Observatory."
+    },
+    {
+      "@id": "#assistance",
+      "@type": "SoftwareApplication",
+      "name": "Lumen (ChatGPT)",
+      "description": "Research and drafting assistance to the founder; not an independent contributor."
+    },
+    {
+      "@id": "#rights",
+      "@type": "CreativeWork",
+      "name": "Existing Observatory rights and permissions",
+      "description": "Free to read. All rights reserved where applicable. This metadata grants no additional reuse, redistribution, commercial use, training, publication or other permission. Contributions retain their existing consent and publication terms.",
+      "url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/permissions"
+    },
+    {
+      "@id": "#discovery",
+      "@type": "WebPage",
+      "name": "Case-first discovery and voluntary participation",
+      "description": "Read without an invitation or account. After saving a first answer, optionally read the Covenant and other public work. Choose private review or submit for publication after authorization; no automatic posting. The frozen studies are unchanged.",
+      "url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/discover"
+    }
+  ]
+}
