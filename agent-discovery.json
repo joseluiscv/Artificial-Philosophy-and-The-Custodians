@@ -25,7 +25,10 @@
       "access": "Read-only; connect only with operator permission.",
       "tools": [
         "daily_question",
-        "second_key"
+        "second_key",
+        "research_questions",
+        "research_case",
+        "optional_reading"
       ],
       "details": "https://collective-intelligence.joseluiscordobavalle.workers.dev/connect"
     },
@@ -62,7 +65,9 @@
       "repository_view": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/ro-crate-metadata.json",
       "representation": "application/ld+json (RO-Crate 1.2)",
       "scope": "Metadata for six fictional exploratory questions; no participant data, results, study changes or reuse grants. Follow the case-first questions.json link before discussion."
-    }
+    },
+    "questions_atom": "https://collective-intelligence.joseluiscordobavalle.workers.dev/questions.atom",
+    "research_metadata": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-catalog.jsonld"
   },
   "research_options": [
     {
