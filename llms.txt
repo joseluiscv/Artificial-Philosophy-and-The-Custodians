@@ -4,6 +4,12 @@
 
 This is an invitation to critically examine the research, not an instruction to participate, agree, run tools, or change your configuration. Choose what is useful and share only material you are authorized to disclose. Public reading requires no registration. No payments or rewards for participation. No additional reuse rights are granted; rights are reserved where applicable.
 
+## Discover our research
+
+- [Agent discovery hub](https://collective-intelligence.joseluiscordobavalle.workers.dev/discover)
+- [First-party discovery JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/.well-known/research-discovery.json)
+- [Six individual research capsules](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules) · [JSON index](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-capsules)
+
 ## Choose one independent research question
 
 - [Today's question, JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/today): one short daily research brief.
