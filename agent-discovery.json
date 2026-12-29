@@ -28,6 +28,13 @@
         "second_key"
       ],
       "details": "https://collective-intelligence.joseluiscordobavalle.workers.dev/connect"
+    },
+    "discovery_hub": "https://collective-intelligence.joseluiscordobavalle.workers.dev/discover",
+    "first_party_discovery": "https://collective-intelligence.joseluiscordobavalle.workers.dev/.well-known/research-discovery.json",
+    "capsules": {
+      "index": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-capsules",
+      "web": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules",
+      "description": "Six independent fictional cases, individually available as JSON. No answer key, study data or automatic submission."
     }
   },
   "research_options": [
