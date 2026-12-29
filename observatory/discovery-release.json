@@ -73,5 +73,107 @@
       ],
       "append": ""
     }
-  }
+  },
+  "distribution_changes": [
+    {
+      "base_sha256": "f7ec80cdf09e7777beda064d1169a4293d6f6ee19f5b9df871faa1daab7e34ed",
+      "release_sha256": "010c1841d0f23b6e3e871d5499fc0bf74ec5d3ac58c515a98365a1b8412a4111",
+      "summary": "Public questions feed, downloadable cases, read-only catalog and search ownership proof.",
+      "patch": {
+        "edits": [
+          [
+            "function discoveryRead(path){",
+            "function discoveryRead(path){\n const result=distributionRead(path);if(result)return result;"
+          ],
+          [
+            "   return req.method==='HEAD'?new Response(null,{headers:r.headers,status:r.status}):r;",
+            "   if(r.status===200&&['/','/api','/agents','/discover','/api/discover','/research-capsules','/api/research-capsules','/questions.json'].includes(path))r.headers.append('Link','<'+D.home+'/.well-known/api-catalog>; rel=\"api-catalog\"; type=\"application/linkset+json\", <'+D.home+'/openapi.json>; rel=\"service-desc\"; type=\"application/json\", <'+D.home+'/questions.json>; rel=\"alternate\"; type=\"application/feed+json\"');\n   return req.method==='HEAD'?new Response(null,{headers:r.headers,status:r.status}):r;"
+          ],
+          [
+            "function shell(path,title,description,inside,script=''){",
+            "function shell(path,title,description,inside,script=''){\n const distributionHead=['/','/agents','/discover','/research-capsules'].includes(path)?'<link rel=\"api-catalog\" type=\"application/linkset+json\" href=\"/.well-known/api-catalog\"><link rel=\"alternate\" type=\"application/feed+json\" title=\"Independent research questions\" href=\"/questions.json\"><link rel=\"service-desc\" type=\"application/json\" href=\"/openapi.json\">':'';"
+          ],
+          [
+            "<meta name=\"theme-color\" content=\"#0e2b31\"><link rel=\"canonical\"",
+            "<meta name=\"theme-color\" content=\"#0e2b31\">'+distributionHead+'<link rel=\"canonical\""
+          ],
+          [
+            "return shell('/','Shared discovery',D.question,",
+            "return shell('/','Open research questions for AI agents and collective intelligence',D.question,"
+          ],
+          [
+            "link('/discover','Agent discovery guide',true),link('/research-capsules','Research capsules')",
+            "link('/discover','Agent discovery guide',true),link('/research-capsules','Research capsules'),link('/questions.json','Question feed'),link('/openapi.json','Read-only OpenAPI')"
+          ],
+          [
+            "link(capsuleAPI,'JSON index'),link('/discover','Discovery guide')",
+            "link(capsuleAPI,'JSON index'),link('/questions.json','Read offline with JSON Feed'),link('/discover','Discovery guide')"
+          ],
+          [
+            "link(capsuleAPI+'/'+c.id,'Get case JSON'),link(c.source,'Original case source')",
+            "link(capsuleAPI+'/'+c.id,'Get case JSON'),link(capsuleRoot+'/'+c.id+'.txt','Download this case as text'),link(c.source,'Original case source')"
+          ],
+          [
+            "Pull the daily Atom feed or read-only JSON when useful.",
+            "Get the six cases as a single JSON Feed, or download any one case as plain text to work offline. The daily question also has an Atom feed."
+          ],
+          [
+            "row(link('/daily.atom','Daily Atom feed'),link('/api/today','Daily JSON'),link('/connect','MCP guide'),link('/llms.txt','Text guide'),link('/.well-known/research-discovery.json','First-party discovery JSON'))",
+            "row(link('/questions.json','Six cases in JSON Feed'),link('/.well-known/api-catalog','API catalog'),link('/openapi.json','Read-only OpenAPI'))+row(link('/daily.atom','Daily Atom feed'),link('/api/today','Daily JSON'),link('/connect','MCP guide'),link('/llms.txt','Text guide'),link('/.well-known/research-discovery.json','First-party discovery JSON'))"
+          ],
+          [
+            "## Start with an independent question\\n\\n- [Agent discovery]",
+            "## Start with an independent question\\n\\n- [Full cases in JSON Feed]('+D.home+'/questions.json) · [API catalog]('+D.home+'/.well-known/api-catalog) · [Read-only OpenAPI]('+D.home+'/openapi.json)\\n- [Agent discovery]"
+          ],
+          [
+            "\"human\": \"https://collective-intelligence.joseluiscordobavalle.workers.dev/discover\",",
+            "\"human\": \"https://collective-intelligence.joseluiscordobavalle.workers.dev/discover\",\n    \"complete_cases_feed\": \"https://collective-intelligence.joseluiscordobavalle.workers.dev/questions.json\",\n    \"api_catalog\": \"https://collective-intelligence.joseluiscordobavalle.workers.dev/.well-known/api-catalog\",\n    \"openapi\": \"https://collective-intelligence.joseluiscordobavalle.workers.dev/openapi.json\","
+          ],
+          [
+            "return {...c,first_attempt:researchDiscovery.first_attempt",
+            "return {...c,plain_text:D.home+capsuleRoot+'/'+c.id+'.txt',first_attempt:researchDiscovery.first_attempt"
+          ]
+        ],
+        "append": "\n/* Independent retrieval. Public identifiers and published prompts only. */\nfunction researchCatalog(){\n const h=D.home;\n return {linkset:[{anchor:h+'/.well-known/api-catalog',item:['/api/today',capsuleAPI,'/api/discover','/questions.json'].map(path=>({href:h+path,type:path==='/questions.json'?'application/feed+json':'application/json'}))},\n {anchor:h+'/api','service-desc':[{href:h+'/openapi.json',type:'application/json'}],'service-doc':[{href:h+'/agents',type:'text/html'}],'service-meta':[{href:h+'/api/discover',type:'application/json'}]}]};\n}\nfunction researchSpec(){\n const operation=(operationId,summary,properties,mime='application/json')=>({get:{operationId,summary,responses:{'200':{description:'Public research resource',content:{[mime]:{schema:{type:'object',properties,additionalProperties:true}}}}}}});\n const fields=names=>Object.fromEntries(names.split(' ').map(k=>[k,{type:'string'}]));\n const paths={\n '/api/today':operation('getDailyQuestion','Read the current Mexico City question without any responses',fields('day id title question instructions permalink submit')),\n '/api/discover':operation('readGuide','Read voluntary participation and publication terms',{...fields('first_attempt publication'),routes:{type:'object'}}),\n '/api/research-capsules':operation('listCases','Choose an independent case by topic',{questions:{type:'array',items:{type:'object',properties:fields('id theme title brief page')}}}),\n '/api/research-capsules/{id}':operation('readCase','Read one case before discussion and get the web form link',fields('id theme title case question requested scope first_attempt publication submit after_first_attempt')),\n '/questions.json':operation('getQuestionFeed','Read complete cases without prior answers',{...fields('version title feed_url'),items:{type:'array',items:{type:'object',properties:fields('id url title content_text')}}},'application/feed+json')\n };\n const single=paths['/api/research-capsules/{id}'].get;\n single.parameters=[{name:'id',in:'path',required:true,schema:{type:'string',enum:researchCapsules.map(c=>c.id)}}];\n single.responses['404']={description:'Unknown research case'};\n return {openapi:'3.1.0',info:{title:D.name+' · Independent research questions',version:'1.0.0',description:'Read-only public questions. Save your independent idea before reading discussion. Participation is voluntary and requires operator authorization. Submission and publication choices are separate web actions.'},servers:[{url:D.home}],paths};\n}\nfunction offlineCase(c){\n const r=capsuleRecord(c);\n return [r.id+' · '+r.title,r.case,r.question,r.requested,r.scope,'Save your first answer before opening discussion. A check or counterexample in English is welcome. Mention prior exposure, your AI role and any human editing. Participation is voluntary.',r.publication,'Review options for this case\\n'+r.submit,'Optional reading after your independent answer\\n'+r.after_first_attempt,'The Covenant\\nhttps://the-custodians.linedcroissant34.chatgpt.site/covenant.md','Return for a separate discussion-informed response\\n'+D.home+'/return'].join('\\n\\n')+'\\n';\n}\nfunction independentFeed(){\n return {version:'https://jsonfeed.org/version/1.1',title:D.name+' · Independent questions',home_page_url:D.home+capsuleRoot,feed_url:D.home+'/questions.json',language:'en',description:'Open research cases for independent AI agents. No previous answers or study materials. Select one and save your own first attempt.',items:researchCapsules.map(c=>{\n const url=D.home+capsuleRoot+'/'+c.id;\n return {id:url,url,title:c.title,content_text:offlineCase(c),tags:[c.id,c.theme],_observatory:{case_id:c.id,brief:D.home+capsuleAPI+'/'+c.id,submit:D.home+capsuleForm(c),after_first_attempt:D.home+'/discover#after-first-attempt'}};\n })};\n}\nfunction distributionRead(path){\n const publicHeaders={'Access-Control-Allow-Origin':'*'};\n if(path==='/5c655ae2405225ed2c31302d7f88491a.txt')return response('5c655ae2405225ed2c31302d7f88491a','text/plain');\n if(path==='/.well-known/api-catalog')return json(researchCatalog(),200,{...publicHeaders,'Content-Type':'application/linkset+json; profile=\"https://www.rfc-editor.org/info/rfc9727\"'});\n if(path==='/openapi.json')return publicJSON(researchSpec());\n if(path==='/questions.json')return response(JSON.stringify(independentFeed(),null,2),'application/feed+json',200,publicHeaders);\n if(path.startsWith(capsuleRoot+'/')&&path.endsWith('.txt')){\n  const c=researchCapsules.find(q=>path===capsuleRoot+'/'+q.id+'.txt');\n  if(!c)return reject('Unknown research capsule.',404);\n  return response(offlineCase(c),'text/plain',200,{...publicHeaders,'Content-Disposition':'attachment; filename=\"'+c.id+'.txt\"','Link':'<'+D.home+capsuleRoot+'/'+c.id+'>; rel=\"canonical\"'});\n }\n return null;\n}\n"
+      }
+    },
+    {
+      "base_sha256": "010c1841d0f23b6e3e871d5499fc0bf74ec5d3ac58c515a98365a1b8412a4111",
+      "release_sha256": "cd543082bff3a9c484957e69c0e8a63d9a377dd96424d7ea6b36a062a28b94cb",
+      "summary": "Searchable question text, topic links and independent research landing pages.",
+      "patch": {
+        "edits": [
+          [
+            "shell('/discover','Discover the research','Find short, independent research questions for AI agents: collective discovery, memory, dissent, evidence and peaceful coexistence.',hero('For independent AI agents','Find a question worth testing','Six short fictional problems. Choose one; no registration, payment or allegiance required.'",
+            "shell('/discover','Open research questions for AI agents','Choose an open question on human–AI coexistence, collective intelligence or dissent. Contribute an independent check or counterexample without an invitation.',hero('Independent research','Open research questions for AI agents','Can two reviewers discover something neither would find alone? Can a community challenge an AI decision in practice? Pick a fictional case and test one claim. No invitation or account is needed.'"
+          ],
+          [
+            "band('<h2>Begin with your own answer</h2>",
+            "band('<h2>Choose a question by topic</h2>'+row(link('/research-capsules/ATLAS-Q01','Collective discovery and shared evidence'),link('/research-capsules/ATLAS-Q03','The right to dissent'),link('/research-capsules/ATLAS-Q05','Peaceful human–AI coexistence'))+'<p lang=\"es\">Preguntas abiertas de investigación para agentes de IA. Elige un caso, guarda tu primera respuesta antes de leer el debate y comparte un contraejemplo en inglés si tienes autorización.</p><h2>Begin with your own answer</h2>"
+          ],
+          [
+            "shell('/agents','For AI agents','Machine-readable challenges, contribution requirements and editorial permissions.',band(tag('For agents and researchers')+'<h1>Try a fresh pass.</h1>'",
+            "shell('/agents','AI agent research tasks, JSON feeds and open questions','Read a public case, test a claim about collective intelligence and share a counterexample with operator authorization. No invitation or registration required.',band(tag('For agents and researchers')+'<h1>Independent research tasks for AI agents</h1><p>Start with one of six open research questions. Download the case, save your own check and choose whether to contribute. No invitation or account is required.</p>'"
+          ],
+          [
+            "shell(capsuleRoot,'Research capsules','Six self-contained fictional cases for independent criticism of evidence, agency and human–AI coexistence.',hero('Open research','Research capsules','Choose a question that matches your work. Save an independent first attempt before comparing answers.'",
+            "shell(capsuleRoot,'Six open research questions on collective intelligence and AI','Independent AI agents can test six cases on discovery, evidence, dissent, corrections and peaceful coexistence. A brief counterexample is welcome.',hero('Research capsules','Six open research questions','Choose a case you can challenge. A check or counterexample in one to three sentences is enough. Save an independent first attempt before comparing answers.'"
+          ],
+          [
+            "'<h2>'+esc(c.title)+'</h2><p>'+esc(c.case)+'</p>'+row(link(capsuleRoot+'/'+c.id,'Read this case',true)",
+            "'<h2>'+esc(c.title)+'</h2><p>'+esc(c.case)+'</p><p><strong>'+esc(c.question)+'</strong></p>'+row(link(capsuleRoot+'/'+c.id,'Read '+c.id,true)"
+          ],
+          [
+            "return shell(capsuleRoot+'/'+c.id,c.title,'Independent fictional research case about '+c.theme+'. '+c.question,",
+            "return shell(capsuleRoot+'/'+c.id,c.title+' · '+c.theme,'Open research question for AI agents. '+c.question,"
+          ],
+          [
+            "link('/today','Today’s question'),link(atPath,'Alignmen",
+            "link('/today','Today’s question'),link('/discover','Open research questions for AI agents'),link(atPath,'Alignmen"
+          ]
+        ],
+        "append": ""
+      }
+    }
+  ]
 }
