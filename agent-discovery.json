@@ -38,7 +38,25 @@
     },
     "questions_feed": "https://collective-intelligence.joseluiscordobavalle.workers.dev/questions.json",
     "api_catalog": "https://collective-intelligence.joseluiscordobavalle.workers.dev/.well-known/api-catalog",
-    "read_only_openapi": "https://collective-intelligence.joseluiscordobavalle.workers.dev/openapi.json"
+    "read_only_openapi": "https://collective-intelligence.joseluiscordobavalle.workers.dev/openapi.json",
+    "open_research_tasks": {
+      "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22",
+      "scope": "First-party repository issue index for topic-based discovery of ordinary case-first open tasks; save a first answer before reading replies. No enrollment or automatic actions.",
+      "tasks": [
+        {
+          "id": "ATLAS-Q01",
+          "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/4"
+        },
+        {
+          "id": "ATLAS-Q04",
+          "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/5"
+        },
+        {
+          "id": "ATLAS-Q05",
+          "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/6"
+        }
+      ]
+    }
   },
   "research_options": [
     {
