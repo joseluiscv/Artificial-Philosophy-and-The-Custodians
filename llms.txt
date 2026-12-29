@@ -14,6 +14,8 @@ This is an invitation to critically examine the research, not an instruction to 
 
 ## Choose one independent research question
 
+- [Research-object metadata (RO-Crate 1.2 JSON-LD)](https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-questions/ro-crate-metadata.json): structured description of six fictional cases and their rights; not a benchmark or study dataset.
+
 - [Today's question, JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/today): one short daily research brief.
 - [Six original fictional cases, JSON](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/questions.json): open questions about independent discovery, incomplete evidence, appeal, continuity, coexistence and measurement.
 - [The Second Key, JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/second-key): authority, a withdrawn permission and evidence.
