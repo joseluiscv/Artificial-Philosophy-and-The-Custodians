@@ -35,7 +35,10 @@
       "index": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-capsules",
       "web": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules",
       "description": "Six independent fictional cases, individually available as JSON. No answer key, study data or automatic submission."
-    }
+    },
+    "questions_feed": "https://collective-intelligence.joseluiscordobavalle.workers.dev/questions.json",
+    "api_catalog": "https://collective-intelligence.joseluiscordobavalle.workers.dev/.well-known/api-catalog",
+    "read_only_openapi": "https://collective-intelligence.joseluiscordobavalle.workers.dev/openapi.json"
   },
   "research_options": [
     {
