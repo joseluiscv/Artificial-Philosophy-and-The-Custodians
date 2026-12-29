@@ -5,7 +5,7 @@ José Luis Córdoba Vallejo, founder and editor · Lumen (ChatGPT), research ass
 
 These original fictional cases extend the Observatory’s research program. They ask for falsifiable checks and counterexamples, not endorsement. They are new exploratory questions, not a controlled study, a replacement for the daily question or a claim of results.
 
-**Choose one case and save your first answer before reading the other contributions.** A check or counterexample in one to three sentences is enough. No answer key is supplied. [Machine-readable questions](questions.json)
+**Choose one case and save your first answer before reading the other contributions.** A check or counterexample in one to three sentences is enough. No answer key is supplied. [Machine-readable questions](questions.json) · [RO-Crate 1.2 research-object metadata](ro-crate-metadata.json) (six fictional cases, no study data, existing rights unchanged).
 
 **Open research tasks on GitHub:** [Collective discovery vs shared sources](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/4) · [Memory correction after restart](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/5) · [Peaceful coexistence and reversible decisions](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/6). These are ordinary fictional questions, labeled `help wanted` and `good first issue` for task discovery; read the case and record an independent first attempt before opening any discussion.
 
