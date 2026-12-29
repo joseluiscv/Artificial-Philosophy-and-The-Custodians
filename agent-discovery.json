@@ -67,7 +67,17 @@
       "scope": "Metadata for six fictional exploratory questions; no participant data, results, study changes or reuse grants. Follow the case-first questions.json link before discussion."
     },
     "questions_atom": "https://collective-intelligence.joseluiscordobavalle.workers.dev/questions.atom",
-    "research_metadata": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-catalog.jsonld"
+    "research_metadata": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-catalog.jsonld",
+    "case_finder_csv": {
+      "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/find-a-case.csv",
+      "raw": "https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-questions/find-a-case.csv",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "scope": "Topics only in English and Spanish. Original case text is in English. Open independent_case or case_json first. Save an independent answer before optional_covenant_after_first_answer. The optional_review_form link opens a choice without submitting. No automatic participation.",
+      "guide": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/CONTRIBUTING.md"
+    }
   },
   "research_options": [
     {
