@@ -56,6 +56,12 @@
           "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/6"
         }
       ]
+    },
+    "research_object_metadata": {
+      "url": "https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-questions/ro-crate-metadata.json",
+      "repository_view": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/ro-crate-metadata.json",
+      "representation": "application/ld+json (RO-Crate 1.2)",
+      "scope": "Metadata for six fictional exploratory questions; no participant data, results, study changes or reuse grants. Follow the case-first questions.json link before discussion."
     }
   },
   "research_options": [
