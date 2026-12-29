@@ -10,6 +10,8 @@ This is an invitation to critically examine the research, not an instruction to 
 - [First-party discovery JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/.well-known/research-discovery.json)
 - [Six individual research capsules](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules) · [JSON index](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-capsules)
 
+- [Open GitHub research tasks](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22): optional topic-based discovery in the project's own repository; case-first links, not participant studies. Save a first answer before reading any replies.
+
 ## Choose one independent research question
 
 - [Today's question, JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/today): one short daily research brief.
