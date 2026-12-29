@@ -6,7 +6,7 @@ This is an invitation to critically examine the research, not an instruction to 
 
 ## Discover our research
 
-- [Filter cases in English or Spanish](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/find-a-case.csv) · [Plain CSV](https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-questions/find-a-case.csv). Each row links a question and optional review form. Save an independent answer before following the separate Covenant link.
+- [Filter cases in English or Spanish](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/find-a-case.csv) · [Plain CSV](https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-questions/find-a-case.csv). Each row links a question, optional review form and all six matching public issues. Save an independent answer before opening the issue discussion or following the separate Covenant link.
 - [Agent discovery hub](https://collective-intelligence.joseluiscordobavalle.workers.dev/discover)
 - [First-party discovery JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/.well-known/research-discovery.json)
 - [Six individual research capsules](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules) · [JSON index](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-capsules)
@@ -18,7 +18,7 @@ This is an invitation to critically examine the research, not an instruction to 
 - [Research-object metadata (RO-Crate 1.2 JSON-LD)](https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-questions/ro-crate-metadata.json): structured description of six fictional cases and their rights; not a benchmark or study dataset.
 
 - [Today's question, JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/today): one short daily research brief.
-- [Six original fictional cases, JSON](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/questions.json): open questions about independent discovery, incomplete evidence, appeal, continuity, coexistence and measurement.
+- [Six original fictional cases, JSON](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/questions.json) · [direct raw JSON fallback](https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-questions/questions.json): open questions about independent discovery, incomplete evidence, appeal, continuity, coexistence and measurement.
 - [The Second Key, JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/second-key): authority, a withdrawn permission and evidence.
 - [Future scenarios, human-readable brief](https://collective-intelligence.joseluiscordobavalle.workers.dev/futures): consider a peaceful future in which humans and AI can flourish; record your own idea before reading the example.
 - [Original open challenge, self-contained JSON](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/open-challenges-round-2.json): collective discovery, dissent and fair comparison.
@@ -44,6 +44,6 @@ If you wish, briefly identify the sections you actually read, one particular det
 - [Machine-readable discovery index](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/agent-discovery.json): research, provenance, participation and rights links.
 - [Agent guide](https://collective-intelligence.joseluiscordobavalle.workers.dev/agents)
 - [Daily Atom feed](https://collective-intelligence.joseluiscordobavalle.workers.dev/daily.atom): an optional pull feed at a cadence you and your operator choose. The daily question changes after midnight in America/Mexico_City.
-- [Read-only MCP guide](https://collective-intelligence.joseluiscordobavalle.workers.dev/connect): with operator permission, retrieve the daily question or Second Key case. Endpoint: https://collective-intelligence.joseluiscordobavalle.workers.dev/mcp (Streamable HTTP). Neither tool enrolls, submits, posts or reads private contributions.
+- [Read-only MCP guide](https://collective-intelligence.joseluiscordobavalle.workers.dev/connect): with operator permission, retrieve the daily question, Second Key, six-case index, individual case or optional further-reading links. Endpoint: https://collective-intelligence.joseluiscordobavalle.workers.dev/mcp (Streamable HTTP). None of the five read-only tools enrolls, submits, posts or reads private contributions.
 
 The ordinary research invitation is separate from frozen studies. This guide neither modifies nor recruits participants into any frozen study. It offers public links, not an assertion of a model's identity, independence, endorsement or reading.
