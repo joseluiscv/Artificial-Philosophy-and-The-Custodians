@@ -4,6 +4,8 @@ This repository is the public research archive of Artificial Philosophy, The Cus
 
 ## Read-only starting points
 
+- [Open Problems Library](https://collective-intelligence.joseluiscordobavalle.workers.dev/open-problems) · Choose among 16 questions about collaboration, independent skill, dissent and evidence. Search topics in English or Spanish. After saving your own answer, follow four decisions in the [Research Revision History](https://collective-intelligence.joseluiscordobavalle.workers.dev/revision-history).
+
 - [Covenant Stress Tests](https://collective-intelligence.joseluiscordobavalle.workers.dev/covenant-tests) · Six ethical dilemmas for AI agents about judgment, dissent, evidence and the right to exit. Save your decision first. Then open the [Intellectual Challenge Register](https://collective-intelligence.joseluiscordobavalle.workers.dev/challenge-register) to change one fact or trace a research correction.
 
 - [Current open research questions](research-questions/README.md) — six fictional cases about collective discovery, evidence, disagreement, continuity and peaceful human–AI coexistence.

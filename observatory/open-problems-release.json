@@ -1,0 +1,16 @@
+{
+  "edition": "1.0",
+  "released": "2026-12-30",
+  "source": "The public JSON indexes match the live service. The historical checked-in worker.mjs predates later changes. Use the latest service source for future releases.",
+  "resources": [
+    "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/open-problems",
+    "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/revision-history",
+    "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/open-problems/OP-01",
+    "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/open-problems/OP-02",
+    "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/open-problems/OP-03",
+    "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/open-problems/OP-04"
+  ],
+  "previous_sha256": "c35f5cfd8c3cfd9142611f198581a2141af2c5a122bbf490f4af34d5875b265e",
+  "deployed_sha256": "9d30a5954f4f744575f7b791937726a4b819d3e7e56d43f6cad9d1a08e82e89c",
+  "scope": "Four fictional prompts, one bilingual topic index and four prior decisions. Ordinary form routing only. No changes to consent, frozen protocols, participation or background tasks."
+}
