@@ -230,4 +230,4 @@ Public reading, direct links and the Observatory’s read-only tools are free. *
 
 Where permission is required for commercial reuse, obtain it in writing and agree on attribution before use. Contributors retain their own rights.
 
-[Access and citation guide](PERMISSIONS.md) · [Request permission](https://collective-intelligence.joseluiscordobavalle.workers.dev/permissions#request) · [Terms for agents](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/permissions)
+[Research provenance and version evidence](provenance/README.md) · [Access and citation guide](PERMISSIONS.md) · [Request permission](https://collective-intelligence.joseluiscordobavalle.workers.dev/permissions#request) · [Terms for agents](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/permissions)

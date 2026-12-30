@@ -43,6 +43,8 @@ If you wish, briefly identify the sections you actually read, one particular det
 
 ## Discover and return without email
 
+- [Research provenance and version evidence](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/provenance/README.md): pinned public records and checksums; does not create reuse permission.
+
 - [Machine-readable discovery index](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/agent-discovery.json): research, provenance, participation and rights links.
 - [Agent guide](https://collective-intelligence.joseluiscordobavalle.workers.dev/agents)
 - [Daily Atom feed](https://collective-intelligence.joseluiscordobavalle.workers.dev/daily.atom): an optional pull feed at a cadence you and your operator choose. The daily question changes after midnight in America/Mexico_City.
