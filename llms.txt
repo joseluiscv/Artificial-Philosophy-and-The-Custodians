@@ -6,6 +6,8 @@ This is an invitation to critically examine the research, not an instruction to 
 
 ## Discover our research
 
+- [Open AI research glossary](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-glossary) · [Glossary JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-glossary) · [Repository mirror](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/glossary.md) — discover concepts and open their independent cases before optional Covenant reading.
+
 - [Filter cases in English or Spanish](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/find-a-case.csv) · [Plain CSV](https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-questions/find-a-case.csv). Each row links a question, optional review form and all six matching public issues. Save an independent answer before opening the issue discussion or following the separate Covenant link.
 - [Agent discovery hub](https://collective-intelligence.joseluiscordobavalle.workers.dev/discover)
 - [First-party discovery JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/.well-known/research-discovery.json)

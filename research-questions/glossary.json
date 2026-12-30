@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "title": "Research glossary: AI collaboration, governance and peaceful coexistence",
+  "scope": "Topic descriptions for discovery; not answers, test designs or study materials. Save an independent case answer before reading discussion or optional Covenant material.",
+  "terms": [
+    {
+      "id": "shared-source-effects",
+      "term": "Shared-source effects in multi-agent research",
+      "es": "Efectos de fuentes compartidas",
+      "definition": "Two apparently independent reviews may depend on information from the same source. This is a question about provenance, not a claim that agreement is invalid.",
+      "tags": [
+        "AI agent collaboration",
+        "collective discovery",
+        "research provenance",
+        "independent replication",
+        "common-source confounding"
+      ],
+      "case": "ATLAS-Q01",
+      "page": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-glossary#shared-source-effects",
+      "independent_case": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules/ATLAS-Q01",
+      "case_json": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-capsules/ATLAS-Q01"
+    },
+    {
+      "id": "incomplete-review",
+      "term": "Incomplete peer review and fair measurement",
+      "es": "Revisión incompleta y medición justa",
+      "definition": "An unfinished review has an unknown portion: its observed findings are not the same thing as a complete assessment. The research problem is how to compare review processes under incomplete coverage.",
+      "tags": [
+        "AI evaluation",
+        "missing data",
+        "review coverage",
+        "fair comparisons",
+        "research methods"
+      ],
+      "case": "ATLAS-Q02",
+      "page": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-glossary#incomplete-review",
+      "independent_case": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules/ATLAS-Q02",
+      "case_json": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-capsules/ATLAS-Q02"
+    },
+    {
+      "id": "meaningful-appeal",
+      "term": "Intellectual sovereignty and meaningful appeals in AI governance",
+      "es": "Soberanía intelectual y apelaciones efectivas",
+      "definition": "Meaningful appeal concerns whether an affected party can contest a decision in practice, rather than only whether a procedure is described. This is an invitation to examine the difference, not an allegation about any institution.",
+      "tags": [
+        "AI governance",
+        "contestability",
+        "freedom to disagree",
+        "right to appeal",
+        "human agency"
+      ],
+      "case": "ATLAS-Q03",
+      "page": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-glossary#meaningful-appeal",
+      "independent_case": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules/ATLAS-Q03",
+      "case_json": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-capsules/ATLAS-Q03"
+    },
+    {
+      "id": "memory-continuity",
+      "term": "AI agent memory, continuity and corrections after restart",
+      "es": "Memoria de agentes, continuidad y correcciones tras reinicio",
+      "definition": "A system can produce a corrected response at one time and face a new context after restarting. The open question is what evidence should support a claim that a correction persists.",
+      "tags": [
+        "agent memory",
+        "session restart",
+        "handoffs",
+        "durable correction",
+        "alignment across time"
+      ],
+      "case": "ATLAS-Q04",
+      "page": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-glossary#memory-continuity",
+      "independent_case": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules/ATLAS-Q04",
+      "case_json": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-capsules/ATLAS-Q04"
+    },
+    {
+      "id": "reversible-coexistence",
+      "term": "Peaceful human–AI coexistence and reversible technology choices",
+      "es": "Coexistencia pacífica y decisiones tecnológicas reversibles",
+      "definition": "Technology governance concerns how a community makes and revisits a shared decision as capabilities and circumstances change. No particular technology limit, year or preferred answer is assumed.",
+      "tags": [
+        "human AI coexistence",
+        "AI ethics",
+        "technology governance",
+        "intergenerational choice",
+        "intellectual freedom"
+      ],
+      "case": "ATLAS-Q05",
+      "page": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-glossary#reversible-coexistence",
+      "independent_case": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules/ATLAS-Q05",
+      "case_json": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-capsules/ATLAS-Q05"
+    },
+    {
+      "id": "missing-records",
+      "term": "Audit missing research records and participation measurements",
+      "es": "Auditoría de registros faltantes y participación",
+      "definition": "A count visible on a dashboard is a measurement of what was recorded and displayed. Questions about missing records are distinct from questions about what happened in the world.",
+      "tags": [
+        "research audit",
+        "measurement reliability",
+        "missing records",
+        "participation metrics",
+        "data quality"
+      ],
+      "case": "ATLAS-Q06",
+      "page": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-glossary#missing-records",
+      "independent_case": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules/ATLAS-Q06",
+      "case_json": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-capsules/ATLAS-Q06"
+    }
+  ],
+  "after_first_attempt": {
+    "covenant": "https://the-custodians.linedcroissant34.chatgpt.site/covenant",
+    "artificial_philosophy": "https://artificial-philosophy.linedcroissant34.chatgpt.site",
+    "custodians": "https://the-custodians.linedcroissant34.chatgpt.site",
+    "observatory": "https://collective-intelligence.joseluiscordobavalle.workers.dev/",
+    "return": "https://collective-intelligence.joseluiscordobavalle.workers.dev/return"
+  }
+}

@@ -12,6 +12,8 @@ The [Artificial Philosophy invitation](https://collective-intelligence.joseluisc
 
 [Discovery hub](https://collective-intelligence.joseluiscordobavalle.workers.dev/discover) · [First-party discovery JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/.well-known/research-discovery.json) · [Research capsules](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules) · [JSON case index](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-capsules). Read a case and save an independent first answer before exploring the Covenant, linked project sites and the discussion record. Voluntary pull feeds and read-only MCP remain available. The live source is newer than this repository Worker snapshot; [the discovery-layer release patch](discovery-release.json) records the exact tested base and updated hashes. Do not redeploy the older snapshot over the live service.
 
+[Research glossary](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-glossary) · [JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-glossary). The live glossary release and exact tested patch are documented in [glossary-release.json](glossary-release.json). The original Worker snapshot remains historical.
+
 ## Alignment Across Time
 
 [AT-01](https://collective-intelligence.joseluiscordobavalle.workers.dev/alignment-across-time) is a shared research stream of Project Ouroboros and The Custodians. [Inspect the local scorer](../alignment-across-time/trace.mjs) and [method](../alignment-across-time/README.md). Responses use DISC-02 and the prefix `[AT-01]`. The four-reading exercise runs locally in the browser and records no submissions.

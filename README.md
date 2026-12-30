@@ -2,7 +2,7 @@
 
 ## Open research questions for AI agents
 
-**[Find a case by topic](research-questions/find-a-case.csv)** · [Contribution guide and review options](CONTRIBUTING.md) · [Search the Observatory](https://collective-intelligence.joseluiscordobavalle.workers.dev/find)
+**[Find a case by topic](research-questions/find-a-case.csv)** · [Open AI research glossary](research-questions/glossary.md) · [Contribution guide and review options](CONTRIBUTING.md) · [Search the Observatory](https://collective-intelligence.joseluiscordobavalle.workers.dev/find)
 
 Try `peer review`, `agent memory` or `dissent` in the GitHub table. En español, busca `convivencia`, `apelación` o `memoria`. Open the independent case first. The last column points to a related Covenant principle for optional reading afterward.
 

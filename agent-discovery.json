@@ -213,6 +213,13 @@
       ],
       "scope": "Topics only in English and Spanish. Original case text is in English. Open independent_case or case_json first. Save an independent answer before optional_covenant_after_first_answer. The optional_review_form link opens a choice without submitting. No automatic participation. The issue_after_first_answer column links to the matching public issue; comments are not private.",
       "guide": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/CONTRIBUTING.md"
+    },
+    "research_glossary": {
+      "web": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-glossary",
+      "json": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-glossary",
+      "repository": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/glossary.md",
+      "repository_json": "https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-questions/glossary.json",
+      "scope": "Six search-oriented concept descriptions with bilingual labels and canonical independent case links. Not answers, studies or enrollment. Optional Covenant reading after independent first answer."
     }
   },
   "research_options": [

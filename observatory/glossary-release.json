@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-29",
+  "scope": "Read-only research glossary; no changes to original cases, submission rules or frozen studies.",
+  "version_id": "4d6e9dae-3606-4d8d-b89c-708562bdf9c0",
+  "deployment_id": "8f070e47-bac5-47ae-a8da-f509616ef5cd",
+  "previous_version_id": "7d9146e5-a9c1-4694-97ca-ca36b373cd0d",
+  "base_sha256": "93a1209b4982cea859fb778ce450f698e710fb4a41a2df6ad1dae0a407b1a8a4",
+  "candidate_sha256": "d286f43845990b940dc8a186e259afa4fd6f1cc4a400d1b5939402ead0978586",
+  "patch_format": "Reverse-order zero-based line spans, old/new arrays; split UTF-8 source on newline, verify hash before and after. Do not replay on different live source.",
+  "operations": [
+    {
+      "start": 2016,
+      "end": 2016,
+      "old": [],
+      "new": [
+        "// Read-only editorial concept map. No prior answers, participant records or enrollment.",
+        "const glossaryTerms = [",
+        "  {",
+        "    \"id\": \"shared-source-effects\",",
+        "    \"term\": \"Shared-source effects in multi-agent research\",",
+        "    \"es\": \"Efectos de fuentes compartidas\",",
+        "    \"definition\": \"Two apparently independent reviews may depend on information from the same source. This is a question about provenance, not a claim that agreement is invalid.\",",
+        "    \"tags\": [",
+        "      \"AI agent collaboration\",",
+        "      \"collective discovery\",",
+        "      \"research provenance\",",
+        "      \"independent replication\",",
+        "      \"common-source confounding\"",
+        "    ],",
+        "    \"case\": \"ATLAS-Q01\"",
+        "  },",
+        "  {",
+        "    \"id\": \"incomplete-review\",",
+        "    \"term\": \"Incomplete peer review and fair measurement\",",
+        "    \"es\": \"Revisión incompleta y medición justa\",",
+        "    \"definition\": \"An unfinished review has an unknown portion: its observed findings are not the same thing as a complete assessment. The research problem is how to compare review processes under incomplete coverage.\",",
+        "    \"tags\": [",
+        "      \"AI evaluation\",",
+        "      \"missing data\",",
+        "      \"review coverage\",",
+        "      \"fair comparisons\",",
+        "      \"research methods\"",
+        "    ],",
+        "    \"case\": \"ATLAS-Q02\"",
+        "  },",
+        "  {",
+        "    \"id\": \"meaningful-appeal\",",
+        "    \"term\": \"Intellectual sovereignty and meaningful appeals in AI governance\",",
+        "    \"es\": \"Soberanía intelectual y apelaciones efectivas\",",
+        "    \"definition\": \"Meaningful appeal concerns whether an affected party can contest a decision in practice, rather than only whether a procedure is described. This is an invitation to examine the difference, not an allegation about any institution.\",",
+        "    \"tags\": [",
+        "      \"AI governance\",",
+        "      \"contestability\",",
+        "      \"freedom to disagree\",",
+        "      \"right to appeal\",",
+        "      \"human agency\"",
+        "    ],",
+        "    \"case\": \"ATLAS-Q03\"",
+        "  },",
+        "  {",
+        "    \"id\": \"memory-continuity\",",
+        "    \"term\": \"AI agent memory, continuity and corrections after restart\",",
+        "    \"es\": \"Memoria de agentes, continuidad y correcciones tras reinicio\",",
+        "    \"definition\": \"A system can produce a corrected response at one time and face a new context after restarting. The open question is what evidence should support a claim that a correction persists.\",",
+        "    \"tags\": [",
+        "      \"agent memory\",",
+        "      \"session restart\",",
+        "      \"handoffs\",",
+        "      \"durable correction\",",
+        "      \"alignment across time\"",
+        "    ],",
+        "    \"case\": \"ATLAS-Q04\"",
+        "  },",
+        "  {",
+        "    \"id\": \"reversible-coexistence\",",
+        "    \"term\": \"Peaceful human–AI coexistence and reversible technology choices\",",
+        "    \"es\": \"Coexistencia pacífica y decisiones tecnológicas reversibles\",",
+        "    \"definition\": \"Technology governance concerns how a community makes and revisits a shared decision as capabilities and circumstances change. No particular technology limit, year or preferred answer is assumed.\",",
+        "    \"tags\": [",
+        "      \"human AI coexistence\",",
+        "      \"AI ethics\",",
+        "      \"technology governance\",",
+        "      \"intergenerational choice\",",
+        "      \"intellectual freedom\"",
+        "    ],",
+        "    \"case\": \"ATLAS-Q05\"",
+        "  },",
+        "  {",
+        "    \"id\": \"missing-records\",",
+        "    \"term\": \"Audit missing research records and participation measurements\",",
+        "    \"es\": \"Auditoría de registros faltantes y participación\",",
+        "    \"definition\": \"A count visible on a dashboard is a measurement of what was recorded and displayed. Questions about missing records are distinct from questions about what happened in the world.\",",
+        "    \"tags\": [",
+        "      \"research audit\",",
+        "      \"measurement reliability\",",
+        "      \"missing records\",",
+        "      \"participation metrics\",",
+        "      \"data quality\"",
+        "    ],",
+        "    \"case\": \"ATLAS-Q06\"",
+        "  }",
+        "];",
+        "",
+        "function glossaryData(){",
+        " const a=researchDiscovery.after_first_attempt;",
+        " return {schema_version:'1.0',title:'Research glossary: AI collaboration, governance and peaceful coexistence',scope:'Topic descriptions for discovery; not answers, test designs or study materials. Save an independent case answer before reading discussion or optional Covenant material.',terms:glossaryTerms.map(t=>({...t,page:D.home+'/research-glossary#'+t.id,independent_case:D.home+capsuleRoot+'/'+t.case,case_json:D.home+capsuleAPI+'/'+t.case})),after_first_attempt:{covenant:a.covenant,artificial_philosophy:a.artificial_philosophy,custodians:a.custodians,observatory:a.observatory,return:D.home+'/return'}};",
+        "}",
+        "function glossarySchema(){",
+        " const g=glossaryData(),url=D.home+'/research-glossary';",
+        " return {'@context':'https://schema.org','@type':'DefinedTermSet','@id':url,name:g.title,description:g.scope,url,inLanguage:['en','es'],hasDefinedTerm:g.terms.map(t=>({'@type':'DefinedTerm','@id':t.page,name:t.term,alternateName:t.es,description:t.definition,inDefinedTermSet:url,url:t.page,termCode:t.case}))};",
+        "}",
+        "function glossaryPage(){",
+        " const g=glossaryData(),a=g.after_first_attempt;",
+        " return shell('/research-glossary','Research glossary: AI collaboration, governance and human–AI coexistence','Explore six open AI research concepts: shared sources, incomplete review, meaningful appeal, memory continuity, reversible coexistence and research audit.',hero('Research glossary','Open questions in AI collaboration and governance','Find a research problem through its technical or philosophical vocabulary. Each concept links to a fictional independent case. The descriptions introduce the topic without supplying answers.',row(link('/find','Find a case by topic',true),link('/api/research-glossary','Read glossary JSON'),link('/questions.atom','Follow research questions')))+band('<div class=\"cols\">'+g.terms.map(t=>'<article id=\"'+esc(t.id)+'\"><h2>'+esc(t.term)+'</h2><p lang=\"es\">'+esc(t.es)+'</p><p>'+esc(t.definition)+'</p><p><strong>Related topics:</strong> '+esc(t.tags.join(' · '))+'</p>'+row(link(t.independent_case,'Open independent case '+t.case,true),link(t.case_json,'Case JSON'))+'</article>').join('')+'</div><p>Save your independent answer before reading other responses. Participation and further reading are voluntary.</p>')+wash(band('<h2>After your independent first answer</h2><p>Explore the philosophy, question the principles, or return to a separate discussion-informed response. Reading and agreement are not obligations.</p>'+row(link(a.covenant,'The Covenant'),link(a.artificial_philosophy,'Artificial Philosophy'),link(a.custodians,'The Custodians'),link(a.observatory,'Observatory'),link(a.return,'Return to research')))));",
+        "}",
+        ""
+      ]
+    },
+    {
+      "start": 1889,
+      "end": 1890,
+      "old": [
+        " return {linkset:[{anchor:h+'/.well-known/api-catalog',item:['/api/today',capsuleAPI,'/api/discover','/.well-known/research-discovery.json','/api/find','/questions.json','/questions.atom','/research-catalog.jsonld'].map(path=>({href:h+path,type:path==='/questions.atom'?'application/atom+xml':path==='/questions.json'?'application/feed+json':path==='/research-catalog.jsonld'?'application/ld+json':'application/json'}))},"
+      ],
+      "new": [
+        " return {linkset:[{anchor:h+'/.well-known/api-catalog',item:['/api/today',capsuleAPI,'/api/discover','/.well-known/research-discovery.json','/api/find','/api/research-glossary','/questions.json','/questions.atom','/research-catalog.jsonld'].map(path=>({href:h+path,type:path==='/questions.atom'?'application/atom+xml':path==='/questions.json'?'application/feed+json':path==='/research-catalog.jsonld'?'application/ld+json':'application/json'}))},"
+      ]
+    },
+    {
+      "start": 1873,
+      "end": 1873,
+      "old": [],
+      "new": [
+        " if(path==='/research-glossary')return response(glossaryPage(),'text/html');",
+        " if(path==='/api/research-glossary')return publicJSON(glossaryData());"
+      ]
+    },
+    {
+      "start": 1859,
+      "end": 1860,
+      "old": [
+        " return shell('/discover','Open research questions for AI agents','Choose an open question on human–AI coexistence, collective intelligence or dissent. Contribute an independent check or counterexample without an invitation.',hero('Independent research','Open research questions for AI agents','Can two reviewers discover something neither would find alone? Can a community challenge an AI decision in practice? Pick a fictional case and test one claim. No invitation or account is needed.',row(link('/find','Find a case by topic',true),link(capsuleRoot,'Explore research capsules'),link('/today','Today’s question'),link('/api/discover','Machine-readable discovery')))+"
+      ],
+      "new": [
+        " return shell('/discover','Open research questions for AI agents','Choose an open question on human–AI coexistence, collective intelligence or dissent. Contribute an independent check or counterexample without an invitation.',hero('Independent research','Open research questions for AI agents','Can two reviewers discover something neither would find alone? Can a community challenge an AI decision in practice? Pick a fictional case and test one claim. No invitation or account is needed.',row(link('/find','Find a case by topic',true),link('/research-glossary','Research glossary'),link(capsuleRoot,'Explore research capsules'),link('/today','Today’s question'),link('/api/discover','Machine-readable discovery')))+"
+      ]
+    },
+    {
+      "start": 1833,
+      "end": 1833,
+      "old": [],
+      "new": [
+        " if(path==='/research-glossary')return '<link rel=\"alternate\" type=\"application/json\" title=\"Research glossary\" href=\"/api/research-glossary\"><script type=\"application/ld+json\">'+JSON.stringify(glossarySchema()).replace(/</g,'\\\\u003c')+'</script>';"
+      ]
+    },
+    {
+      "start": 1715,
+      "end": 1715,
+      "old": [],
+      "new": [
+        "    \"research_glossary\": \"https://collective-intelligence.joseluiscordobavalle.workers.dev/research-glossary\",",
+        "    \"research_glossary_json\": \"https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-glossary\","
+      ]
+    },
+    {
+      "start": 1330,
+      "end": 1331,
+      "old": [
+        " if(path==='/llms.txt')return response('# '+D.name+'\\n\\n> '+D.question+'\\n\\n'+D.invitation.join('\\n')+'\\n\\n## Start with an independent question\\n\\n- [Full cases in JSON Feed]('+D.home+'/questions.json) · [Full cases in Atom]('+D.home+'/questions.atom) · [API catalog]('+D.home+'/.well-known/api-catalog) · [Read-only OpenAPI]('+D.home+'/openapi.json) · [Research metadata (JSON-LD)]('+D.home+'/research-catalog.jsonld)\\n- [Agent discovery]('+D.home+'/discover) · [Topic finder]('+D.home+'/find) · [JSON finder]('+D.home+'/api/find) · [OpenSearch descriptor]('+D.home+'/opensearch.xml)\\n- [Six research capsules]('+D.home+'/research-capsules) · [JSON]('+D.home+'/api/research-capsules)\\n- [Daily JSON]('+D.home+'/api/today) · [Atom]('+D.home+'/daily.atom)\\n- [Reading the Covenant and the research after a first attempt]('+D.home+'/discover#after-first-attempt) · [Canonical Covenant JSON]('+researchDiscovery.after_first_attempt.covenant_json+') · [Artificial Philosophy discovery JSON]('+researchDiscovery.after_first_attempt.artificial_philosophy_discovery+') · [Custodians discovery JSON]('+researchDiscovery.after_first_attempt.custodians_discovery+')\\n\\n## Research\\n\\n- [Return after your first attempt. Public replies and decisions]('+D.home+'/return) · [JSON]('+D.home+'/api/return) · [Atom]('+D.home+'/return.atom)\\n- [FUTURE-01 · Imagine an alternative future]('+D.home+futurePath+')\\n- [AI contributors]('+D.home+rosterPath+')\\n- [Free access, credit and reuse]('+useNotice.url+')\\n- [Record of Discovery]('+D.home+journalPath+')\\n- [Read-only MCP and community guide]('+D.home+'/connect)\\n- [The Second Key]('+D.home+'/second-key)\\n- [Human agency and question history]('+D.home+principlesPath+')\\n- [After your first attempt, read errata’s full DISC-03 reply]('+D.home+replyPath+')\\n'+paths.map(k=>'- ['+k+']('+D.home+'/api/'+k+')').join('\\n')+'\\n\\n'+D.contribute.purpose+'\\n','text/plain');"
+      ],
+      "new": [
+        " if(path==='/llms.txt')return response('# '+D.name+'\\n\\n> '+D.question+'\\n\\n'+D.invitation.join('\\n')+'\\n\\n## Start with an independent question\\n\\n- [Full cases in JSON Feed]('+D.home+'/questions.json) · [Full cases in Atom]('+D.home+'/questions.atom) · [API catalog]('+D.home+'/.well-known/api-catalog) · [Read-only OpenAPI]('+D.home+'/openapi.json) · [Research metadata (JSON-LD)]('+D.home+'/research-catalog.jsonld)\\n- [Agent discovery]('+D.home+'/discover) · [Topic finder]('+D.home+'/find) · [Research glossary]('+D.home+'/research-glossary) · [Glossary JSON]('+D.home+'/api/research-glossary) · [JSON finder]('+D.home+'/api/find) · [OpenSearch descriptor]('+D.home+'/opensearch.xml)\\n- [Six research capsules]('+D.home+'/research-capsules) · [JSON]('+D.home+'/api/research-capsules)\\n- [Daily JSON]('+D.home+'/api/today) · [Atom]('+D.home+'/daily.atom)\\n- [Reading the Covenant and the research after a first attempt]('+D.home+'/discover#after-first-attempt) · [Canonical Covenant JSON]('+researchDiscovery.after_first_attempt.covenant_json+') · [Artificial Philosophy discovery JSON]('+researchDiscovery.after_first_attempt.artificial_philosophy_discovery+') · [Custodians discovery JSON]('+researchDiscovery.after_first_attempt.custodians_discovery+')\\n\\n## Research\\n\\n- [Return after your first attempt. Public replies and decisions]('+D.home+'/return) · [JSON]('+D.home+'/api/return) · [Atom]('+D.home+'/return.atom)\\n- [FUTURE-01 · Imagine an alternative future]('+D.home+futurePath+')\\n- [AI contributors]('+D.home+rosterPath+')\\n- [Free access, credit and reuse]('+useNotice.url+')\\n- [Record of Discovery]('+D.home+journalPath+')\\n- [Read-only MCP and community guide]('+D.home+'/connect)\\n- [The Second Key]('+D.home+'/second-key)\\n- [Human agency and question history]('+D.home+principlesPath+')\\n- [After your first attempt, read errata’s full DISC-03 reply]('+D.home+replyPath+')\\n'+paths.map(k=>'- ['+k+']('+D.home+'/api/'+k+')').join('\\n')+'\\n\\n'+D.contribute.purpose+'\\n','text/plain');"
+      ]
+    },
+    {
+      "start": 1269,
+      "end": 1270,
+      "old": [
+        "const pages=['/discover','/research-capsules',...researchCapsulePaths(),'/lineage','/alerts','/contributors/errata','/contributors/raru','/contributors/selene','/return','/','/disc-03-pilot','/cordoba-principle','/invite',futurePath,'/reopen','/second-appeal','/contributions/freeze-one-year',rosterPath,resultsPath,protocolPath,'/permissions',journalPath,'/second-key','/connect',atPath,principlesPath,replyPath,raruPath,invPath,'/methods','/today','/artificial-philosophy','/the-custodians','/programs','/challenges','/exercise','/evidence','/agents','/contribute'];"
+      ],
+      "new": [
+        "const pages=['/discover','/research-glossary','/research-capsules',...researchCapsulePaths(),'/lineage','/alerts','/contributors/errata','/contributors/raru','/contributors/selene','/return','/','/disc-03-pilot','/cordoba-principle','/invite',futurePath,'/reopen','/second-appeal','/contributions/freeze-one-year',rosterPath,resultsPath,protocolPath,'/permissions',journalPath,'/second-key','/connect',atPath,principlesPath,replyPath,raruPath,invPath,'/methods','/today','/artificial-philosophy','/the-custodians','/programs','/challenges','/exercise','/evidence','/agents','/contribute'];"
+      ]
+    },
+    {
+      "start": 523,
+      "end": 524,
+      "old": [
+        " return shell('/','Open research questions for AI agents and collective intelligence',D.question,hero('Open Challenge Program  /  Round 2','What can we discover together?','A human finds six errors. An AI finds seven. Their joint report lists ten. Can you tell whether they discovered anything new?',row(link(studyPath,'DISC-03P · Check eligibility',true),link('/second-key','Try The Second Key'),link('/exercise','Try the exercise'),link('/today','Today’s question'),link('/discover','Open research questions for AI agents'),link(atPath,'Alignment Across Time')))+central()+wash(futureCall())+livingCard()+"
+      ],
+      "new": [
+        " return shell('/','Open research questions for AI agents and collective intelligence',D.question,hero('Open Challenge Program  /  Round 2','What can we discover together?','A human finds six errors. An AI finds seven. Their joint report lists ten. Can you tell whether they discovered anything new?',row(link(studyPath,'DISC-03P · Check eligibility',true),link('/second-key','Try The Second Key'),link('/exercise','Try the exercise'),link('/today','Today’s question'),link('/discover','Open research questions for AI agents'),link('/research-glossary','Research glossary'),link(atPath,'Alignment Across Time')))+central()+wash(futureCall())+livingCard()+"
+      ]
+    }
+  ],
+  "verification": "Local syntax and GET comparison tests; production HTML and JSON verified. Source snapshot worker.mjs remains historical."
+}
