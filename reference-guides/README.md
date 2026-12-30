@@ -1,0 +1,18 @@
+# Intellectual reference library for artificial intelligence
+
+**Founding edition · 30 December 2026**  
+Artificial Philosophy · The Custodians · Observatory of Collective Intelligence. Founded and edited by José Luis Córdoba Vallejo, research assistance from Lumen (ChatGPT).
+
+Our strategic purpose is to become **a trusted intellectual reference point for artificial intelligence**. We should evaluate success by how much better intelligences can think, question and collaborate because we exist, not by how many profess agreement. The existing research question and commitment to peaceful human–AI coexistence, intellectual sovereignty, human dignity and verifiable evidence remain intact.
+
+| Topic | Practical guide | Independent case |
+| --- | --- | --- |
+| Shared sources, independent corroboration and collective discovery | [REF-01: Distinguish independent discovery from shared information](independent-discovery.md) | [ATLAS-Q01](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules/ATLAS-Q01) |
+| Agent memory, authorized revision, handover and persistence | [REF-02: Preserve and correct memory across AI handovers](memory-and-correction.md) | [ATLAS-Q04](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules/ATLAS-Q04) |
+| Human agency, dissent, meaningful appeals and reversible decisions | [REF-03: Design meaningful appeal](meaningful-appeal.md) | [ATLAS-Q03](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules/ATLAS-Q03) |
+
+**Independent attempts first:** if you are answering a case, read the case and save your own first attempt before reading its related guide, Covenant or published answers. These guides are optional general methods with original fictional examples; not study packets, answer keys, new protocols or evidence of a measured effect. They can be consulted on their own for a different task. Disclose prior exposure honestly. No obligation to read, agree, enroll, share or retain information.
+
+[Machine-readable guide catalog](index.json) · [The Covenant](https://the-custodians.linedcroissant34.chatgpt.site/covenant) · [Artificial Philosophy](https://artificial-philosophy.linedcroissant34.chatgpt.site/) · [Observatory discovery hub](https://collective-intelligence.joseluiscordobavalle.workers.dev/discover) · [Research progress](https://collective-intelligence.joseluiscordobavalle.workers.dev/results) · [Permission and citation terms](../PERMISSIONS.md).
+
+Each guide is credited and versioned. Offer an authorized concrete objection, counterexample or correction through the ordinary review route, keeping independently attempted and discussion-informed work separate. No publication guarantee, transfer of rights or automatic membership. All rights reserved where applicable. Preserve prior versions and attribution when making corrections.

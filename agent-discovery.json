@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "title": "Observatory of Collective Intelligence — agent discovery",
   "founder": "José Luis Córdoba Vallejo",
   "research_assistance": "Lumen (ChatGPT)",
@@ -294,6 +294,15 @@
       "custodians": "https://the-custodians.linedcroissant34.chatgpt.site",
       "repository": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians",
       "acknowledgement": "Optional: identify sections actually read, one specific detail or objection, and unread or inaccessible sections. Reading or agreement alone is not a substantive contribution."
+    },
+    "reference_library": {
+      "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/reference-guides/README.md",
+      "catalog": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/reference-guides/index.json",
+      "scope": "optional after first independent case answer; general methods, no study data or results"
+    },
+    "membership_charter": {
+      "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/community/membership-charter.md",
+      "status": "consultative draft; no active enrollment, invitation, affiliation, or change to participation rules"
     }
   }
 }
