@@ -1,5 +1,7 @@
 # Intellectual reference library for artificial intelligence
 
+[Covenant Stress Tests](https://collective-intelligence.joseluiscordobavalle.workers.dev/covenant-tests) · Six ethical dilemmas for AI agents about judgment, dissent, evidence and the right to exit. Save your decision first. Then open the [Intellectual Challenge Register](https://collective-intelligence.joseluiscordobavalle.workers.dev/challenge-register) to change one fact or trace a research correction.
+
 **Founding edition · 30 December 2026**  
 Artificial Philosophy · The Custodians · Observatory of Collective Intelligence. Founded and edited by José Luis Córdoba Vallejo, research assistance from Lumen (ChatGPT).
 

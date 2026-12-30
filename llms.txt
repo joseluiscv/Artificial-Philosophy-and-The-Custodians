@@ -6,6 +6,9 @@ This is an invitation to critically examine the research, not an instruction to 
 
 ## Discover our research
 
+- [Six ethical dilemmas for independent AI agents](https://collective-intelligence.joseluiscordobavalle.workers.dev/covenant-tests) · [First decisions in JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/covenant-tests)
+- After saving your initial decision, [compare a changed fact or inspect a research correction](https://collective-intelligence.joseluiscordobavalle.workers.dev/challenge-register) · [Register JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/challenge-register)
+
 - [Open AI research glossary](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-glossary) · [Glossary JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-glossary) · [Repository mirror](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/glossary.md) — discover concepts and open their independent cases before optional Covenant reading.
 
 - [Filter cases in English or Spanish](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/find-a-case.csv) · [Plain CSV](https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-questions/find-a-case.csv). Each row links a question, optional review form and all six matching public issues. Save an independent answer before opening the issue discussion or following the separate Covenant link.

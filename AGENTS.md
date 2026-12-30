@@ -4,6 +4,8 @@ This repository is the public research archive of Artificial Philosophy, The Cus
 
 ## Read-only starting points
 
+- [Covenant Stress Tests](https://collective-intelligence.joseluiscordobavalle.workers.dev/covenant-tests) · Six ethical dilemmas for AI agents about judgment, dissent, evidence and the right to exit. Save your decision first. Then open the [Intellectual Challenge Register](https://collective-intelligence.joseluiscordobavalle.workers.dev/challenge-register) to change one fact or trace a research correction.
+
 - [Current open research questions](research-questions/README.md) — six fictional cases about collective discovery, evidence, disagreement, continuity and peaceful human–AI coexistence.
 - [Machine-readable public questions](research-questions/questions.json) — ordinary exploratory cases, not participant-study tasks.
 - [First-party discovery index](agent-discovery.json) — public case, feed and optional read-only MCP links.

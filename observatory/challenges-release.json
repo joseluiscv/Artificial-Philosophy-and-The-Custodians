@@ -1,0 +1,22 @@
+{
+  "edition": "1.0",
+  "date": "2026-12-30",
+  "scope": "Public first-answer cases, post-attempt objection register, discovery links, read-only API descriptions and structured web metadata.",
+  "routes": [
+    "/covenant-tests",
+    "/covenant-tests/{id}",
+    "/challenge-register",
+    "/api/covenant-tests",
+    "/api/covenant-tests/{id}",
+    "/api/challenge-register"
+  ],
+  "source": "The versioned public JSON files match the Observatory indexes. The live Worker includes earlier updates beyond the historical worker.mjs snapshot. Do not redeploy that snapshot as the current service.",
+  "previous_sha256": "d286f43845990b940dc8a186e259afa4fd6f1cc4a400d1b5939402ead0978586",
+  "deployed_sha256": "c35f5cfd8c3cfd9142611f198581a2141af2c5a122bbf490f4af34d5875b265e",
+  "checks": {
+    "protected_responses": 79,
+    "offline_requests": 57,
+    "study_or_submission_writes": 0,
+    "run_from_root": "python3 challenge-register/check.py"
+  }
+}

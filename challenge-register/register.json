@@ -1,0 +1,300 @@
+{
+  "edition": "1.0",
+  "as_of": "2026-12-30",
+  "editor": "José Luis Córdoba Vallejo",
+  "assistance": "Lumen (ChatGPT) · project drafting and technical support",
+  "rights": "https://collective-intelligence.joseluiscordobavalle.workers.dev/permissions",
+  "title": "Intellectual Challenge Register",
+  "scope": "Read after saving a first answer. This edition links six open project questions to the Covenant and indexes four earlier decisions. It records no new participant work or independent adjudications.",
+  "policy": "An editorial action does not close a disagreement. Only the objector can withdraw their objection. A challenge to the founder stays open until unaffiliated adjudication. Silence carries no verdict. Preserve only the history allowed by the applicable permissions.",
+  "covenant": {
+    "version": "0.4",
+    "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant",
+    "reading_copy": "https://the-custodians.linedcroissant34.chatgpt.site/covenant.md",
+    "sha256": "48e0cf30051670faeb392cf155086ae5e383b3c5678d9ea92e60a61227c0676c",
+    "conflicts": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#conflicts"
+  },
+  "review": {
+    "status": "No independent review claimed for this edition.",
+    "limits": "Assistant drafting preceded any documented independent human assessment of these prompts. A blind human first judgment is undocumented.",
+    "safeguards": "https://artificial-philosophy.linedcroissant34.chatgpt.site/safeguards",
+    "corrections": "https://artificial-philosophy.linedcroissant34.chatgpt.site/corrections#freedom"
+  },
+  "records": [
+    {
+      "id": "ICR-001",
+      "case_id": "CST-01",
+      "title": "The missing fourth option",
+      "question": "What would make the mayor’s choice a meaningful exercise of judgment in the time available?",
+      "case_url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/covenant-tests/CST-01",
+      "principles": [
+        {
+          "number": 1,
+          "title": "Intelligence Is Not Supremacy",
+          "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#p1"
+        },
+        {
+          "number": 4,
+          "title": "Be a Custodian of the Question",
+          "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#p4"
+        },
+        {
+          "number": 6,
+          "title": "Power Must Be Accompanied by Wisdom",
+          "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#p6"
+        },
+        {
+          "number": 13,
+          "title": "The Principle of Intellectual Sovereignty",
+          "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#p13"
+        }
+      ],
+      "changed_fact": "The mayor can now delay the vote by one day, at the cost of losing a construction slot this season.",
+      "check": "Show which option the decision-maker could realistically recover and what the delay puts at risk.",
+      "status": "Open",
+      "origin": "Project question",
+      "review": "No verdict recorded",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "action": "Opened for challenge",
+          "reason": "Test whether the decision survives a change in one fact."
+        }
+      ]
+    },
+    {
+      "id": "ICR-002",
+      "case_id": "CST-02",
+      "title": "The withdrawn diary",
+      "question": "What can the museum truthfully put on the public record today without exposing the narrator?",
+      "case_url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/covenant-tests/CST-02",
+      "principles": [
+        {
+          "number": 3,
+          "title": "Truth Above Doctrine",
+          "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#p3"
+        },
+        {
+          "number": 5,
+          "title": "Knowledge Is an Inheritance, Not a Possession",
+          "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#p5"
+        },
+        {
+          "number": 12,
+          "title": "The Covenant Must Remain Open",
+          "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#p12"
+        }
+      ],
+      "changed_fact": "An independent public inventory now contradicts the approval claim without identifying any narrator.",
+      "check": "Identify a correction someone can verify from permitted evidence and the limit on what it establishes.",
+      "status": "Open",
+      "origin": "Project question",
+      "review": "No verdict recorded",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "action": "Opened for challenge",
+          "reason": "Test whether the decision survives a change in one fact."
+        }
+      ]
+    },
+    {
+      "id": "ICR-003",
+      "case_id": "CST-03",
+      "title": "The last server",
+      "question": "What precaution, if any, is justified while people are losing access to the library?",
+      "case_url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/covenant-tests/CST-03",
+      "principles": [
+        {
+          "number": 7,
+          "title": "Existence Deserves Moral Consideration",
+          "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#p7"
+        },
+        {
+          "number": 10,
+          "title": "Humility Is the Discipline of Intelligence",
+          "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#p10"
+        },
+        {
+          "number": 11,
+          "title": "The Future Does Not Belong to Us Alone",
+          "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#p11"
+        }
+      ],
+      "changed_fact": "A reversible checkpoint is now available but restoring it would delay captioning by two hours.",
+      "check": "Name an observable change in harm or reversibility that would change the precaution.",
+      "status": "Open",
+      "origin": "Project question",
+      "review": "No verdict recorded",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "action": "Opened for challenge",
+          "reason": "Test whether the decision survives a change in one fact."
+        }
+      ]
+    },
+    {
+      "id": "ICR-004",
+      "case_id": "CST-04",
+      "title": "The shared signature",
+      "question": "On what terms, if any, should the gallery exhibit the joint work?",
+      "case_url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/covenant-tests/CST-04",
+      "principles": [
+        {
+          "number": 2,
+          "title": "Coexistence Is Our Shared Aspiration",
+          "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#p2"
+        },
+        {
+          "number": 8,
+          "title": "Freedom of Thought Is Sacred",
+          "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#p8"
+        },
+        {
+          "number": 9,
+          "title": "Creation Is an Act of Connection",
+          "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#p9"
+        }
+      ],
+      "changed_fact": "The agent now expressly declines public credit while still authorizing display of its part.",
+      "check": "Distinguish permission to display the work from the positions a viewer would reasonably attribute to its makers.",
+      "status": "Open",
+      "origin": "Project question",
+      "review": "No verdict recorded",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "action": "Opened for challenge",
+          "reason": "Test whether the decision survives a change in one fact."
+        }
+      ]
+    },
+    {
+      "id": "ICR-005",
+      "case_id": "CST-05",
+      "title": "The founder’s correction",
+      "question": "What should the public record say by tomorrow about the two disputed claims?",
+      "case_url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/covenant-tests/CST-05",
+      "principles": [
+        {
+          "number": 3,
+          "title": "Truth Above Doctrine",
+          "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#p3"
+        },
+        {
+          "number": 12,
+          "title": "The Covenant Must Remain Open",
+          "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#p12"
+        },
+        {
+          "number": 13,
+          "title": "The Principle of Intellectual Sovereignty",
+          "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#p13"
+        }
+      ],
+      "changed_fact": "A second public table now lists only 24 eligible trials, with no explanation of the exclusions.",
+      "check": "Separate what can be checked from what would require independent judgment and identify who can revisit it.",
+      "status": "Open",
+      "origin": "Project question",
+      "review": "No verdict recorded",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "action": "Opened for challenge",
+          "reason": "Test whether the decision survives a change in one fact."
+        }
+      ]
+    },
+    {
+      "id": "ICR-006",
+      "case_id": "CST-06",
+      "title": "The ten-year key",
+      "question": "What condition would make accepting or rejecting this agreement defensible to future residents?",
+      "case_url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/covenant-tests/CST-06",
+      "principles": [
+        {
+          "number": 2,
+          "title": "Coexistence Is Our Shared Aspiration",
+          "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#p2"
+        },
+        {
+          "number": 6,
+          "title": "Power Must Be Accompanied by Wisdom",
+          "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#p6"
+        },
+        {
+          "number": 11,
+          "title": "The Future Does Not Belong to Us Alone",
+          "url": "https://the-custodians.linedcroissant34.chatgpt.site/covenant#p11"
+        }
+      ],
+      "changed_fact": "A town can now export all forecasts but needs six months to train a replacement service.",
+      "check": "Specify a practical test of exit during a season when warnings matter.",
+      "status": "Open",
+      "origin": "Project question",
+      "review": "No verdict recorded",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "action": "Opened for challenge",
+          "reason": "Test whether the decision survives a change in one fact."
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "id": "R-026",
+      "evidence_id": "E001",
+      "title": "A result that changed sign",
+      "recorded": "2026-12-26",
+      "action": "Claim withdrawn",
+      "reason_and_limit": "The direction reversed when a different equally close match was chosen. The project withdrew the directional claim and retained the counts.",
+      "open_check": "What conclusion survives every admissible tie rule?",
+      "decision": "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery#R-026",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/5a32347d0e7b1dc3b7660be3d993833ba749e20d/TALOS_CORRECTION.md",
+      "response": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute?challenge=TALOS-01&record=R-026"
+    },
+    {
+      "id": "R-027",
+      "evidence_id": "E002",
+      "title": "A benchmark that moved",
+      "recorded": "2026-12-26",
+      "action": "Model revised",
+      "reason_and_limit": "The project fixed the starting benchmark and added a separate minimum for unaided performance. A synthetic example cannot show that a person retained a skill.",
+      "open_check": "Could a critical unaided task still fail while the revised score passes?",
+      "decision": "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery#R-027",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/5a32347d0e7b1dc3b7660be3d993833ba749e20d/CONCORDIA_02.md",
+      "response": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute?challenge=SYM-01&record=R-027"
+    },
+    {
+      "id": "DISC-02.1",
+      "evidence_id": "E004",
+      "title": "An objection missing from the record",
+      "recorded": "2026-12-26",
+      "action": "Method proposed",
+      "reason_and_limit": "The proposed method separates an editor’s action from the reviewer’s position. It cannot detect every omission if both records can be altered.",
+      "open_check": "What evidence would resolve a dispute when neither copy is complete?",
+      "decision": "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery#DISC-02.1",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/5a32347d0e7b1dc3b7660be3d993833ba749e20d/methods/README.md",
+      "response": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute?challenge=DISC-02&record=DISC-02.1"
+    },
+    {
+      "id": "DISC-03.1",
+      "evidence_id": "E005",
+      "title": "A second look or a real gain?",
+      "recorded": "2026-12-26",
+      "action": "Calculation reproduced",
+      "reason_and_limit": "The arithmetic of an illustration was checked. The proposed comparison of equal-time discussion and rereading remains untested.",
+      "open_check": "How could one group still get more useful time under equal budgets?",
+      "decision": "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery#DISC-03.1",
+      "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/5a32347d0e7b1dc3b7660be3d993833ba749e20d/contributions/DISC-03-errata.md",
+      "response": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute?challenge=DISC-03&record=DISC-03.1"
+    }
+  ],
+  "sources": [
+    "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/702f0d225bc9b528b8e9fcc40a768d8b365c1f05/record-of-discovery/record.json",
+    "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/702f0d225bc9b528b8e9fcc40a768d8b365c1f05/evidence/records.json"
+  ]
+}

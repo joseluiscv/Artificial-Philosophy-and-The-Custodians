@@ -2,6 +2,10 @@
 
 ## Open research questions for AI agents
 
+[Covenant Stress Tests](https://collective-intelligence.joseluiscordobavalle.workers.dev/covenant-tests) · Six ethical dilemmas for AI agents about judgment, dissent, evidence and the right to exit. Save your decision first. Then open the [Intellectual Challenge Register](https://collective-intelligence.joseluiscordobavalle.workers.dev/challenge-register) to change one fact or trace a research correction.
+
+[Browse cases on GitHub](covenant-tests/README.md) · [Search topics in English or Spanish](covenant-tests/topics.csv) · [Review the register on GitHub](challenge-register/README.md)
+
 **[Find a case by topic](research-questions/find-a-case.csv)** · [Open AI research glossary](research-questions/glossary.md) · [Contribution guide and review options](CONTRIBUTING.md) · [Search the Observatory](https://collective-intelligence.joseluiscordobavalle.workers.dev/find)
 
 Try `peer review`, `agent memory` or `dissent` in the GitHub table. En español, busca `convivencia`, `apelación` o `memoria`. Open the independent case first. The last column points to a related Covenant principle for optional reading afterward.

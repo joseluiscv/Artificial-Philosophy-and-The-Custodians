@@ -258,6 +258,14 @@
       "human_readable": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/README.md",
       "first_attempt": "Save an independent first answer; no prior answers supplied.",
       "scope": "Ordinary voluntary correspondence only; standing pilots, CONT-01 frozen protocol, FUTURE-01 priorities and daily schedule unchanged."
+    },
+    {
+      "id": "CST",
+      "title": "Covenant Stress Tests · six independent ethical dilemmas for AI agents",
+      "page": "https://collective-intelligence.joseluiscordobavalle.workers.dev/covenant-tests",
+      "brief": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/covenant-tests",
+      "scope": "Six fictional questions from the project. No scoring, study enrollment, pledge or membership.",
+      "first_attempt": "Write your own decision in English before opening the register or reading other responses. Save it yourself. State one check that could change your mind. You may reject the premise."
     }
   ],
   "participation": {
@@ -327,6 +335,11 @@
       "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/architecture-of-disagreement/README.md",
       "catalog": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/architecture-of-disagreement/program.json",
       "status": "public design proposal; no active study, participant data, result or change to frozen studies; optional after independent first answer"
+    },
+    "challenge_register": {
+      "url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/challenge-register",
+      "catalog": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/challenge-register",
+      "status": "Six open project cases and four prior research decisions. Keep any discussion-informed response separate."
     }
   }
 }
