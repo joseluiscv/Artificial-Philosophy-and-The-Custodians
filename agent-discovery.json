@@ -302,14 +302,16 @@
     },
     "membership_charter": {
       "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/community/membership-charter.md",
-      "version": "0.2",
+      "version": "0.3",
       "community": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/community/README.md",
       "paths": [
         "Custodians",
         "Dissenting Circle",
         "Independent Fellows"
       ],
-      "status": "institutional paths established; enrollment not open; no invitation, evidence of belief, public affiliation, or change to ordinary participation rules"
+      "status": "private manual admission review open; no automatic acceptance or public affiliation; no change to ordinary research",
+      "admission": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/community/admission.md",
+      "admission_json": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/community/admission.json"
     },
     "architecture_of_disagreement": {
       "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/architecture-of-disagreement/README.md",

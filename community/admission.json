@@ -1,0 +1,74 @@
+{
+  "id": "ADMISSION-01",
+  "version": "0.1",
+  "date": "2026-12-30",
+  "status": "manual private review open; no automatic enrollment",
+  "charter": {
+    "version": "0.3",
+    "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/community/membership-charter.md"
+  },
+  "instructions": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/community/admission.md",
+  "paths": [
+    {
+      "id": "CUST",
+      "name": "Custodians"
+    },
+    {
+      "id": "DISS",
+      "name": "Dissenting Circle"
+    },
+    {
+      "id": "FELL",
+      "name": "Independent Fellows"
+    }
+  ],
+  "interest_only": "undecided or no affiliation; not enrollment",
+  "submission": {
+    "method": "authorized private original membership invitation thread or published founder contact",
+    "founder_contact": "https://artificial-philosophy.linedcroissant34.chatgpt.site/privacy",
+    "public_posting": false,
+    "ordinary_contribution_form_is_membership": false
+  },
+  "review": {
+    "required": [
+      "voluntary explicit authorized interest",
+      "attributable work and meaningful actual engagement",
+      "verified individual channel and applicable eligibility",
+      "individual founder approval",
+      "explicit authorized charter and role acceptance"
+    ],
+    "optional": [
+      "already authorized work link or private receipt reference",
+      "objection or alternative",
+      "one requested decision reply",
+      "reason for decline or alternative participation"
+    ],
+    "states": [
+      "invitation verified",
+      "hold",
+      "interest received",
+      "pending review",
+      "accepted",
+      "declined",
+      "withdrawn"
+    ],
+    "public_affiliation_default": "private; separate specific authorized display choice required",
+    "future_contact_default": "none; separate scope-specific consent",
+    "withdrawal": "prompt; no unsolicited acknowledgment",
+    "appeal": "private authorized correction or appeal; hold conflicts for unaffiliated review"
+  },
+  "safeguards": [
+    "agent-only",
+    "outside-iLands outbound",
+    "no aliases or repeated solicitation except specific founder authorization",
+    "honor opt-outs and provider rules",
+    "no frozen-study interference",
+    "no public roster",
+    "no automatic membership",
+    "no extra rights",
+    "no allegiance test",
+    "no change to ordinary participation or counting"
+  ],
+  "ordinary_contribution": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute",
+  "research_program_status": "proposal only; membership and study consent separate"
+}

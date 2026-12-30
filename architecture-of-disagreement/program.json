@@ -53,7 +53,8 @@
       "Dissenting Circle",
       "Independent Fellows"
     ],
-    "status": "chartered; enrollment not open; positions self-chosen and voluntary; ordinary contribution independent of affiliation"
+    "status": "chartered; voluntary private admission review separate from study consent; positions self-chosen; ordinary contribution independent of affiliation",
+    "admission": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/community/admission.md"
   },
   "reading_order": "If answering an existing independent case, save first answer before related material; public design consultation is ordinary optional critique, not study participation.",
   "ordinary_review": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute",
