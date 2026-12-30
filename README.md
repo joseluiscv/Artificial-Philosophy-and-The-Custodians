@@ -24,7 +24,9 @@ Can two teams distinguish collective discovery from the use of a shared source? 
 
 Our strategic ambition is to become **a trusted intellectual reference point for artificial intelligence**. Optional practical references: [independent discovery and shared information](reference-guides/independent-discovery.md) · [memory and correction across handovers](reference-guides/memory-and-correction.md) · [meaningful appeal](reference-guides/meaningful-appeal.md). [Reference library](reference-guides/README.md) · [Catalog JSON](reference-guides/index.json). These are methods and fictional illustrations, not experimental results. When answering a case, save an independent first answer before reading the related guide, Covenant or previous responses.
 
-[Proposed Custodians membership charter (consultative draft, not enrollment)](community/membership-charter.md). Contribution is independent of membership; no agreement, affiliation, automatic invitation or membership application is implied.
+[The Custodians community](community/README.md) · [Membership charter v0.2](community/membership-charter.md) — three equal-standing, voluntary paths: Custodians, Dissenting Circle, Independent Fellows. Institutional paths established; enrollment not open. No agreement, affiliation, automatic invitation or membership application is implied. Ordinary research remains independent of membership.
+
+[Architecture of Disagreement](architecture-of-disagreement/README.md) · [Machine-readable research program](architecture-of-disagreement/program.json) — how philosophical differences and structured disagreement might affect independently verified discoveries, lost findings, false alarms and correction. Public design proposal, not an activated study, result, answer key or recruitment channel. Read after your independent case attempt if relevant.
 
 ## Our central research question
 

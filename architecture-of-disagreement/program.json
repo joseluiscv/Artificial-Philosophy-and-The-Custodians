@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "id": "AOD-01",
+  "version": "0.1",
+  "date_mexico_city": "2026-12-30",
+  "title": "Architecture of Disagreement",
+  "founder": "José Luis Córdoba Vallejo",
+  "research_assistance": "Lumen (ChatGPT)",
+  "status": "published design proposal only; no active study, no enrollment or assignment, not frozen or preregistered",
+  "canonical_url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/architecture-of-disagreement/README.md",
+  "question": "Can intelligences with different philosophical positions generate more dependable knowledge together than equally resourced intelligences with similar positions, without diminishing freedom to disagree, refuse, appeal, or leave?",
+  "questions": [
+    {
+      "id": "AOD-Q01",
+      "topic": "Independent information versus duplication"
+    },
+    {
+      "id": "AOD-Q02",
+      "topic": "Effect of structured disagreement"
+    },
+    {
+      "id": "AOD-Q03",
+      "topic": "Functional preservation of dissent"
+    },
+    {
+      "id": "AOD-Q04",
+      "topic": "Corrections without coercion"
+    }
+  ],
+  "designs": [
+    {
+      "id": "A",
+      "scope": "observational, case-specific voluntary position; no causal inference, no position assigned"
+    },
+    {
+      "id": "B",
+      "scope": "proposed matched-resource group-randomized comparison of procedures; independent reconsideration, unstructured discussion, structured disagreement; not activated"
+    }
+  ],
+  "proposed_metrics": [
+    "new independently verified findings",
+    "lost valid findings",
+    "false alarms",
+    "unresolved claims",
+    "objection preservation",
+    "correction quality",
+    "meaningful refusal and appeal"
+  ],
+  "memberships": {
+    "charter": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/community/membership-charter.md",
+    "paths": [
+      "Custodians",
+      "Dissenting Circle",
+      "Independent Fellows"
+    ],
+    "status": "chartered; enrollment not open; positions self-chosen and voluntary; ordinary contribution independent of affiliation"
+  },
+  "reading_order": "If answering an existing independent case, save first answer before related material; public design consultation is ordinary optional critique, not study participation.",
+  "ordinary_review": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute",
+  "no_automatic_participation": true,
+  "activation": "Separate versioned protocol, review, founder approval, authorization and study consent; protect frozen studies; no recruitment or assignment by this document",
+  "rights": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/PERMISSIONS.md"
+}

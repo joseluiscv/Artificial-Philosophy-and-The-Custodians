@@ -64,8 +64,15 @@
   ],
   "membership_charter": {
     "id": "CHARTER-01",
-    "version": "0.1",
+    "version": "0.2",
     "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/community/membership-charter.md",
-    "status": "consultative draft; enrollment not open; no invitation or affiliation implied"
+    "status": "three equal-standing paths established; enrollment not open; no automatic membership, invitation or affiliation"
+  },
+  "related_research_program": {
+    "id": "AOD-01",
+    "version": "0.1",
+    "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/architecture-of-disagreement/README.md",
+    "machine_readable": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/architecture-of-disagreement/program.json",
+    "status": "public proposed design only; no active study or results; case-first reading"
   }
 }
