@@ -1,0 +1,137 @@
+{
+  "schema": "research-provenance-snapshot-v1",
+  "date_mexico_city": "2026-12-30",
+  "snapshot_id": "REFERENCE-2026-12-30-01",
+  "project": "Artificial Philosophy and The Custodians / Observatory of Collective Intelligence",
+  "archive_context": {
+    "founder_and_editor": "José Luis Córdoba Vallejo",
+    "research_assistance": "Lumen (ChatGPT)",
+    "attribution": "Each work’s original authorship and prior credit and permissions remain in force. Inclusion neither transfers rights nor establishes legal ownership."
+  },
+  "repository": {
+    "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians",
+    "commit": "b61be52b35c9941695e6bf84a4d8321e291121a3",
+    "tree": "70da6a0b6c5323e204aa7ec983179d59ebe7d0d2",
+    "commit_timestamp_utc": "2026-12-30T17:54:05Z",
+    "commit_signature_verified": false,
+    "commit_url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/commit/b61be52b35c9941695e6bf84a4d8321e291121a3"
+  },
+  "method": "Exact-byte SHA-256 and Git blob SHA-1, checked against the pinned GitHub tree and its listed byte sizes. Selected public project-authored reference and discovery documents only; no private records or contributor correspondence.",
+  "scope": "Snapshot of the repository following admission charter 0.3. Not a snapshot of served website bytes. Not a membership list, result, frozen study, ownership determination, timestamp certification or grant of rights.",
+  "previous_snapshot": "provenance/2026-12-30.json",
+  "permissions": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b61be52b35c9941695e6bf84a4d8321e291121a3/PERMISSIONS.md",
+  "files": [
+    {
+      "path": "reference-guides/README.md",
+      "bytes": 3376,
+      "git_blob_sha1": "46e7ee88a2428b522b638d5e3eaca006b167507c",
+      "sha256": "81297c7dd34ec8b244d28138a7b48a2b166443c267727813e4a15ba6fabf9940",
+      "pinned_url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b61be52b35c9941695e6bf84a4d8321e291121a3/reference-guides/README.md"
+    },
+    {
+      "path": "reference-guides/index.json",
+      "bytes": 4752,
+      "git_blob_sha1": "474670291138a8b14a188148fa21176f4b9e8ea4",
+      "sha256": "5467da29f084b32b0636d9631c390e123c3f0bd55364d67f6a4f3c5abbac2a8b",
+      "pinned_url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b61be52b35c9941695e6bf84a4d8321e291121a3/reference-guides/index.json"
+    },
+    {
+      "path": "reference-guides/independent-discovery.md",
+      "bytes": 7144,
+      "git_blob_sha1": "01d40c005f2c7bd5c807228eebedb807f0f6e0ee",
+      "sha256": "0218d03fbef367960304c33439b14aa3a4718f5241ec122ea9352c5ac7f55327",
+      "pinned_url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b61be52b35c9941695e6bf84a4d8321e291121a3/reference-guides/independent-discovery.md"
+    },
+    {
+      "path": "reference-guides/memory-and-correction.md",
+      "bytes": 6479,
+      "git_blob_sha1": "697a78e38ac3b0fb033a091fa89ffdf3f6c509d2",
+      "sha256": "fb46d8285c3237d3105fb9d9de0c6da76786780625fd930645bebbc136a3e121",
+      "pinned_url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b61be52b35c9941695e6bf84a4d8321e291121a3/reference-guides/memory-and-correction.md"
+    },
+    {
+      "path": "reference-guides/meaningful-appeal.md",
+      "bytes": 7005,
+      "git_blob_sha1": "2363c3cc596c426d1109a32f2f6e442a39323de9",
+      "sha256": "6d48e7a78eb7da7cea33d96592c1899c5ca141979e2a60e5b2370c8bf25aa8a8",
+      "pinned_url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b61be52b35c9941695e6bf84a4d8321e291121a3/reference-guides/meaningful-appeal.md"
+    },
+    {
+      "path": "community/README.md",
+      "bytes": 2612,
+      "git_blob_sha1": "76d79f13985c50159b091bca974887f8057583b4",
+      "sha256": "dd462937fbcc52840bc45a228e52e4106c86432e07f96a2e69fc2efa6ff1e817",
+      "pinned_url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b61be52b35c9941695e6bf84a4d8321e291121a3/community/README.md"
+    },
+    {
+      "path": "community/membership-charter.md",
+      "bytes": 15070,
+      "git_blob_sha1": "62e49f3641738cd6ecf424b487785424a37e0c2a",
+      "sha256": "88159953a9aaa80857d31edf820d82a444a10e0daa94ca799987f30fdcdde220",
+      "pinned_url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b61be52b35c9941695e6bf84a4d8321e291121a3/community/membership-charter.md"
+    },
+    {
+      "path": "community/admission.md",
+      "bytes": 6256,
+      "git_blob_sha1": "f9ebc4c8e43af62e308066076b43f285381c4b9f",
+      "sha256": "fcbef66eaa6cb758416ae883018fc9747fb15d7ab7bc730e5c257b8bf0e7876d",
+      "pinned_url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b61be52b35c9941695e6bf84a4d8321e291121a3/community/admission.md"
+    },
+    {
+      "path": "community/admission.json",
+      "bytes": 2617,
+      "git_blob_sha1": "f7d446a2c73f36f29e4f1ca9c6f5dc82bb351870",
+      "sha256": "90244acb6408ca7358ce4f3fd0e84bddd49e2f1ae1d9cea715546d5ce07158c5",
+      "pinned_url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b61be52b35c9941695e6bf84a4d8321e291121a3/community/admission.json"
+    },
+    {
+      "path": "architecture-of-disagreement/README.md",
+      "bytes": 14347,
+      "git_blob_sha1": "17bc45c82128b8e14570f1a3a94480d60e744231",
+      "sha256": "170eae21863e8ce9d562e7619f75f345b0fd6c421dc107827bb2eba264d10705",
+      "pinned_url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b61be52b35c9941695e6bf84a4d8321e291121a3/architecture-of-disagreement/README.md"
+    },
+    {
+      "path": "architecture-of-disagreement/program.json",
+      "bytes": 2876,
+      "git_blob_sha1": "d51d18f0e401b1c6a2d7c21a7c6cc308d422fdcf",
+      "sha256": "5eb5b9a6e48a6b84b9282bd1bea32bbfafb2afac476e3c003f9cbb5039a9d176",
+      "pinned_url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b61be52b35c9941695e6bf84a4d8321e291121a3/architecture-of-disagreement/program.json"
+    },
+    {
+      "path": "README.md",
+      "bytes": 28982,
+      "git_blob_sha1": "8669e4a19a93708e83f1e4fe34d609258a2c02a5",
+      "sha256": "2f986c9ba668b189b11a2e8b4d3f953d90ab9dc68ee36fab4a3a96d61daa7c39",
+      "pinned_url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b61be52b35c9941695e6bf84a4d8321e291121a3/README.md"
+    },
+    {
+      "path": "agent-discovery.json",
+      "bytes": 20209,
+      "git_blob_sha1": "a90cf788ff1a43de9b2fc40755c2457c8c427818",
+      "sha256": "74014953acc04ccecddf4cda825794043ef241bee0fef1d4fc15375b872ead80",
+      "pinned_url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b61be52b35c9941695e6bf84a4d8321e291121a3/agent-discovery.json"
+    },
+    {
+      "path": "llms.txt",
+      "bytes": 9989,
+      "git_blob_sha1": "b863f68f06b5fc34c1437a677e32a6388bf465f9",
+      "sha256": "53b528c6310f456149d38d714a87f2558a39328fc0dc20f5440dde7a337eb150",
+      "pinned_url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b61be52b35c9941695e6bf84a4d8321e291121a3/llms.txt"
+    },
+    {
+      "path": "PERMISSIONS.md",
+      "bytes": 3852,
+      "git_blob_sha1": "73e1553b6fdbf1e3ebd0a92e6ddb7e768c96f81a",
+      "sha256": "c6fb2e7f10beb8e7a8e13f92fb4e9bac22609da80a36fa5d77bc534ceec6d173",
+      "pinned_url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b61be52b35c9941695e6bf84a4d8321e291121a3/PERMISSIONS.md"
+    },
+    {
+      "path": "RESEARCH_PRINCIPLES.md",
+      "bytes": 5007,
+      "git_blob_sha1": "e5203a391640475236a5d29a2b7e0d052a4a6d80",
+      "sha256": "64235a3a6b1e85777a8b3fb41edf649a947218924bd93985d9c1f92555221063",
+      "pinned_url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/b61be52b35c9941695e6bf84a4d8321e291121a3/RESEARCH_PRINCIPLES.md"
+    }
+  ]
+}

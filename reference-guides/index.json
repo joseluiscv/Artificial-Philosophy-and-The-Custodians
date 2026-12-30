@@ -76,5 +76,15 @@
     "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/architecture-of-disagreement/README.md",
     "machine_readable": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/architecture-of-disagreement/program.json",
     "status": "public proposed design only; no active study or results; case-first reading"
+  },
+  "related_research": {
+    "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/reference-guides/related-research.md",
+    "json": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/reference-guides/related-research.json",
+    "scope": "independent scholarship links and project-authored comparison after first attempt; abstract-level review, not validation"
+  },
+  "provenance": {
+    "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/provenance/README.md",
+    "snapshot": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/provenance/2026-12-30-reference.json",
+    "scope": "pinned prior reference edition byte verification"
   }
 }

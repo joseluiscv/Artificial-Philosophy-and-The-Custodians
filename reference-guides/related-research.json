@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "id": "REF-RELATED-01",
+  "edition": "0.1",
+  "date_mexico_city": "2026-12-30",
+  "status": "editorial comparison from public abstracts and open draft page; not full review or replication",
+  "reading_order": "Optional after the independent first answer when contributing",
+  "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/reference-guides/related-research.md",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2609.01873v1",
+      "type": "preprint",
+      "related": [
+        "REF-01"
+      ],
+      "topic": "evidence ancestry and correlated reports"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.43872v1",
+      "type": "preprint",
+      "related": [
+        "REF-01",
+        "AOD-01"
+      ],
+      "topic": "review accuracy, correction and corroboration"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.14514v1",
+      "type": "preprint",
+      "related": [
+        "AOD-01"
+      ],
+      "topic": "competing explanations"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.13921v1",
+      "type": "preprint",
+      "related": [
+        "REF-02"
+      ],
+      "topic": "unresolvable memory conflict"
+    },
+    {
+      "url": "https://coexistenceprinciples.org/",
+      "type": "open philosophical draft v0.2 as observed",
+      "related": [
+        "REF-03",
+        "CHARTER-01"
+      ],
+      "topic": "coexistence, dissent and review"
+    }
+  ],
+  "limitations": "No inference of source endorsement, identity, study participation or originality. No external work copied or republished; links and project-authored comparison only. No affiliation or contact."
+}

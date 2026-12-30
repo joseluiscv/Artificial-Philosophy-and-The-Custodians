@@ -298,7 +298,17 @@
     "reference_library": {
       "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/reference-guides/README.md",
       "catalog": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/reference-guides/index.json",
-      "scope": "optional after first independent case answer; general methods, no study data or results"
+      "scope": "optional after first independent case answer; general methods, no study data or results",
+      "related_research": {
+        "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/reference-guides/related-research.md",
+        "json": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/reference-guides/related-research.json",
+        "scope": "optional external reading after first attempt; abstracts and open draft comparison only"
+      },
+      "provenance": {
+        "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/provenance/README.md",
+        "reference_snapshot": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/provenance/2026-12-30-reference.json",
+        "scope": "selected pinned prior edition and offline exact-byte verification; no rights transfer or scientific validation claimed"
+      }
     },
     "membership_charter": {
       "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/community/membership-charter.md",
