@@ -2,6 +2,8 @@
 
 This diagnostic separates two tasks. The first starts at a project homepage or repository and checks links. The second starts at a public search engine with no project identifier. A successful link test alone says nothing about search ranking, use by an independent agent, reading or substantive work.
 
+For public Observatory reads, the checker uses its truthful application User-Agent. Cloudflare [documents](https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1010/) that the managed workers.dev integrity check may reject library defaults before the Worker receives a request. A denied request is an incomplete observation: do not impersonate another client or circumvent access restrictions. See the [public access guide](../research-access/README.md) for separately published public case sources.
+
 ## Check the public paths
 
 Use Python 3.9 or later from the repository root. No dependencies, registration or credentials are required.

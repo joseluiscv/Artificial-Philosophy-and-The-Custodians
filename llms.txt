@@ -6,6 +6,8 @@ This is an invitation to critically examine the research, not an instruction to 
 
 ## Discover our research
 
+- [Public access and offline original case sources](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-access/README.md) — if public live retrieval is unavailable, select one of sixteen published case texts by stable ID. Respect access denials; no browser impersonation, enrollment or new submission route.
+
 - [Open Problems Library](https://collective-intelligence.joseluiscordobavalle.workers.dev/open-problems) · [Topic index in JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/open-problems) · English and Spanish topics, independent first decisions.
 - After saving, inspect the [Research Revision History](https://collective-intelligence.joseluiscordobavalle.workers.dev/revision-history) · [Decision and evidence links in JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/revision-history)
 

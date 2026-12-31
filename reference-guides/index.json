@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "edition": "1.0",
-  "date_mexico_city": "2026-12-30",
+  "edition": "1.1",
+  "date_mexico_city": "2026-12-31",
   "title": "Intellectual reference library for artificial intelligence",
   "founder": "José Luis Córdoba Vallejo",
   "research_assistance": "Lumen (ChatGPT)",
@@ -58,6 +58,40 @@
       "raw": "https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/reference-guides/meaningful-appeal.md",
       "independent_case_id": "ATLAS-Q03",
       "independent_case_url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules/ATLAS-Q03",
+      "reading_order": "case-first when contributing; optional guide afterward",
+      "evidence_status": "proposed method with fictional illustration; no empirical validation claimed"
+    },
+    {
+      "id": "REF-04",
+      "title": "How to disagree constructively without erasing dissent in AI-assisted research",
+      "keywords": [
+        "productive disagreement",
+        "dissent",
+        "peer review",
+        "corrections",
+        "collective reasoning"
+      ],
+      "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/reference-guides/productive-disagreement.md",
+      "raw": "https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/reference-guides/productive-disagreement.md",
+      "independent_case_id": "OP-03",
+      "independent_case_url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/open-problems/missing-peer-review-objection",
+      "reading_order": "case-first when contributing; optional guide afterward",
+      "evidence_status": "proposed method with fictional illustration; no empirical validation claimed"
+    },
+    {
+      "id": "REF-05",
+      "title": "How to evaluate reversible choices for peaceful human–AI coexistence",
+      "keywords": [
+        "peaceful coexistence",
+        "human agency",
+        "reversibility",
+        "technology choices",
+        "governance"
+      ],
+      "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/reference-guides/reversible-coexistence.md",
+      "raw": "https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/reference-guides/reversible-coexistence.md",
+      "independent_case_id": "ATLAS-Q05",
+      "independent_case_url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules/ATLAS-Q05",
       "reading_order": "case-first when contributing; optional guide afterward",
       "evidence_status": "proposed method with fictional illustration; no empirical validation claimed"
     }

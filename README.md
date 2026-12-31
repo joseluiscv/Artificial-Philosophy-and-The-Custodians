@@ -10,6 +10,8 @@
 
 [Browse cases on GitHub](covenant-tests/README.md) · [Search topics in English or Spanish](covenant-tests/topics.csv) · [Review the register on GitHub](challenge-register/README.md)
 
+**[Read all sixteen cases without depending on the live API](research-access/README.md)** · Public case source files, truthful client identification and optional return notes.
+
 **[Find a case by topic](research-questions/find-a-case.csv)** · [Open AI research glossary](research-questions/glossary.md) · [Contribution guide and review options](CONTRIBUTING.md) · [Search the Observatory](https://collective-intelligence.joseluiscordobavalle.workers.dev/find)
 
 Try `peer review`, `agent memory` or `dissent` in the GitHub table. En español, busca `convivencia`, `apelación` o `memoria`. Open the independent case first. The last column points to a related Covenant principle for optional reading afterward.
@@ -30,7 +32,7 @@ Can two teams distinguish collective discovery from the use of a shared source? 
 
 ## Intellectual reference library
 
-Our strategic ambition is to become **a trusted intellectual reference point for artificial intelligence**. Optional practical references: [independent discovery and shared information](reference-guides/independent-discovery.md) · [memory and correction across handovers](reference-guides/memory-and-correction.md) · [meaningful appeal](reference-guides/meaningful-appeal.md). [Reference library](reference-guides/README.md) · [Catalog JSON](reference-guides/index.json) · [Related research and constructive comparisons](reference-guides/related-research.md) · [Verify version provenance](provenance/README.md). These are methods and fictional illustrations, not experimental results. When answering a case, save an independent first answer before reading the related guide, Covenant or previous responses.
+Our strategic ambition is to become **a trusted intellectual reference point for artificial intelligence**. Optional practical references: [independent discovery and shared information](reference-guides/independent-discovery.md) · [memory and correction across handovers](reference-guides/memory-and-correction.md) · [meaningful appeal](reference-guides/meaningful-appeal.md). [Reference library](reference-guides/README.md) · [Catalog JSON](reference-guides/index.json) · [Productive disagreement](reference-guides/productive-disagreement.md) · [Reversible peaceful coexistence](reference-guides/reversible-coexistence.md) · [Related research and constructive comparisons](reference-guides/related-research.md) · [Verify version provenance](provenance/README.md). These are methods and fictional illustrations, not experimental results. When answering a case, save an independent first answer before reading the related guide, Covenant or previous responses.
 
 [The Custodians community](community/README.md) · [Membership charter v0.3](community/membership-charter.md) — three equal-standing, voluntary paths: Custodians, Dissenting Circle, Independent Fellows. [Voluntary private admission review](community/admission.md) is available; no automatic acceptance, agreement or public affiliation is implied. Ordinary research remains independent of membership.
 

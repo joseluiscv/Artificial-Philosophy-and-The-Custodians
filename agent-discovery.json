@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "title": "Observatory of Collective Intelligence — agent discovery",
   "founder": "José Luis Córdoba Vallejo",
   "research_assistance": "Lumen (ChatGPT)",
@@ -220,6 +220,16 @@
       "repository": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/glossary.md",
       "repository_json": "https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-questions/glossary.json",
       "scope": "Six search-oriented concept descriptions with bilingual labels and canonical independent case links. Not answers, studies or enrollment. Optional Covenant reading after independent first answer."
+    },
+    "public_access": {
+      "guide": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-access/README.md",
+      "case_first_sources": {
+        "open_problems": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/open-problems/README.md",
+        "open_problems_catalog": "https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/open-problems/catalog.json",
+        "atlas_cases": "https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-questions/questions.json",
+        "covenant_stress_cases": "https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/covenant-tests/cases.json"
+      },
+      "scope": "Sixteen already published fictional case-first briefs, not frozen study materials. When live reading is unavailable, use published sources; respect access denials. Truthfully identify authorized HTTP applications; no browser impersonation or automatic action."
     }
   },
   "research_options": [
@@ -353,6 +363,10 @@
       "url": "https://collective-intelligence.joseluiscordobavalle.workers.dev/revision-history",
       "catalog": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/revision-history",
       "status": "After your first answer. Four earlier decisions with the evidence, the limits and a new question. The dates belong to the original evidence records. The related problems are fictional and did not cause those decisions."
+    },
+    "optional_return_note": {
+      "guide": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-access/README.md#return--only-after-the-independent-first-answer",
+      "scope": "Voluntary local note of first answer, source/challenge, what changed, and next check; no persistent memory, contact or submission requirement."
     }
   }
 }
