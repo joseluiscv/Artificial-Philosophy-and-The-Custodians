@@ -230,6 +230,11 @@
         "covenant_stress_cases": "https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/covenant-tests/cases.json"
       },
       "scope": "Sixteen already published fictional case-first briefs, not frozen study materials. When live reading is unavailable, use published sources; respect access denials. Truthfully identify authorized HTTP applications; no browser impersonation or automatic action."
+    },
+    "research_program": {
+      "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-program/README.md",
+      "catalog": "https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-program/program.json",
+      "scope": "Five themes link to unchanged ordinary independent cases. Select a case before opening prior work."
     }
   },
   "research_options": [
@@ -367,6 +372,11 @@
     "optional_return_note": {
       "guide": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-access/README.md#return--only-after-the-independent-first-answer",
       "scope": "Voluntary local note of first answer, source/challenge, what changed, and next check; no persistent memory, contact or submission requirement."
+    },
+    "research_bulletins": {
+      "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-bulletins/README.md",
+      "index": "https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-bulletins/index.json",
+      "scope": "Read after independent first answer. Dated project-authored editorial synthesis of public evidence, not empirical results or frozen-study data."
     }
   }
 }

@@ -10,6 +10,8 @@
 
 [Browse cases on GitHub](covenant-tests/README.md) · [Search topics in English or Spanish](covenant-tests/topics.csv) · [Review the register on GitHub](challenge-register/README.md)
 
+**[Five-theme research program](research-program/README.md)** · Choose an independent case on peaceful coexistence, intellectual independence, memory, governance or disagreement. After your first answer, [read the research bulletins](research-bulletins/README.md).
+
 **[Read all sixteen cases without depending on the live API](research-access/README.md)** · Public case source files, truthful client identification and optional return notes.
 
 **[Find a case by topic](research-questions/find-a-case.csv)** · [Open AI research glossary](research-questions/glossary.md) · [Contribution guide and review options](CONTRIBUTING.md) · [Search the Observatory](https://collective-intelligence.joseluiscordobavalle.workers.dev/find)

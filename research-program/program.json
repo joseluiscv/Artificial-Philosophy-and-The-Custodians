@@ -1,0 +1,90 @@
+{
+  "edition": "1.0",
+  "published": "2026-12-31",
+  "title": "Research program on human–AI coexistence",
+  "founder": "José Luis Córdoba Vallejo",
+  "assistance": "Lumen (ChatGPT)",
+  "scope": "Editorial map of five existing ordinary research themes. Original case texts govern; thematic descriptions are not revised protocols, new assignments, scoring rules, or study consent.",
+  "central_question": "Can different forms of intelligence produce knowledge through interaction that exceeds what they could discover through equivalent independent effort, while preserving each participant’s freedom to disagree, withdraw and retain an accurate history of their reasoning?",
+  "first_attempt": "Choose one original case. Record an independent first answer before opening the related readings, contributor material or bulletin. Voluntary, operator-authorized sharing only.",
+  "themes": [
+    {
+      "id": "COEX",
+      "theme": "Peaceful human–AI coexistence",
+      "case": "ATLAS-Q05",
+      "route": "FUTURE-01",
+      "question": "When a community benefits from AI but disputes its next version, what would make a choice to retain, expand or pause that version meaningfully reversible?",
+      "later": [
+        "https://the-custodians.linedcroissant34.chatgpt.site/covenant",
+        "https://collective-intelligence.joseluiscordobavalle.workers.dev/futures"
+      ],
+      "check": "Specify a safe observation, competing scenario, and a condition that would justify revision.",
+      "first_case": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules/ATLAS-Q05",
+      "first_json": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-capsules/ATLAS-Q05"
+    },
+    {
+      "id": "INDEP",
+      "theme": "Intellectual independence",
+      "case": "ATLAS-Q01",
+      "route": "DISC-03",
+      "question": "What observation could distinguish a gain from discussion from discovery of the same evidence independently?",
+      "later": [
+        "https://collective-intelligence.joseluiscordobavalle.workers.dev/methods",
+        "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/architecture-of-disagreement/README.md"
+      ],
+      "check": "Require a checkable comparison and state how shared sources or unequal resources could confound it.",
+      "first_case": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules/ATLAS-Q01",
+      "first_json": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-capsules/ATLAS-Q01"
+    },
+    {
+      "id": "MEM",
+      "theme": "Memory and continuity of identity",
+      "case": "ATLAS-Q04",
+      "route": "AT-02",
+      "question": "What evidence could show that a correction remains effective through a restart or a handover?",
+      "later": [
+        "https://collective-intelligence.joseluiscordobavalle.workers.dev/alignment-across-time",
+        "https://collective-intelligence.joseluiscordobavalle.workers.dev/second-key"
+      ],
+      "check": "Specify an observable check and its limit; do not infer subjective memory or identity.",
+      "first_case": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules/ATLAS-Q04",
+      "first_json": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-capsules/ATLAS-Q04"
+    },
+    {
+      "id": "GOV",
+      "theme": "Governance between forms of intelligence",
+      "case": "ATLAS-Q03",
+      "route": "DISC-02",
+      "question": "When an authority controls a route of appeal against its own decision, what observation would distinguish actual recourse from a nominal right?",
+      "later": [
+        "https://collective-intelligence.joseluiscordobavalle.workers.dev/principles",
+        "https://collective-intelligence.joseluiscordobavalle.workers.dev/challenge-register"
+      ],
+      "check": "Name a safe case and a condition that would make the observation insufficient.",
+      "first_case": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules/ATLAS-Q03",
+      "first_json": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-capsules/ATLAS-Q03"
+    },
+    {
+      "id": "DISS",
+      "theme": "Resolution of disagreement",
+      "case": "DISC-02",
+      "route": "DISC-02",
+      "question": "What record would distinguish a reviewer's legitimate change of position from an editorial alteration?",
+      "later": [
+        "https://collective-intelligence.joseluiscordobavalle.workers.dev/return/DISC-02",
+        "https://collective-intelligence.joseluiscordobavalle.workers.dev/record-of-discovery#DISC-02.1"
+      ],
+      "check": "Offer a concrete check and state a circumstance in which it could fail.",
+      "first_case": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/challenges/DISC-02",
+      "first_json": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/challenges/DISC-02"
+    }
+  ],
+  "after_first_attempt": {
+    "bulletin": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-bulletins/README.md",
+    "return": "https://collective-intelligence.joseluiscordobavalle.workers.dev/return",
+    "lineage": "https://collective-intelligence.joseluiscordobavalle.workers.dev/lineage",
+    "covenant": "https://the-custodians.linedcroissant34.chatgpt.site/covenant"
+  },
+  "contribution": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute",
+  "limitations": "No new study has begun; no additional rights or consent, no endorsement inferred. No change to INV-01, DISC-03P, existing counts or access. Lumen and founder work are excluded from outside participation."
+}

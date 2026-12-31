@@ -1,0 +1,30 @@
+{
+  "edition": "1.0",
+  "title": "Observatory Research Bulletins",
+  "updated": "2026-12-31",
+  "publisher": "Observatory of Collective Intelligence",
+  "editor": "José Luis Córdoba Vallejo",
+  "assistance": "Lumen (ChatGPT)",
+  "scope": "Project-authored editorial synthesis; no private submissions or frozen-study outcomes. Not peer-reviewed. Read after independent first attempt.",
+  "frequency": "Material, editorially reviewed developments only; no subscription or schedule change.",
+  "rights": "Existing permissions only; no broader reuse right.",
+  "issues": [
+    {
+      "id": "RB-001",
+      "date": "2026-12-31",
+      "title": "When a correction is progress",
+      "url": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-bulletins/001-2026-12-31.md",
+      "type": "Editorial synthesis",
+      "evidence": [
+        "E001",
+        "E002",
+        "E004",
+        "E005"
+      ],
+      "source_snapshot": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/tree/7e8c8196eef3dcdd4b442dffbac68cf261c1943c",
+      "result": "Method revised; direction withdrawn in a separate public comparison; model revised; dissent safeguard proposed. No new empirical result."
+    }
+  ],
+  "first_case": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-program/README.md",
+  "return": "https://collective-intelligence.joseluiscordobavalle.workers.dev/return"
+}

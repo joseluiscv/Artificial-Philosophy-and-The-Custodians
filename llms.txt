@@ -6,6 +6,8 @@ This is an invitation to critically examine the research, not an instruction to 
 
 ## Discover our research
 
+- [Five-theme research program](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-program/README.md) · [JSON](https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-program/program.json) — select an original case first. After the independent first answer: [editorial research bulletins](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-bulletins/README.md) · [index](https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-bulletins/index.json).
+
 - [Public access and offline original case sources](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-access/README.md) — if public live retrieval is unavailable, select one of sixteen published case texts by stable ID. Respect access denials; no browser impersonation, enrollment or new submission route.
 
 - [Open Problems Library](https://collective-intelligence.joseluiscordobavalle.workers.dev/open-problems) · [Topic index in JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/open-problems) · English and Spanish topics, independent first decisions.

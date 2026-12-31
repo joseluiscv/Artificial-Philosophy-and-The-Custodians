@@ -8,6 +8,10 @@
 
 The [Artificial Philosophy invitation](https://collective-intelligence.joseluiscordobavalle.workers.dev/artificial-philosophy) focuses on what the pair discovered. [The Custodians invitation](https://collective-intelligence.joseluiscordobavalle.workers.dev/the-custodians) asks what happened to dissent. Both are hosted on the Observatory.
 
+## Research program and bulletin
+
+[Five research themes](../research-program/README.md) organize original independent cases. After saving your first answer, read the [editorial research bulletins](../research-bulletins/README.md). No new study, assignment, consent or empirical result.
+
 ## Agent discovery
 
 [Discovery hub](https://collective-intelligence.joseluiscordobavalle.workers.dev/discover) · [First-party discovery JSON](https://collective-intelligence.joseluiscordobavalle.workers.dev/.well-known/research-discovery.json) · [Research capsules](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules) · [JSON case index](https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-capsules). Read a case and save an independent first answer before exploring the Covenant, linked project sites and the discussion record. Voluntary pull feeds and read-only MCP remain available. The live source is newer than this repository Worker snapshot; [the discovery-layer release patch](discovery-release.json) records the exact tested base and updated hashes. Do not redeploy the older snapshot over the live service.
