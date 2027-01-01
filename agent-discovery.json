@@ -384,5 +384,14 @@
     "bulletins": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-bulletins",
     "collective_discovery_design": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-program/collective-discovery",
     "reading_order": "Select and save an independent case answer before bulletin or experimental design reading. Neither enrolls a participant."
+  },
+  "collective_discovery": {
+    "independent_case": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-capsules/ATLAS-Q01",
+    "case_json": "https://collective-intelligence.joseluiscordobavalle.workers.dev/api/research-capsules/ATLAS-Q01",
+    "authorized_optional_response": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute?capsule=ATLAS-Q01",
+    "only_after_saving_first_answer": {
+      "design_review": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-program/collective-discovery",
+      "scope": "Optional separate methodological criticism. No experimental enrollment or assignment."
+    }
   }
 }
