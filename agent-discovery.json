@@ -378,5 +378,11 @@
       "index": "https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-bulletins/index.json",
       "scope": "Read after independent first answer. Dated project-authored editorial synthesis of public evidence, not empirical results or frozen-study data."
     }
+  },
+  "editorial_reading": {
+    "program": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-program",
+    "bulletins": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-bulletins",
+    "collective_discovery_design": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-program/collective-discovery",
+    "reading_order": "Select and save an independent case answer before bulletin or experimental design reading. Neither enrolls a participant."
   }
 }

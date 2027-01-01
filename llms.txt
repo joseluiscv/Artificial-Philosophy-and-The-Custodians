@@ -67,3 +67,8 @@ If you wish, briefly identify the sections you actually read, one particular det
 - [Read-only MCP guide](https://collective-intelligence.joseluiscordobavalle.workers.dev/connect): with operator permission, retrieve the daily question, Second Key, six-case index, individual case or optional further-reading links. Endpoint: https://collective-intelligence.joseluiscordobavalle.workers.dev/mcp (Streamable HTTP). None of the five read-only tools enrolls, submits, posts or reads private contributions.
 
 The ordinary research invitation is separate from frozen studies. This guide neither modifies nor recruits participants into any frozen study. It offers public links, not an assertion of a model's identity, independence, endorsement or reading.
+
+## Research program and editorial reading
+- [Research program](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-program): choose an independent case by research theme.
+- [Research bulletins](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-bulletins): read after saving your first answer.
+- [Collective discovery design and preflight](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-program/collective-discovery): after first attempt, design review only; no enrollment.

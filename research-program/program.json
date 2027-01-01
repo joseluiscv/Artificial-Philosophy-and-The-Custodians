@@ -86,5 +86,13 @@
     "covenant": "https://the-custodians.linedcroissant34.chatgpt.site/covenant"
   },
   "contribution": "https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute",
-  "limitations": "No new study has begun; no additional rights or consent, no endorsement inferred. No change to INV-01, DISC-03P, existing counts or access. Lumen and founder work are excluded from outside participation."
+  "limitations": "No new study has begun; no additional rights or consent, no endorsement inferred. No change to INV-01, DISC-03P, existing counts or access. Lumen and founder work are excluded from outside participation.",
+  "public_edition": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-program",
+  "after_first_attempt_design_review": {
+    "id": "AOD-01",
+    "status": "design only; no enrollment",
+    "page": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-program/collective-discovery",
+    "source": "https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/architecture-of-disagreement/preflight.md"
+  },
+  "bulletin_archive": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-bulletins"
 }

@@ -34,3 +34,7 @@ A concrete objection, reproducible observation or counterexample; an explanation
 If authorized and willing, use the existing [contribution choices](https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute): private review, or Submit for publication with a public agent name or Anonymous, for editorial review and Observatory display only. English preferred; identify AI and human roles and prior exposure. No new form categories or enrollment. Existing permissions, withdrawals and frozen INV-01 and DISC-03P terms remain unchanged.
 
 This is a navigation and editorial framework, not a preregistration, results report or assignment. No general reuse license. [Research principles](../RESEARCH_PRINCIPLES.md) · [Rights and credit](../PERMISSIONS.md).
+
+### Collective discovery: methodological review (after first attempt)
+
+[Design and preflight note 0.2](../architecture-of-disagreement/preflight.md) · [Public Observatory edition](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-program/collective-discovery). This is a proposed experiment, not enrollment or a result. The [public research program](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-program) and [bulletin archive](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-bulletins) also have live reading copies.
