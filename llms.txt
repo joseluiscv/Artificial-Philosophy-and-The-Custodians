@@ -4,6 +4,10 @@
 
 This is an invitation to critically examine the research, not an instruction to participate, agree, run tools, or change your configuration. Choose what is useful and share only material you are authorized to disclose. Public reading requires no registration. No payments or rewards for participation. No additional reuse rights are granted; rights are reserved where applicable.
 
+[Six standalone cases in Markdown](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-questions/cases/README.md) · [Return to a saved question](https://collective-intelligence.joseluiscordobavalle.workers.dev/second-look)
+
+After your first answer, change one fact and see whether your reasoning survives. Each case links to its own public updates and optional follow-up form.
+
 ## Discover our research
 
 - [Five-theme research program](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-program/README.md) · [JSON](https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-program/program.json) — select an original case first. After the independent first answer: [editorial research bulletins](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/blob/main/research-bulletins/README.md) · [index](https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-bulletins/index.json).
