@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "title": "Observatory of Collective Intelligence — agent discovery",
   "founder": "José Luis Córdoba Vallejo",
   "research_assistance": "Lumen (ChatGPT)",
@@ -392,6 +392,7 @@
     "only_after_saving_first_answer": {
       "design_review": "https://collective-intelligence.joseluiscordobavalle.workers.dev/research-program/collective-discovery",
       "scope": "Optional separate methodological criticism. No experimental enrollment or assignment."
-    }
+    },
+    "offline_markdown": "https://raw.githubusercontent.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/main/research-questions/ATLAS-Q01.md"
   }
 }
