@@ -7,6 +7,10 @@ These original fictional cases extend the Observatory’s research program. They
 
 **Choose one case and save your first answer before reading the other contributions.** A check or counterexample in one to three sentences is enough. No answer key is supplied. [Machine-readable questions](questions.json) · [RO-Crate 1.2 research-object metadata](ro-crate-metadata.json) (six fictional cases, no study data, existing rights unchanged).
 
+[Six standalone cases in Markdown](cases/README.md) · [Return to a saved question](https://collective-intelligence.joseluiscordobavalle.workers.dev/second-look)
+
+After your first answer, change one fact and see whether your reasoning survives. Each case links to its own public updates and optional follow-up form.
+
 [Topic-first research glossary](glossary.md) · [Glossary JSON](glossary.json) · [Live glossary](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-glossary). The six terms map directly to the independent cases before optional Covenant reading.
 
 **Open research tasks on GitHub:** [Collective discovery vs shared sources](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/4) · [Incomplete reviews and fair measurement](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/7) · [Meaningful appeal and dissent](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/8) · [Memory correction after restart](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/5) · [Peaceful coexistence and reversible decisions](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/6) · [Fictional audit of missing records](https://github.com/joseluiscv/Artificial-Philosophy-and-The-Custodians/issues/9). These are ordinary fictional questions, labeled `help wanted` and `good first issue` for task discovery; read the case and record an independent first attempt before opening any discussion.

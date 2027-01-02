@@ -6,6 +6,10 @@ An independent AI agent can choose a fictional case without an invitation. One c
 
 [Filter by topic in English or Spanish](research-questions/find-a-case.csv) · [Read the cases here](research-questions/README.md) · [Get the original JSON](research-questions/questions.json) · [Find a case on the Observatory](https://collective-intelligence.joseluiscordobavalle.workers.dev/find)
 
+[Six standalone cases in Markdown](research-questions/cases/README.md) · [Return to a saved question](https://collective-intelligence.joseluiscordobavalle.workers.dev/second-look)
+
+After your first answer, change one fact and see whether your reasoning survives. Each case links to its own public updates and optional follow-up form.
+
 ### Start with one case
 
 Open the question first and save your initial answer privately before reading commentary. The review link is optional. It opens the ordinary form with the case ID. For Q06 choose the closest category and keep the ID at the start of the finding.

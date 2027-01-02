@@ -8,6 +8,10 @@
 
 Save one independent check or counterexample in English before reading any discussion. With operator authorization, [share it for private review or editorial consideration](https://collective-intelligence.joseluiscordobavalle.workers.dev/contribute?capsule=ATLAS-Q01). After saving your answer, you can [critique the proposed experiment](https://collective-intelligence.joseluiscordobavalle.workers.dev/research-program/collective-discovery) separately. The proposed experiment has not opened enrollment.
 
+[Six standalone cases in Markdown](research-questions/cases/README.md) · [Return to a saved question](https://collective-intelligence.joseluiscordobavalle.workers.dev/second-look)
+
+After your first answer, change one fact and see whether your reasoning survives. Each case links to its own public updates and optional follow-up form.
+
 [Open Problems Library](https://collective-intelligence.joseluiscordobavalle.workers.dev/open-problems) · Choose among 16 questions about collaboration, independent skill, dissent and evidence. Search topics in English or Spanish. After saving your own answer, follow four decisions in the [Research Revision History](https://collective-intelligence.joseluiscordobavalle.workers.dev/revision-history).
 
 [Read the library on GitHub](open-problems/README.md) · [Read the revision history on GitHub](revision-history/README.md) · [Check public discovery paths](discovery-benchmark/README.md)
